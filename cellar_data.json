@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-27T16:30:58.792284+00:00",
+ "generated_at": "2026-11-28T15:24:28.852347+00:00",
  "current_year": 2026,
  "summary": {
   "total_bottles": 292,
   "total_wines": 89,
-  "total_value": 29123.63,
+  "total_value": 29141.56,
   "total_paid": 21647.25,
   "countries": 12,
   "avg_critic_score": 91.3
@@ -13,25 +13,25 @@
   {
    "name": "France",
    "bottles": 126,
-   "value": 11467.950000000003,
+   "value": 11393.240000000003,
    "wines": 32
   },
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7384.760000000002,
+   "value": 7479.4000000000015,
    "wines": 8
   },
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4364.360000000001,
+   "value": 4363.070000000001,
    "wines": 18
   },
   {
    "name": "Spain",
    "bottles": 13,
-   "value": 2655.01,
+   "value": 2654.3,
    "wines": 7
   },
   {
@@ -87,19 +87,19 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 103,
-   "value": 10199.409999999996,
+   "value": 10172.999999999998,
    "wines": 27
   },
   {
    "name": "Syrah",
    "bottles": 33,
-   "value": 6747.0199999999995,
+   "value": 6805.18,
    "wines": 6
   },
   {
    "name": "Tempranillo",
    "bottles": 10,
-   "value": 2531.4900000000002,
+   "value": 2530.78,
    "wines": 4
   },
   {
@@ -111,7 +111,7 @@
   {
    "name": "Sangiovese",
    "bottles": 29,
-   "value": 1919.3599999999997,
+   "value": 1918.0699999999997,
    "wines": 6
   },
   {
@@ -153,7 +153,7 @@
   {
    "name": "Sémillon-Sauvignon Blanc Blend",
    "bottles": 4,
-   "value": 338.35,
+   "value": 333.57,
    "wines": 2
   },
   {
@@ -165,7 +165,7 @@
   {
    "name": "Champagne Blend",
    "bottles": 3,
-   "value": 308.14,
+   "value": 301.1,
    "wines": 1
   },
   {
@@ -209,31 +209,31 @@
   {
    "name": "Bordeaux",
    "bottles": 90,
-   "value": 8649.189999999997,
+   "value": 8617.999999999998,
    "wines": 20
   },
   {
    "name": "South Australia",
    "bottles": 25,
-   "value": 7256.270000000001,
+   "value": 7350.910000000001,
    "wines": 6
   },
   {
    "name": "Tuscany",
    "bottles": 35,
-   "value": 3347.56,
+   "value": 3346.27,
    "wines": 7
   },
   {
    "name": "Castilla y León",
    "bottles": 10,
-   "value": 2531.4900000000002,
+   "value": 2530.78,
    "wines": 4
   },
   {
    "name": "Rhône",
    "bottles": 16,
-   "value": 1421.6599999999999,
+   "value": 1385.1799999999998,
    "wines": 4
   },
   {
@@ -279,15 +279,15 @@
    "wines": 1
   },
   {
-   "name": "Champagne",
-   "bottles": 3,
-   "value": 308.14,
-   "wines": 1
-  },
-  {
    "name": "Mosel Saar Ruwer",
    "bottles": 6,
    "value": 305.3,
+   "wines": 1
+  },
+  {
+   "name": "Champagne",
+   "bottles": 3,
+   "value": 301.1,
    "wines": 1
   },
   {
@@ -331,12 +331,12 @@
   {
    "name": "White",
    "bottles": 35,
-   "value": 1935.6700000000003
+   "value": 1923.8500000000001
   },
   {
    "name": "Red",
    "bottles": 256,
-   "value": 27181.069999999992
+   "value": 27210.819999999992
   },
   {
    "name": "Orange",
@@ -348,12 +348,12 @@
   {
    "name": "White",
    "bottles": 26,
-   "value": 1280.94
+   "value": 1276.16
   },
   {
    "name": "Red",
    "bottles": 250,
-   "value": 26764.509999999995
+   "value": 26794.259999999995
   },
   {
    "name": "Fortified",
@@ -368,7 +368,7 @@
   {
    "name": "Sparkling",
    "bottles": 3,
-   "value": 308.14
+   "value": 301.1
   },
   {
    "name": "Orange",
@@ -380,7 +380,7 @@
   {
    "name": "Penfolds",
    "bottles": 19,
-   "value": 7086.060000000001,
+   "value": 7180.700000000001,
    "wines": 4
   },
   {
@@ -392,7 +392,7 @@
   {
    "name": "Château Pontet-Canet",
    "bottles": 11,
-   "value": 1598.56,
+   "value": 1588.4499999999998,
    "wines": 2
   },
   {
@@ -420,27 +420,27 @@
    "wines": 2
   },
   {
-   "name": "Paul Jaboulet Aîné",
-   "bottles": 6,
-   "value": 853.64,
-   "wines": 1
-  },
-  {
    "name": "Canalicchio di Sopra",
    "bottles": 9,
    "value": 838.63,
    "wines": 2
   },
   {
-   "name": "Château Les Carmes Haut-Brion",
+   "name": "Paul Jaboulet Aîné",
    "bottles": 6,
-   "value": 681.35,
+   "value": 817.16,
    "wines": 1
   },
   {
    "name": "Château Lynch-Bages",
    "bottles": 4,
    "value": 657.96,
+   "wines": 1
+  },
+  {
+   "name": "Château Les Carmes Haut-Brion",
+   "bottles": 6,
+   "value": 654.88,
    "wines": 1
   },
   {
@@ -472,17 +472,17 @@
   {
    "name": "Cellar",
    "bottles": 67,
-   "value": 4786.77
+   "value": 4786.06
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6426.2
+   "value": 6428.04
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 17910.66
+   "value": 17927.46
   }
  ],
  "drinking_window": {
@@ -1392,9 +1392,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 78.33,
-   "value_bottle": 142.27,
+   "value_bottle": 136.19,
    "total_paid": 469.98,
-   "total_value": 853.64,
+   "total_value": 817.16,
    "avg_critic_score": 95.6,
    "my_score": null,
    "critic_scores": {
@@ -1403,7 +1403,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2046,
-   "appreciation_pct": 81.6,
+   "appreciation_pct": 73.9,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -1455,7 +1455,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
+    "url": "https://en.wikipedia.org/wiki/Tempranillo",
+    "title": "Tempranillo"
+   }
   },
   {
    "iWine": "4316519",
@@ -1472,9 +1476,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 268.0,
-   "value_bottle": 463.21,
+   "value_bottle": 478.99,
    "total_paid": 1608.0,
-   "total_value": 2779.28,
+   "total_value": 2873.92,
    "avg_critic_score": 94.7,
    "my_score": null,
    "critic_scores": {
@@ -1483,7 +1487,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2057,
-   "appreciation_pct": 72.8,
+   "appreciation_pct": 78.7,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -1553,9 +1557,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 95.0,
-   "value_bottle": 102.71,
+   "value_bottle": 100.37,
    "total_paid": 285.0,
-   "total_value": 308.14,
+   "total_value": 301.1,
    "avg_critic_score": 94.6,
    "my_score": null,
    "critic_scores": {
@@ -1564,7 +1568,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2037,
-   "appreciation_pct": 8.1,
+   "appreciation_pct": 5.7,
    "body": "Light",
    "tannin": "None",
    "pairings": [
@@ -1909,9 +1913,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 113.56,
+   "value_bottle": 109.15,
    "total_paid": 430.02,
-   "total_value": 681.35,
+   "total_value": 654.88,
    "avg_critic_score": 93.4,
    "my_score": null,
    "critic_scores": {
@@ -1920,7 +1924,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2053,
-   "appreciation_pct": 58.4,
+   "appreciation_pct": 52.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -1989,9 +1993,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 57.0,
-   "value_bottle": 61.73,
+   "value_bottle": 61.52,
    "total_paid": 342.0,
-   "total_value": 370.41,
+   "total_value": 369.12,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -2000,7 +2004,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2040,
-   "appreciation_pct": 8.3,
+   "appreciation_pct": 7.9,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -2052,7 +2056,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Muscat is the capital and most populous city of Oman. It is the seat of the Governorate of Muscat. According to the National Centre for Statistics and Information (NCSI), the population of the Muscat Governorate in 2022 was 1.72 million. The metropolitan area includes six provinces, called wilayat, and spans approximately 6,500 km2 (2,500 sq mi). The Hajar Mountains dominate the view from Muscat. The city lies on the Gulf of Oman, near the strategically important Strait of…",
+    "url": "https://en.wikipedia.org/wiki/Muscat",
+    "title": "Muscat"
+   }
   },
   {
    "iWine": "3778984",
@@ -2092,7 +2100,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
+    "url": "https://en.wikipedia.org/wiki/Tempranillo",
+    "title": "Tempranillo"
+   }
   }
  ],
  "top_value_bottles": [
@@ -2111,9 +2123,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 268.0,
-   "value_bottle": 463.21,
+   "value_bottle": 478.99,
    "total_paid": 1608.0,
-   "total_value": 2779.28,
+   "total_value": 2873.92,
    "avg_critic_score": 94.7,
    "my_score": null,
    "critic_scores": {
@@ -2122,7 +2134,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2057,
-   "appreciation_pct": 72.8,
+   "appreciation_pct": 78.7,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -2213,7 +2225,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
+    "url": "https://en.wikipedia.org/wiki/Tempranillo",
+    "title": "Tempranillo"
+   }
   },
   {
    "iWine": "3778984",
@@ -2253,7 +2269,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
+    "url": "https://en.wikipedia.org/wiki/Tempranillo",
+    "title": "Tempranillo"
+   }
   },
   {
    "iWine": "3709255",
@@ -2555,9 +2575,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 78.33,
-   "value_bottle": 142.27,
+   "value_bottle": 136.19,
    "total_paid": 469.98,
-   "total_value": 853.64,
+   "total_value": 817.16,
    "avg_critic_score": 95.6,
    "my_score": null,
    "critic_scores": {
@@ -2566,7 +2586,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2046,
-   "appreciation_pct": 81.6,
+   "appreciation_pct": 73.9,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -2617,7 +2637,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
+    "url": "https://en.wikipedia.org/wiki/Tempranillo",
+    "title": "Tempranillo"
+   }
   },
   {
    "iWine": "4561939",
@@ -2659,32 +2683,32 @@
    "wiki": null
   },
   {
-   "iWine": "3984055",
-   "wine": "Château Les Carmes Haut-Brion",
-   "vintage": "2020",
-   "producer": "Château Les Carmes Haut-Brion",
+   "iWine": "2656322",
+   "wine": "Château Léoville Barton",
+   "vintage": "2016",
+   "producer": "Château Léoville Barton",
    "country": "France",
    "region": "Bordeaux",
-   "subregion": "Graves",
-   "appellation": "Pessac-Léognan",
+   "subregion": "Médoc",
+   "appellation": "Saint-Julien",
    "color": "Red",
    "style": "Red",
    "varietal": "Red Bordeaux Blend",
    "location": "Cellar - BB&R",
    "quantity": 6,
-   "price_paid_bottle": 71.67,
-   "value_bottle": 113.56,
-   "total_paid": 430.02,
-   "total_value": 681.35,
-   "avg_critic_score": 93.4,
+   "price_paid_bottle": 68.33,
+   "value_bottle": 112.95,
+   "total_paid": 409.98,
+   "total_value": 677.72,
+   "avg_critic_score": 93.5,
    "my_score": null,
    "critic_scores": {
-    "JR": 85.0,
-    "DR": 100.0
+    "JR": 90.0,
+    "DR": 96.0
    },
-   "begin_consume": 2030,
-   "end_consume": 2053,
-   "appreciation_pct": 58.4,
+   "begin_consume": 2026,
+   "end_consume": 2047,
+   "appreciation_pct": 65.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2693,8 +2717,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   }
@@ -3279,9 +3303,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 51.0,
-   "value_bottle": 43.11,
+   "value_bottle": 44.81,
    "total_paid": 306.0,
-   "total_value": 258.69,
+   "total_value": 268.86,
    "avg_critic_score": 87.9,
    "my_score": null,
    "critic_scores": {
@@ -3290,7 +3314,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2045,
-   "appreciation_pct": -15.5,
+   "appreciation_pct": -12.1,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -3403,7 +3427,7 @@
    "value_bottle": 17.67,
    "total_paid": 0.0,
    "total_value": 17.67,
-   "avg_critic_score": 88.5,
+   "avg_critic_score": 87.8,
    "my_score": null,
    "critic_scores": {
     "JR": 87.5
@@ -3483,9 +3507,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 0.0,
-   "value_bottle": 84.35,
+   "value_bottle": 82.76,
    "total_paid": 0.0,
-   "total_value": 253.05,
+   "total_value": 248.27,
    "avg_critic_score": 92.2,
    "my_score": null,
    "critic_scores": {
@@ -3688,9 +3712,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 57.0,
-   "value_bottle": 61.73,
+   "value_bottle": 61.52,
    "total_paid": 342.0,
-   "total_value": 370.41,
+   "total_value": 369.12,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -3699,7 +3723,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2040,
-   "appreciation_pct": 8.3,
+   "appreciation_pct": 7.9,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -4061,7 +4085,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   },
   {
    "iWine": "4773903",
@@ -4098,7 +4126,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   },
   {
    "iWine": "3124782",
@@ -4155,9 +4187,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 78.33,
-   "value_bottle": 142.27,
+   "value_bottle": 136.19,
    "total_paid": 469.98,
-   "total_value": 853.64,
+   "total_value": 817.16,
    "avg_critic_score": 95.6,
    "my_score": null,
    "critic_scores": {
@@ -4166,7 +4198,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2046,
-   "appreciation_pct": 81.6,
+   "appreciation_pct": 73.9,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -4299,7 +4331,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Muscat is the capital and most populous city of Oman. It is the seat of the Governorate of Muscat. According to the National Centre for Statistics and Information (NCSI), the population of the Muscat Governorate in 2022 was 1.72 million. The metropolitan area includes six provinces, called wilayat, and spans approximately 6,500 km2 (2,500 sq mi). The Hajar Mountains dominate the view from Muscat. The city lies on the Gulf of Oman, near the strategically important Strait of…",
+    "url": "https://en.wikipedia.org/wiki/Muscat",
+    "title": "Muscat"
+   }
   },
   {
    "iWine": "4800037",
@@ -4338,7 +4374,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   },
   {
    "iWine": "3151572",
@@ -4554,9 +4594,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 95.0,
-   "value_bottle": 102.71,
+   "value_bottle": 100.37,
    "total_paid": 285.0,
-   "total_value": 308.14,
+   "total_value": 301.1,
    "avg_critic_score": 94.6,
    "my_score": null,
    "critic_scores": {
@@ -4565,7 +4605,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2037,
-   "appreciation_pct": 8.1,
+   "appreciation_pct": 5.7,
    "body": "Light",
    "tannin": "None",
    "pairings": [
@@ -4674,9 +4714,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 113.56,
+   "value_bottle": 109.15,
    "total_paid": 430.02,
-   "total_value": 681.35,
+   "total_value": 654.88,
    "avg_critic_score": 93.4,
    "my_score": null,
    "critic_scores": {
@@ -4685,7 +4725,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2053,
-   "appreciation_pct": 58.4,
+   "appreciation_pct": 52.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4951,15 +4991,15 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 23.33,
-   "value_bottle": 38.89,
+   "value_bottle": 38.18,
    "total_paid": 23.33,
-   "total_value": 38.89,
+   "total_value": 38.18,
    "avg_critic_score": 91.4,
    "my_score": 90.0,
    "critic_scores": {},
    "begin_consume": 2025,
    "end_consume": 2038,
-   "appreciation_pct": 66.7,
+   "appreciation_pct": 63.7,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -4971,7 +5011,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
+    "url": "https://en.wikipedia.org/wiki/Tempranillo",
+    "title": "Tempranillo"
+   }
   },
   {
    "iWine": "5749116",
@@ -5237,9 +5281,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 268.0,
-   "value_bottle": 463.21,
+   "value_bottle": 478.99,
    "total_paid": 1608.0,
-   "total_value": 2779.28,
+   "total_value": 2873.92,
    "avg_critic_score": 94.7,
    "my_score": null,
    "critic_scores": {
@@ -5248,7 +5292,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2057,
-   "appreciation_pct": 72.8,
+   "appreciation_pct": 78.7,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -5357,9 +5401,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 50.0,
-   "value_bottle": 94.01,
+   "value_bottle": 92.32,
    "total_paid": 300.0,
-   "total_value": 564.04,
+   "total_value": 553.93,
    "avg_critic_score": 91.3,
    "my_score": null,
    "critic_scores": {
@@ -5368,7 +5412,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2051,
-   "appreciation_pct": 88.0,
+   "appreciation_pct": 84.6,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5493,7 +5537,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   },
   {
    "iWine": "5386889",
@@ -6316,7 +6364,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
+    "url": "https://en.wikipedia.org/wiki/Tempranillo",
+    "title": "Tempranillo"
+   }
   },
   {
    "iWine": "3778984",
@@ -6356,7 +6408,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
+    "url": "https://en.wikipedia.org/wiki/Tempranillo",
+    "title": "Tempranillo"
+   }
   },
   {
    "iWine": "4495677",
@@ -6395,7 +6451,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
+    "url": "https://en.wikipedia.org/wiki/Tempranillo",
+    "title": "Tempranillo"
+   }
   },
   {
    "iWine": "5855671",
@@ -6529,9 +6589,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 50.0,
-   "value_bottle": 94.01,
+   "value_bottle": 92.32,
    "total_paid": 300.0,
-   "total_value": 564.04,
+   "total_value": 553.93,
    "avg_critic_score": 91.3,
    "my_score": null,
    "critic_scores": {
@@ -6540,7 +6600,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2051,
-   "appreciation_pct": 88.0,
+   "appreciation_pct": 84.6,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6555,32 +6615,32 @@
    "wiki": null
   },
   {
-   "iWine": "2925612",
-   "wine": "Paul Jaboulet Aîné Hermitage La Chapelle",
-   "vintage": "2016",
-   "producer": "Paul Jaboulet Aîné",
-   "country": "France",
-   "region": "Rhône",
-   "subregion": "Northern Rhône",
-   "appellation": "Hermitage",
+   "iWine": "4316519",
+   "wine": "Penfolds Grange",
+   "vintage": "2018",
+   "producer": "Penfolds",
+   "country": "Australia",
+   "region": "South Australia",
+   "subregion": "Unknown",
+   "appellation": "Unknown",
    "color": "Red",
    "style": "Red",
    "varietal": "Syrah",
    "location": "Cellar - BB&R",
    "quantity": 6,
-   "price_paid_bottle": 78.33,
-   "value_bottle": 142.27,
-   "total_paid": 469.98,
-   "total_value": 853.64,
-   "avg_critic_score": 95.6,
+   "price_paid_bottle": 268.0,
+   "value_bottle": 478.99,
+   "total_paid": 1608.0,
+   "total_value": 2873.92,
+   "avg_critic_score": 94.7,
    "my_score": null,
    "critic_scores": {
-    "JG": 96.0,
-    "DR": 97.0
+    "JR": 92.5,
+    "DR": 95.0
    },
-   "begin_consume": 2026,
-   "end_consume": 2046,
-   "appreciation_pct": 81.6,
+   "begin_consume": 2030,
+   "end_consume": 2057,
+   "appreciation_pct": 78.7,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -6635,32 +6695,32 @@
    "wiki": null
   },
   {
-   "iWine": "4316519",
-   "wine": "Penfolds Grange",
-   "vintage": "2018",
-   "producer": "Penfolds",
-   "country": "Australia",
-   "region": "South Australia",
-   "subregion": "Unknown",
-   "appellation": "Unknown",
+   "iWine": "2925612",
+   "wine": "Paul Jaboulet Aîné Hermitage La Chapelle",
+   "vintage": "2016",
+   "producer": "Paul Jaboulet Aîné",
+   "country": "France",
+   "region": "Rhône",
+   "subregion": "Northern Rhône",
+   "appellation": "Hermitage",
    "color": "Red",
    "style": "Red",
    "varietal": "Syrah",
    "location": "Cellar - BB&R",
    "quantity": 6,
-   "price_paid_bottle": 268.0,
-   "value_bottle": 463.21,
-   "total_paid": 1608.0,
-   "total_value": 2779.28,
-   "avg_critic_score": 94.7,
+   "price_paid_bottle": 78.33,
+   "value_bottle": 136.19,
+   "total_paid": 469.98,
+   "total_value": 817.16,
+   "avg_critic_score": 95.6,
    "my_score": null,
    "critic_scores": {
-    "JR": 92.5,
-    "DR": 95.0
+    "JG": 96.0,
+    "DR": 97.0
    },
-   "begin_consume": 2030,
-   "end_consume": 2057,
-   "appreciation_pct": 72.8,
+   "begin_consume": 2026,
+   "end_consume": 2046,
+   "appreciation_pct": 73.9,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -6715,43 +6775,6 @@
    "wiki": null
   },
   {
-   "iWine": "5458680",
-   "wine": "Pago de Carraovejas Ribera del Duero",
-   "vintage": "2023",
-   "producer": "Pago de Carraovejas",
-   "country": "Spain",
-   "region": "Castilla y León",
-   "subregion": "Unknown",
-   "appellation": "Ribera del Duero",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Tempranillo",
-   "location": "Cellar",
-   "quantity": 1,
-   "price_paid_bottle": 23.33,
-   "value_bottle": 38.89,
-   "total_paid": 23.33,
-   "total_value": 38.89,
-   "avg_critic_score": 91.4,
-   "my_score": 90.0,
-   "critic_scores": {},
-   "begin_consume": 2025,
-   "end_consume": 2038,
-   "appreciation_pct": 66.7,
-   "body": "Medium-full",
-   "tannin": "Medium-high",
-   "pairings": [
-    "roast lamb",
-    "chorizo & charcuterie",
-    "manchego cheese"
-   ],
-   "decant": {
-    "hours": 1.5,
-    "label": "~1.5–2 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "2656322",
    "wine": "Château Léoville Barton",
    "vintage": "2016",
@@ -6790,6 +6813,47 @@
     "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
+  },
+  {
+   "iWine": "5458680",
+   "wine": "Pago de Carraovejas Ribera del Duero",
+   "vintage": "2023",
+   "producer": "Pago de Carraovejas",
+   "country": "Spain",
+   "region": "Castilla y León",
+   "subregion": "Unknown",
+   "appellation": "Ribera del Duero",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Tempranillo",
+   "location": "Cellar",
+   "quantity": 1,
+   "price_paid_bottle": 23.33,
+   "value_bottle": 38.18,
+   "total_paid": 23.33,
+   "total_value": 38.18,
+   "avg_critic_score": 91.4,
+   "my_score": 90.0,
+   "critic_scores": {},
+   "begin_consume": 2025,
+   "end_consume": 2038,
+   "appreciation_pct": 63.7,
+   "body": "Medium-full",
+   "tannin": "Medium-high",
+   "pairings": [
+    "roast lamb",
+    "chorizo & charcuterie",
+    "manchego cheese"
+   ],
+   "decant": {
+    "hours": 1.5,
+    "label": "~1.5–2 hrs (longer if young & tightly wound)"
+   },
+   "wiki": {
+    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
+    "url": "https://en.wikipedia.org/wiki/Tempranillo",
+    "title": "Tempranillo"
+   }
   },
   {
    "iWine": "1739128",
@@ -6858,46 +6922,6 @@
    "begin_consume": 2025,
    "end_consume": 2041,
    "appreciation_pct": 60.3,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
-   "iWine": "3984055",
-   "wine": "Château Les Carmes Haut-Brion",
-   "vintage": "2020",
-   "producer": "Château Les Carmes Haut-Brion",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Graves",
-   "appellation": "Pessac-Léognan",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 71.67,
-   "value_bottle": 113.56,
-   "total_paid": 430.02,
-   "total_value": 681.35,
-   "avg_critic_score": 93.4,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 85.0,
-    "DR": 100.0
-   },
-   "begin_consume": 2030,
-   "end_consume": 2053,
-   "appreciation_pct": 58.4,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6989,6 +7013,50 @@
    "decant": {
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
+   },
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
+  },
+  {
+   "iWine": "3984055",
+   "wine": "Château Les Carmes Haut-Brion",
+   "vintage": "2020",
+   "producer": "Château Les Carmes Haut-Brion",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Graves",
+   "appellation": "Pessac-Léognan",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 71.67,
+   "value_bottle": 109.15,
+   "total_paid": 430.02,
+   "total_value": 654.88,
+   "avg_critic_score": 93.4,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 85.0,
+    "DR": 100.0
+   },
+   "begin_consume": 2030,
+   "end_consume": 2053,
+   "appreciation_pct": 52.3,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   },
@@ -7111,7 +7179,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
+    "url": "https://en.wikipedia.org/wiki/Tempranillo",
+    "title": "Tempranillo"
+   }
   }
  ],
  "top_losers": [
@@ -7270,46 +7342,6 @@
    }
   },
   {
-   "iWine": "3661490",
-   "wine": "Château Cantenac Brown",
-   "vintage": "2019",
-   "producer": "Château Cantenac Brown",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Margaux",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - Wine Society",
-   "quantity": 6,
-   "price_paid_bottle": 51.0,
-   "value_bottle": 43.11,
-   "total_paid": 306.0,
-   "total_value": 258.69,
-   "avg_critic_score": 87.9,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 77.5,
-    "DR": 94.0
-   },
-   "begin_consume": 2026,
-   "end_consume": 2045,
-   "appreciation_pct": -15.5,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "3645986",
    "wine": "Château Lagrange (St. Julien)",
    "vintage": "2019",
@@ -7336,6 +7368,46 @@
    "begin_consume": 2027,
    "end_consume": 2045,
    "appreciation_pct": -14.0,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "3661490",
+   "wine": "Château Cantenac Brown",
+   "vintage": "2019",
+   "producer": "Château Cantenac Brown",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Margaux",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - Wine Society",
+   "quantity": 6,
+   "price_paid_bottle": 51.0,
+   "value_bottle": 44.81,
+   "total_paid": 306.0,
+   "total_value": 268.86,
+   "avg_critic_score": 87.9,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 77.5,
+    "DR": 94.0
+   },
+   "begin_consume": 2026,
+   "end_consume": 2045,
+   "appreciation_pct": -12.1,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7578,7 +7650,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   },
   {
    "iWine": "5552048",
@@ -7652,7 +7728,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   },
   {
    "iWine": "4773903",
@@ -7689,7 +7769,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   }
  ],
  "price_distribution": [
@@ -7735,8 +7819,8 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7086.06,
-   "appreciation_pct": 40.2,
+   "value": 7180.7,
+   "appreciation_pct": 42.0,
    "avg_score": 93.5,
    "countries": [
     "Australia"
@@ -7779,8 +7863,8 @@
    "wines": 2,
    "bottles": 11,
    "paid": 980.0,
-   "value": 1598.56,
-   "appreciation_pct": 63.1,
+   "value": 1588.45,
+   "appreciation_pct": 62.1,
    "avg_score": 90.9,
    "countries": [
     "France"
@@ -7873,22 +7957,6 @@
    "wikidata": null
   },
   {
-   "name": "Paul Jaboulet Aîné",
-   "wines": 1,
-   "bottles": 6,
-   "paid": 469.98,
-   "value": 853.64,
-   "appreciation_pct": 81.6,
-   "avg_score": 95.6,
-   "countries": [
-    "France"
-   ],
-   "regions": [
-    "Rhône"
-   ],
-   "wikidata": null
-  },
-  {
    "name": "Canalicchio di Sopra",
    "wines": 2,
    "bottles": 9,
@@ -7905,18 +7973,18 @@
    "wikidata": null
   },
   {
-   "name": "Château Les Carmes Haut-Brion",
+   "name": "Paul Jaboulet Aîné",
    "wines": 1,
    "bottles": 6,
-   "paid": 430.02,
-   "value": 681.35,
-   "appreciation_pct": 58.4,
-   "avg_score": 93.4,
+   "paid": 469.98,
+   "value": 817.16,
+   "appreciation_pct": 73.9,
+   "avg_score": 95.6,
    "countries": [
     "France"
    ],
    "regions": [
-    "Bordeaux"
+    "Rhône"
    ],
    "wikidata": null
   },
@@ -7941,6 +8009,22 @@
     "lon": -0.75561,
     "wikipedia_url": "https://en.wikipedia.org/wiki/Château_Lynch-Bages"
    }
+  },
+  {
+   "name": "Château Les Carmes Haut-Brion",
+   "wines": 1,
+   "bottles": 6,
+   "paid": 430.02,
+   "value": 654.88,
+   "appreciation_pct": 52.3,
+   "avg_score": 93.4,
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Bordeaux"
+   ],
+   "wikidata": null
   },
   {
    "name": "Château Palmer",
@@ -8055,8 +8139,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 342.0,
-   "value": 370.41,
-   "appreciation_pct": 8.3,
+   "value": 369.12,
+   "appreciation_pct": 7.9,
    "avg_score": 93.3,
    "countries": [
     "Italy"
@@ -8087,7 +8171,7 @@
    "wines": 2,
    "bottles": 4,
    "paid": 0.0,
-   "value": 338.35,
+   "value": 333.57,
    "appreciation_pct": null,
    "avg_score": 92.8,
    "countries": [
@@ -8143,22 +8227,6 @@
    }
   },
   {
-   "name": "Laurent-Perrier",
-   "wines": 1,
-   "bottles": 3,
-   "paid": 285.0,
-   "value": 308.14,
-   "appreciation_pct": 8.1,
-   "avg_score": 94.6,
-   "countries": [
-    "France"
-   ],
-   "regions": [
-    "Champagne"
-   ],
-   "wikidata": null
-  },
-  {
    "name": "Roc de Cambes",
    "wines": 1,
    "bottles": 6,
@@ -8191,6 +8259,22 @@
    "wikidata": null
   },
   {
+   "name": "Laurent-Perrier",
+   "wines": 1,
+   "bottles": 3,
+   "paid": 285.0,
+   "value": 301.1,
+   "appreciation_pct": 5.6,
+   "avg_score": 94.6,
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Champagne"
+   ],
+   "wikidata": null
+  },
+  {
    "name": "Sadie Family",
    "wines": 1,
    "bottles": 3,
@@ -8207,28 +8291,12 @@
    "wikidata": null
   },
   {
-   "name": "Château Lagrange (St. Julien)",
-   "wines": 1,
-   "bottles": 6,
-   "paid": 306.0,
-   "value": 263.04,
-   "appreciation_pct": -14.0,
-   "avg_score": 91.3,
-   "countries": [
-    "France"
-   ],
-   "regions": [
-    "Bordeaux"
-   ],
-   "wikidata": null
-  },
-  {
    "name": "Château Cantenac Brown",
    "wines": 1,
    "bottles": 6,
    "paid": 306.0,
-   "value": 258.69,
-   "appreciation_pct": -15.5,
+   "value": 268.86,
+   "appreciation_pct": -12.1,
    "avg_score": 87.9,
    "countries": [
     "France"
@@ -8243,6 +8311,22 @@
     "lon": -0.679175,
     "wikipedia_url": "https://en.wikipedia.org/wiki/Château_Cantenac-Brown"
    }
+  },
+  {
+   "name": "Château Lagrange (St. Julien)",
+   "wines": 1,
+   "bottles": 6,
+   "paid": 306.0,
+   "value": 263.04,
+   "appreciation_pct": -14.0,
+   "avg_score": 91.3,
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Bordeaux"
+   ],
+   "wikidata": null
   },
   {
    "name": "Domaine de Bellene",
@@ -8677,8 +8761,8 @@
    "wines": 1,
    "bottles": 1,
    "paid": 23.33,
-   "value": 38.89,
-   "appreciation_pct": 66.7,
+   "value": 38.18,
+   "appreciation_pct": 63.7,
    "avg_score": 91.4,
    "countries": [
     "Spain"
@@ -8921,7 +9005,7 @@
    "paid": 0.0,
    "value": 17.67,
    "appreciation_pct": null,
-   "avg_score": 88.5,
+   "avg_score": 87.8,
    "countries": [
     "France"
    ],
@@ -8995,9 +9079,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 95.0,
-   "value_bottle": 102.71,
+   "value_bottle": 100.37,
    "total_paid": 285.0,
-   "total_value": 308.14,
+   "total_value": 301.1,
    "avg_critic_score": 94.6,
    "my_score": null,
    "critic_scores": {
@@ -9006,7 +9090,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2037,
-   "appreciation_pct": 8.1,
+   "appreciation_pct": 5.7,
    "body": "Light",
    "tannin": "None",
    "pairings": [
@@ -9035,9 +9119,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 268.0,
-   "value_bottle": 463.21,
+   "value_bottle": 478.99,
    "total_paid": 1608.0,
-   "total_value": 2779.28,
+   "total_value": 2873.92,
    "avg_critic_score": 94.7,
    "my_score": null,
    "critic_scores": {
@@ -9046,7 +9130,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2057,
-   "appreciation_pct": 72.8,
+   "appreciation_pct": 78.7,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -9065,8 +9149,8 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7086.06,
-   "appreciation_pct": 40.2,
+   "value": 7180.7,
+   "appreciation_pct": 42.0,
    "avg_score": 93.5,
    "countries": [
     "Australia"
@@ -9087,8 +9171,8 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7086.06,
-   "appreciation_pct": 40.2,
+   "value": 7180.7,
+   "appreciation_pct": 42.0,
    "avg_score": 93.5,
    "countries": [
     "Australia"
@@ -9105,7 +9189,7 @@
    }
   },
   "avg_bottle_price_paid": 74.13,
-  "avg_bottle_value_now": 99.74,
+  "avg_bottle_value_now": 99.8,
   "avg_cellar_age_years": 17.3,
   "largest_single_purchase": {
    "date": "2026-03-06",
@@ -9135,7 +9219,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 566
+    "days_held": 567
    },
    {
     "iWine": "4986829",
@@ -9143,7 +9227,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 538
+    "days_held": 539
    },
    {
     "iWine": "4390612",
@@ -9151,7 +9235,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 534
+    "days_held": 535
    },
    {
     "iWine": "4641506",
@@ -9159,7 +9243,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 512
+    "days_held": 513
    },
    {
     "iWine": "4638895",
@@ -9167,7 +9251,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 512
+    "days_held": 513
    },
    {
     "iWine": "4876898",
@@ -9175,7 +9259,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 503
+    "days_held": 504
    },
    {
     "iWine": "4547984",
@@ -9183,7 +9267,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 503
+    "days_held": 504
    },
    {
     "iWine": "3709255",
@@ -9191,7 +9275,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 503
+    "days_held": 504
    },
    {
     "iWine": "5271148",
@@ -9199,7 +9283,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 503
+    "days_held": 504
    },
    {
     "iWine": "4638813",
@@ -9207,16 +9291,16 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 502
+    "days_held": 503
    }
   ],
-  "total_appreciation_pct": 34.5
+  "total_appreciation_pct": 34.6
  },
  "map_countries": [
   {
    "name": "France",
    "bottles": 126,
-   "value": 11467.950000000003,
+   "value": 11393.240000000003,
    "wines": 32,
    "lat": 46.6,
    "lon": 2.2
@@ -9224,7 +9308,7 @@
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7384.760000000002,
+   "value": 7479.4000000000015,
    "wines": 8,
    "lat": -33.9,
    "lon": 143.9
@@ -9232,7 +9316,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4364.360000000001,
+   "value": 4363.070000000001,
    "wines": 18,
    "lat": 42.8,
    "lon": 12.6
@@ -9240,7 +9324,7 @@
   {
    "name": "Spain",
    "bottles": 13,
-   "value": 2655.01,
+   "value": 2654.3,
    "wines": 7,
    "lat": 40.3,
    "lon": -3.7
@@ -17360,7 +17444,7 @@
     "date": "2026-11-01",
     "month": "2026-11",
     "rating": 93.0,
-    "community_score": 92.2816901408451,
+    "community_score": 92.3055555555556,
     "delta": 0.7,
     "notes_text": ""
    },
@@ -17648,7 +17732,7 @@
     "date": "2026-09-06",
     "month": "2026-09",
     "rating": 94.0,
-    "community_score": 92.2816901408451,
+    "community_score": 92.3055555555556,
     "delta": 1.7,
     "notes_text": ""
    },
@@ -18002,7 +18086,7 @@
     "date": "2026-11-01",
     "month": "2026-11",
     "rating": 93.0,
-    "community_score": 92.2816901408451,
+    "community_score": 92.3055555555556,
     "delta": 0.7,
     "notes_text": ""
    },
@@ -18290,7 +18374,7 @@
     "date": "2026-09-06",
     "month": "2026-09",
     "rating": 94.0,
-    "community_score": 92.2816901408451,
+    "community_score": 92.3055555555556,
     "delta": 1.7,
     "notes_text": ""
    },
@@ -19042,7 +19126,7 @@
     "date": "2026-07-22",
     "month": "2026-07",
     "rating": 93.0,
-    "community_score": 92.2816901408451,
+    "community_score": 92.3055555555556,
     "delta": 0.7,
     "notes_text": ""
    },
@@ -19138,8 +19222,8 @@
     "date": "2026-07-17",
     "month": "2026-07",
     "rating": 91.0,
-    "community_score": 92.0555555555556,
-    "delta": -1.1,
+    "community_score": 92.1578947368421,
+    "delta": -1.2,
     "notes_text": ""
    },
    {
@@ -19586,7 +19670,7 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 89.0,
-    "community_score": 92.3269230769231,
+    "community_score": 92.3248407643312,
     "delta": -3.3,
     "notes_text": ""
    },
@@ -20066,7 +20150,7 @@
     "date": "2026-03-06",
     "month": "2026-03",
     "rating": 92.0,
-    "community_score": 93.5040650406504,
+    "community_score": 93.5141700404858,
     "delta": -1.5,
     "notes_text": ""
    },
@@ -20354,8 +20438,8 @@
     "date": "2026-01-18",
     "month": "2026-01",
     "rating": 88.0,
-    "community_score": 91.0,
-    "delta": -3.0,
+    "community_score": 91.25,
+    "delta": -3.2,
     "notes_text": ""
    },
    {
@@ -20914,8 +20998,8 @@
     "date": "2025-08-22",
     "month": "2025-08",
     "rating": 85.0,
-    "community_score": 85.0,
-    "delta": 0.0,
+    "community_score": 85.5,
+    "delta": -0.5,
     "notes_text": ""
    },
    {
@@ -22466,7 +22550,7 @@
     "date": "2025-06-02",
     "month": "2025-06",
     "rating": 92.0,
-    "community_score": 93.0773809523809,
+    "community_score": 93.0769230769231,
     "delta": -1.1,
     "notes_text": ""
    },
@@ -25634,7 +25718,7 @@
     "date": "2025-05-30",
     "month": "2025-05",
     "rating": 98.0,
-    "community_score": 95.5069252077562,
+    "community_score": 95.5055248618785,
     "delta": 2.5,
     "notes_text": ""
    },
