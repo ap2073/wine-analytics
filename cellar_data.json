@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-28T15:24:28.852347+00:00",
+ "generated_at": "2026-11-29T15:26:35.332502+00:00",
  "current_year": 2026,
  "summary": {
   "total_bottles": 292,
   "total_wines": 89,
-  "total_value": 29141.56,
+  "total_value": 29143.51,
   "total_paid": 21647.25,
   "countries": 12,
   "avg_critic_score": 91.3
@@ -13,19 +13,19 @@
   {
    "name": "France",
    "bottles": 126,
-   "value": 11393.240000000003,
+   "value": 11398.700000000003,
    "wines": 32
   },
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7479.4000000000015,
+   "value": 7483.82,
    "wines": 8
   },
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4363.070000000001,
+   "value": 4355.14,
    "wines": 18
   },
   {
@@ -87,13 +87,13 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 103,
-   "value": 10172.999999999998,
+   "value": 10164.119999999997,
    "wines": 27
   },
   {
    "name": "Syrah",
    "bottles": 33,
-   "value": 6805.18,
+   "value": 6809.59,
    "wines": 6
   },
   {
@@ -111,13 +111,13 @@
   {
    "name": "Sangiovese",
    "bottles": 29,
-   "value": 1918.0699999999997,
+   "value": 1924.48,
    "wines": 6
   },
   {
    "name": "Pinot Noir",
    "bottles": 12,
-   "value": 850.6600000000001,
+   "value": 851.08,
    "wines": 4
   },
   {
@@ -135,7 +135,7 @@
   {
    "name": "Red Blend",
    "bottles": 8,
-   "value": 438.68,
+   "value": 438.27000000000004,
    "wines": 4
   },
   {
@@ -209,19 +209,19 @@
   {
    "name": "Bordeaux",
    "bottles": 90,
-   "value": 8617.999999999998,
+   "value": 8623.46,
    "wines": 20
   },
   {
    "name": "South Australia",
    "bottles": 25,
-   "value": 7350.910000000001,
+   "value": 7354.91,
    "wines": 6
   },
   {
    "name": "Tuscany",
    "bottles": 35,
-   "value": 3346.27,
+   "value": 3338.34,
    "wines": 7
   },
   {
@@ -336,7 +336,7 @@
   {
    "name": "Red",
    "bottles": 256,
-   "value": 27210.819999999992
+   "value": 27212.769999999997
   },
   {
    "name": "Orange",
@@ -353,7 +353,7 @@
   {
    "name": "Red",
    "bottles": 250,
-   "value": 26794.259999999995
+   "value": 26796.209999999992
   },
   {
    "name": "Fortified",
@@ -380,7 +380,7 @@
   {
    "name": "Penfolds",
    "bottles": 19,
-   "value": 7180.700000000001,
+   "value": 7184.7,
    "wines": 4
   },
   {
@@ -392,13 +392,13 @@
   {
    "name": "Château Pontet-Canet",
    "bottles": 11,
-   "value": 1588.4499999999998,
+   "value": 1595.65,
    "wines": 2
   },
   {
    "name": "Tenuta San Guido",
    "bottles": 6,
-   "value": 1428.2,
+   "value": 1413.86,
    "wines": 1
   },
   {
@@ -416,7 +416,7 @@
   {
    "name": "Château Troplong Mondot",
    "bottles": 9,
-   "value": 859.96,
+   "value": 859.25,
    "wines": 2
   },
   {
@@ -434,7 +434,7 @@
   {
    "name": "Château Lynch-Bages",
    "bottles": 4,
-   "value": 657.96,
+   "value": 657.2,
    "wines": 1
   },
   {
@@ -464,7 +464,7 @@
   {
    "name": "San Polino",
    "bottles": 8,
-   "value": 487.0,
+   "value": 489.21000000000004,
    "wines": 2
   }
  ],
@@ -472,17 +472,17 @@
   {
    "name": "Cellar",
    "bottles": 67,
-   "value": 4786.06
+   "value": 4792.509999999999
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6428.04
+   "value": 6435.22
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 17927.46
+   "value": 17915.78
   }
  ],
  "drinking_window": {
@@ -1415,7 +1415,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "3485127",
@@ -1476,9 +1480,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 268.0,
-   "value_bottle": 478.99,
+   "value_bottle": 479.72,
    "total_paid": 1608.0,
-   "total_value": 2873.92,
+   "total_value": 2878.33,
    "avg_critic_score": 94.7,
    "my_score": null,
    "critic_scores": {
@@ -1487,7 +1491,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2057,
-   "appreciation_pct": 78.7,
+   "appreciation_pct": 79.0,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -1499,7 +1503,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "5322676",
@@ -1662,7 +1670,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "5774384",
@@ -1718,9 +1730,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 238.03,
+   "value_bottle": 235.64,
    "total_paid": 1164.0,
-   "total_value": 1428.2,
+   "total_value": 1413.86,
    "avg_critic_score": 94.0,
    "my_score": null,
    "critic_scores": {
@@ -1729,7 +1741,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 22.7,
+   "appreciation_pct": 21.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -1758,9 +1770,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 108.0,
-   "value_bottle": 164.49,
+   "value_bottle": 164.3,
    "total_paid": 432.0,
-   "total_value": 657.96,
+   "total_value": 657.2,
    "avg_critic_score": 93.6,
    "my_score": 92.0,
    "critic_scores": {
@@ -1770,7 +1782,7 @@
    },
    "begin_consume": 2021,
    "end_consume": 2047,
-   "appreciation_pct": 52.3,
+   "appreciation_pct": 52.1,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -1899,46 +1911,6 @@
    "wiki": null
   },
   {
-   "iWine": "3984055",
-   "wine": "Château Les Carmes Haut-Brion",
-   "vintage": "2020",
-   "producer": "Château Les Carmes Haut-Brion",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Graves",
-   "appellation": "Pessac-Léognan",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 71.67,
-   "value_bottle": 109.15,
-   "total_paid": 430.02,
-   "total_value": 654.88,
-   "avg_critic_score": 93.4,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 85.0,
-    "DR": 100.0
-   },
-   "begin_consume": 2030,
-   "end_consume": 2053,
-   "appreciation_pct": 52.3,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "3657038",
    "wine": "Domaine de Chevalier Blanc",
    "vintage": "2019",
@@ -1993,9 +1965,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 57.0,
-   "value_bottle": 61.52,
+   "value_bottle": 62.22,
    "total_paid": 342.0,
-   "total_value": 369.12,
+   "total_value": 373.32,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -2004,7 +1976,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2040,
-   "appreciation_pct": 7.9,
+   "appreciation_pct": 9.2,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -2016,7 +1988,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "1399146",
@@ -2056,11 +2032,47 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Muscat is the capital and most populous city of Oman. It is the seat of the Governorate of Muscat. According to the National Centre for Statistics and Information (NCSI), the population of the Muscat Governorate in 2022 was 1.72 million. The metropolitan area includes six provinces, called wilayat, and spans approximately 6,500 km2 (2,500 sq mi). The Hajar Mountains dominate the view from Muscat. The city lies on the Gulf of Oman, near the strategically important Strait of…",
-    "url": "https://en.wikipedia.org/wiki/Muscat",
-    "title": "Muscat"
-   }
+   "wiki": null
+  },
+  {
+   "iWine": "3984055",
+   "wine": "Château Les Carmes Haut-Brion",
+   "vintage": "2020",
+   "producer": "Château Les Carmes Haut-Brion",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Graves",
+   "appellation": "Pessac-Léognan",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 71.67,
+   "value_bottle": 109.15,
+   "total_paid": 430.02,
+   "total_value": 654.88,
+   "avg_critic_score": 93.3,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 85.0,
+    "DR": 100.0
+   },
+   "begin_consume": 2030,
+   "end_consume": 2053,
+   "appreciation_pct": 52.3,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
   },
   {
    "iWine": "3778984",
@@ -2123,9 +2135,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 268.0,
-   "value_bottle": 478.99,
+   "value_bottle": 479.72,
    "total_paid": 1608.0,
-   "total_value": 2873.92,
+   "total_value": 2878.33,
    "avg_critic_score": 94.7,
    "my_score": null,
    "critic_scores": {
@@ -2134,7 +2146,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2057,
-   "appreciation_pct": 78.7,
+   "appreciation_pct": 79.0,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -2146,7 +2158,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "1223731",
@@ -2185,7 +2201,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "3485127",
@@ -2334,9 +2354,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 238.03,
+   "value_bottle": 235.64,
    "total_paid": 1164.0,
-   "total_value": 1428.2,
+   "total_value": 1413.86,
    "avg_critic_score": 94.0,
    "my_score": null,
    "critic_scores": {
@@ -2345,7 +2365,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 22.7,
+   "appreciation_pct": 21.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2414,9 +2434,9 @@
    "location": "Cellar",
    "quantity": 5,
    "price_paid_bottle": 136.0,
-   "value_bottle": 206.9,
+   "value_bottle": 208.34,
    "total_paid": 680.0,
-   "total_value": 1034.52,
+   "total_value": 1041.72,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -2425,7 +2445,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 52.1,
+   "appreciation_pct": 53.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2494,9 +2514,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 108.0,
-   "value_bottle": 164.49,
+   "value_bottle": 164.3,
    "total_paid": 432.0,
-   "total_value": 657.96,
+   "total_value": 657.2,
    "avg_critic_score": 93.6,
    "my_score": 92.0,
    "critic_scores": {
@@ -2506,7 +2526,7 @@
    },
    "begin_consume": 2021,
    "end_consume": 2047,
-   "appreciation_pct": 52.3,
+   "appreciation_pct": 52.1,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2558,7 +2578,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "2925612",
@@ -2598,7 +2622,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "4495677",
@@ -2680,7 +2708,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
+    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
+    "title": "Pinot noir"
+   }
   },
   {
    "iWine": "2656322",
@@ -3013,11 +3045,11 @@
   {
    "name": "Restaurant",
    "total": 94.7,
-   "bottles": 265,
-   "orders": 265
+   "bottles": 266,
+   "orders": 266
   }
  ],
- "total_purchases": 441,
+ "total_purchases": 442,
  "wines": [
   {
    "iWine": "5159319",
@@ -3093,7 +3125,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
+    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
+    "title": "Pinot noir"
+   }
   },
   {
    "iWine": "4561939",
@@ -3132,7 +3168,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
+    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
+    "title": "Pinot noir"
+   }
   },
   {
    "iWine": "5743674",
@@ -3246,7 +3286,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "4876898",
@@ -3286,7 +3330,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "3661490",
@@ -3407,7 +3455,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "2329330",
@@ -3567,11 +3619,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Montepulciano is a medieval and Renaissance hill town and comune in the Italian province of Siena in southern Tuscany. It sits high on a 605-metre (1,985 ft) limestone ridge, 13 kilometres (8 mi) east of Pienza, 70 kilometres (43 mi) southeast of Siena, 124 kilometres (77 mi) southeast of Florence, and 186 kilometres (116 mi) north of Rome by car.",
-    "url": "https://en.wikipedia.org/wiki/Montepulciano",
-    "title": "Montepulciano"
-   }
+   "wiki": null
   },
   {
    "iWine": "4641506",
@@ -3712,9 +3760,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 57.0,
-   "value_bottle": 61.52,
+   "value_bottle": 62.22,
    "total_paid": 342.0,
-   "total_value": 369.12,
+   "total_value": 373.32,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -3723,7 +3771,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2040,
-   "appreciation_pct": 7.9,
+   "appreciation_pct": 9.2,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -3735,7 +3783,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "3661320",
@@ -3935,7 +3987,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "3874272",
@@ -3972,7 +4028,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
+    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
+    "title": "Pinot noir"
+   }
   },
   {
    "iWine": "5855672",
@@ -4170,7 +4230,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "2925612",
@@ -4210,7 +4274,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "2856200",
@@ -4331,11 +4399,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Muscat is the capital and most populous city of Oman. It is the seat of the Governorate of Muscat. According to the National Centre for Statistics and Information (NCSI), the population of the Muscat Governorate in 2022 was 1.72 million. The metropolitan area includes six provinces, called wilayat, and spans approximately 6,500 km2 (2,500 sq mi). The Hajar Mountains dominate the view from Muscat. The city lies on the Gulf of Oman, near the strategically important Strait of…",
-    "url": "https://en.wikipedia.org/wiki/Muscat",
-    "title": "Muscat"
-   }
+   "wiki": null
   },
   {
    "iWine": "4800037",
@@ -4474,9 +4538,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 51.0,
-   "value_bottle": 43.84,
+   "value_bottle": 44.09,
    "total_paid": 306.0,
-   "total_value": 263.04,
+   "total_value": 264.52,
    "avg_critic_score": 91.3,
    "my_score": null,
    "critic_scores": {
@@ -4485,7 +4549,7 @@
    },
    "begin_consume": 2027,
    "end_consume": 2045,
-   "appreciation_pct": -14.0,
+   "appreciation_pct": -13.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4554,9 +4618,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.33,
-   "value_bottle": 31.91,
+   "value_bottle": 31.62,
    "total_paid": 109.98,
-   "total_value": 191.47,
+   "total_value": 189.72,
    "avg_critic_score": 87.7,
    "my_score": null,
    "critic_scores": {
@@ -4565,7 +4629,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2044,
-   "appreciation_pct": 74.1,
+   "appreciation_pct": 72.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4717,7 +4781,7 @@
    "value_bottle": 109.15,
    "total_paid": 430.02,
    "total_value": 654.88,
-   "avg_critic_score": 93.4,
+   "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
     "JR": 85.0,
@@ -4754,9 +4818,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 108.0,
-   "value_bottle": 164.49,
+   "value_bottle": 164.3,
    "total_paid": 432.0,
-   "total_value": 657.96,
+   "total_value": 657.2,
    "avg_critic_score": 93.6,
    "my_score": 92.0,
    "critic_scores": {
@@ -4766,7 +4830,7 @@
    },
    "begin_consume": 2021,
    "end_consume": 2047,
-   "appreciation_pct": 52.3,
+   "appreciation_pct": 52.1,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4815,11 +4879,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Montepulciano is a medieval and Renaissance hill town and comune in the Italian province of Siena in southern Tuscany. It sits high on a 605-metre (1,985 ft) limestone ridge, 13 kilometres (8 mi) east of Pienza, 70 kilometres (43 mi) southeast of Siena, 124 kilometres (77 mi) southeast of Florence, and 186 kilometres (116 mi) north of Rome by car.",
-    "url": "https://en.wikipedia.org/wiki/Montepulciano",
-    "title": "Montepulciano"
-   }
+   "wiki": null
   },
   {
    "iWine": "4547984",
@@ -5158,9 +5218,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 49.19,
+   "value_bottle": 48.78,
    "total_paid": 0.0,
-   "total_value": 49.19,
+   "total_value": 48.78,
    "avg_critic_score": 92.2,
    "my_score": null,
    "critic_scores": {
@@ -5264,7 +5324,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "4316519",
@@ -5281,9 +5345,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 268.0,
-   "value_bottle": 478.99,
+   "value_bottle": 479.72,
    "total_paid": 1608.0,
-   "total_value": 2873.92,
+   "total_value": 2878.33,
    "avg_critic_score": 94.7,
    "my_score": null,
    "critic_scores": {
@@ -5292,7 +5356,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2057,
-   "appreciation_pct": 78.7,
+   "appreciation_pct": 79.0,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -5304,7 +5368,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "5370346",
@@ -5361,9 +5429,9 @@
    "location": "Cellar",
    "quantity": 5,
    "price_paid_bottle": 136.0,
-   "value_bottle": 206.9,
+   "value_bottle": 208.34,
    "total_paid": 680.0,
-   "total_value": 1034.52,
+   "total_value": 1041.72,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -5372,7 +5440,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 52.1,
+   "appreciation_pct": 53.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5463,7 +5531,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "4520343",
@@ -5796,9 +5868,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 238.03,
+   "value_bottle": 235.64,
    "total_paid": 1164.0,
-   "total_value": 1428.2,
+   "total_value": 1413.86,
    "avg_critic_score": 94.0,
    "my_score": null,
    "critic_scores": {
@@ -5807,7 +5879,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 22.7,
+   "appreciation_pct": 21.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5836,9 +5908,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 48.0,
-   "value_bottle": 56.32,
+   "value_bottle": 56.69,
    "total_paid": 288.0,
-   "total_value": 337.9,
+   "total_value": 340.11,
    "avg_critic_score": 93.0,
    "my_score": null,
    "critic_scores": {
@@ -5847,7 +5919,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2042,
-   "appreciation_pct": 17.3,
+   "appreciation_pct": 18.1,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -5859,7 +5931,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "5271148",
@@ -5899,7 +5975,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "5855674",
@@ -6144,9 +6224,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 52.81,
+   "value_bottle": 53.23,
    "total_paid": 0.0,
-   "total_value": 52.81,
+   "total_value": 53.23,
    "avg_critic_score": 90.2,
    "my_score": 90.0,
    "critic_scores": {
@@ -6167,7 +6247,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
+    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
+    "title": "Pinot noir"
+   }
   },
   {
    "iWine": "4638895",
@@ -6223,9 +6307,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 74.0,
-   "value_bottle": 78.86,
+   "value_bottle": 78.62,
    "total_paid": 222.0,
-   "total_value": 236.57,
+   "total_value": 235.86,
    "avg_critic_score": 92.5,
    "my_score": null,
    "critic_scores": {
@@ -6234,7 +6318,7 @@
    },
    "begin_consume": 2032,
    "end_consume": 2054,
-   "appreciation_pct": 6.6,
+   "appreciation_pct": 6.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6629,9 +6713,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 268.0,
-   "value_bottle": 478.99,
+   "value_bottle": 479.72,
    "total_paid": 1608.0,
-   "total_value": 2873.92,
+   "total_value": 2878.33,
    "avg_critic_score": 94.7,
    "my_score": null,
    "critic_scores": {
@@ -6640,7 +6724,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2057,
-   "appreciation_pct": 78.7,
+   "appreciation_pct": 79.0,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -6652,47 +6736,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
-  },
-  {
-   "iWine": "4638813",
-   "wine": "Château Laroque Saint-Émilion Grand Cru",
-   "vintage": "2022",
-   "producer": "Château Laroque",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Libournais",
-   "appellation": "Saint-Émilion Grand Cru",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 18.33,
-   "value_bottle": 31.91,
-   "total_paid": 109.98,
-   "total_value": 191.47,
-   "avg_critic_score": 87.7,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 72.5,
-    "DR": 97.0
-   },
-   "begin_consume": 2028,
-   "end_consume": 2044,
-   "appreciation_pct": 74.1,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "2925612",
@@ -6732,7 +6780,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "4641506",
@@ -6761,6 +6813,46 @@
    "begin_consume": 2029,
    "end_consume": 2048,
    "appreciation_pct": 72.7,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "4638813",
+   "wine": "Château Laroque Saint-Émilion Grand Cru",
+   "vintage": "2022",
+   "producer": "Château Laroque",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Libournais",
+   "appellation": "Saint-Émilion Grand Cru",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 18.33,
+   "value_bottle": 31.62,
+   "total_paid": 109.98,
+   "total_value": 189.72,
+   "avg_critic_score": 87.7,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 72.5,
+    "DR": 97.0
+   },
+   "begin_consume": 2028,
+   "end_consume": 2044,
+   "appreciation_pct": 72.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7021,6 +7113,46 @@
    }
   },
   {
+   "iWine": "874157",
+   "wine": "Château Pontet-Canet",
+   "vintage": "2009",
+   "producer": "Château Pontet-Canet",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Pauillac",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar",
+   "quantity": 5,
+   "price_paid_bottle": 136.0,
+   "value_bottle": 208.34,
+   "total_paid": 680.0,
+   "total_value": 1041.72,
+   "avg_critic_score": 90.5,
+   "my_score": 93.0,
+   "critic_scores": {
+    "JR": 80.0,
+    "DR": 96.0
+   },
+   "begin_consume": 2022,
+   "end_consume": 2054,
+   "appreciation_pct": 53.2,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
+   },
+   "wiki": null
+  },
+  {
    "iWine": "3984055",
    "wine": "Château Les Carmes Haut-Brion",
    "vintage": "2020",
@@ -7038,7 +7170,7 @@
    "value_bottle": 109.15,
    "total_paid": 430.02,
    "total_value": 654.88,
-   "avg_critic_score": 93.4,
+   "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
     "JR": 85.0,
@@ -7075,9 +7207,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 108.0,
-   "value_bottle": 164.49,
+   "value_bottle": 164.3,
    "total_paid": 432.0,
-   "total_value": 657.96,
+   "total_value": 657.2,
    "avg_critic_score": 93.6,
    "my_score": 92.0,
    "critic_scores": {
@@ -7087,46 +7219,6 @@
    },
    "begin_consume": 2021,
    "end_consume": 2047,
-   "appreciation_pct": 52.3,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
-   },
-   "wiki": null
-  },
-  {
-   "iWine": "874157",
-   "wine": "Château Pontet-Canet",
-   "vintage": "2009",
-   "producer": "Château Pontet-Canet",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Pauillac",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar",
-   "quantity": 5,
-   "price_paid_bottle": 136.0,
-   "value_bottle": 206.9,
-   "total_paid": 680.0,
-   "total_value": 1034.52,
-   "avg_critic_score": 90.5,
-   "my_score": 93.0,
-   "critic_scores": {
-    "JR": 80.0,
-    "DR": 96.0
-   },
-   "begin_consume": 2022,
-   "end_consume": 2054,
    "appreciation_pct": 52.1,
    "body": "Medium",
    "tannin": "Medium",
@@ -7356,9 +7448,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 51.0,
-   "value_bottle": 43.84,
+   "value_bottle": 44.09,
    "total_paid": 306.0,
-   "total_value": 263.04,
+   "total_value": 264.52,
    "avg_critic_score": 91.3,
    "my_score": null,
    "critic_scores": {
@@ -7367,7 +7459,7 @@
    },
    "begin_consume": 2027,
    "end_consume": 2045,
-   "appreciation_pct": -14.0,
+   "appreciation_pct": -13.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7496,7 +7588,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "5855672",
@@ -7611,7 +7707,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "4800037",
@@ -7819,8 +7919,8 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7180.7,
-   "appreciation_pct": 42.0,
+   "value": 7184.7,
+   "appreciation_pct": 42.1,
    "avg_score": 93.5,
    "countries": [
     "Australia"
@@ -7850,21 +7950,15 @@
    "regions": [
     "Castilla y León"
    ],
-   "wikidata": {
-    "description": "Spanish winery in the ribera del duero",
-    "founded": 1864,
-    "lat": null,
-    "lon": null,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Vega_Sicilia"
-   }
+   "wikidata": null
   },
   {
    "name": "Château Pontet-Canet",
    "wines": 2,
    "bottles": 11,
    "paid": 980.0,
-   "value": 1588.45,
-   "appreciation_pct": 62.1,
+   "value": 1595.65,
+   "appreciation_pct": 62.8,
    "avg_score": 90.9,
    "countries": [
     "France"
@@ -7885,8 +7979,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 1164.0,
-   "value": 1428.2,
-   "appreciation_pct": 22.7,
+   "value": 1413.86,
+   "appreciation_pct": 21.5,
    "avg_score": 94.0,
    "countries": [
     "Italy"
@@ -7945,7 +8039,7 @@
    "wines": 2,
    "bottles": 9,
    "paid": 856.98,
-   "value": 859.96,
+   "value": 859.25,
    "appreciation_pct": 0.3,
    "avg_score": 91.2,
    "countries": [
@@ -7993,8 +8087,8 @@
    "wines": 1,
    "bottles": 4,
    "paid": 432.0,
-   "value": 657.96,
-   "appreciation_pct": 52.3,
+   "value": 657.2,
+   "appreciation_pct": 52.1,
    "avg_score": 93.6,
    "countries": [
     "France"
@@ -8017,7 +8111,7 @@
    "paid": 430.02,
    "value": 654.88,
    "appreciation_pct": 52.3,
-   "avg_score": 93.4,
+   "avg_score": 93.3,
    "countries": [
     "France"
    ],
@@ -8091,8 +8185,8 @@
    "wines": 2,
    "bottles": 8,
    "paid": 422.0,
-   "value": 487.0,
-   "appreciation_pct": 15.4,
+   "value": 489.21,
+   "appreciation_pct": 15.9,
    "avg_score": 93.1,
    "countries": [
     "Italy"
@@ -8119,6 +8213,22 @@
    "wikidata": null
   },
   {
+   "name": "Conti Costanti",
+   "wines": 1,
+   "bottles": 6,
+   "paid": 342.0,
+   "value": 373.32,
+   "appreciation_pct": 9.2,
+   "avg_score": 93.3,
+   "countries": [
+    "Italy"
+   ],
+   "regions": [
+    "Tuscany"
+   ],
+   "wikidata": null
+  },
+  {
    "name": "Roccolo Grassi",
    "wines": 1,
    "bottles": 6,
@@ -8135,28 +8245,12 @@
    "wikidata": null
   },
   {
-   "name": "Conti Costanti",
-   "wines": 1,
-   "bottles": 6,
-   "paid": 342.0,
-   "value": 369.12,
-   "appreciation_pct": 7.9,
-   "avg_score": 93.3,
-   "countries": [
-    "Italy"
-   ],
-   "regions": [
-    "Tuscany"
-   ],
-   "wikidata": null
-  },
-  {
    "name": "Château Laroque",
    "wines": 2,
    "bottles": 12,
    "paid": 217.98,
-   "value": 364.55,
-   "appreciation_pct": 67.2,
+   "value": 362.8,
+   "appreciation_pct": 66.4,
    "avg_score": 88.9,
    "countries": [
     "France"
@@ -8317,8 +8411,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 306.0,
-   "value": 263.04,
-   "appreciation_pct": -14.0,
+   "value": 264.52,
+   "appreciation_pct": -13.6,
    "avg_score": 91.3,
    "countries": [
     "France"
@@ -8636,13 +8730,7 @@
    "regions": [
     "Rhône"
    ],
-   "wikidata": {
-    "description": "Winery",
-    "founded": null,
-    "lat": 44.0496,
-    "lon": 4.85836,
-    "wikipedia_url": null
-   }
+   "wikidata": null
   },
   {
    "name": "Othello",
@@ -8713,7 +8801,7 @@
    "wines": 1,
    "bottles": 1,
    "paid": 0.0,
-   "value": 52.81,
+   "value": 53.23,
    "appreciation_pct": null,
    "avg_score": 90.2,
    "countries": [
@@ -9119,9 +9207,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 268.0,
-   "value_bottle": 478.99,
+   "value_bottle": 479.72,
    "total_paid": 1608.0,
-   "total_value": 2873.92,
+   "total_value": 2878.33,
    "avg_critic_score": 94.7,
    "my_score": null,
    "critic_scores": {
@@ -9130,7 +9218,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2057,
-   "appreciation_pct": 78.7,
+   "appreciation_pct": 79.0,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -9142,15 +9230,19 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   "biggest_producer_by_bottles": {
    "name": "Penfolds",
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7180.7,
-   "appreciation_pct": 42.0,
+   "value": 7184.7,
+   "appreciation_pct": 42.1,
    "avg_score": 93.5,
    "countries": [
     "Australia"
@@ -9171,8 +9263,8 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7180.7,
-   "appreciation_pct": 42.0,
+   "value": 7184.7,
+   "appreciation_pct": 42.1,
    "avg_score": 93.5,
    "countries": [
     "Australia"
@@ -9189,7 +9281,7 @@
    }
   },
   "avg_bottle_price_paid": 74.13,
-  "avg_bottle_value_now": 99.8,
+  "avg_bottle_value_now": 99.81,
   "avg_cellar_age_years": 17.3,
   "largest_single_purchase": {
    "date": "2026-03-06",
@@ -9209,9 +9301,9 @@
    "vintage": "2008"
   },
   "first_purchase_date": "2019-12-31",
-  "most_recent_purchase_date": "2026-11-22",
+  "most_recent_purchase_date": "2026-11-28",
   "most_visited_store": "Restaurant",
-  "total_orders": 441,
+  "total_orders": 442,
   "longest_held": [
    {
     "iWine": "4386234",
@@ -9219,7 +9311,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 567
+    "days_held": 568
    },
    {
     "iWine": "4986829",
@@ -9227,7 +9319,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 539
+    "days_held": 540
    },
    {
     "iWine": "4390612",
@@ -9235,7 +9327,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 535
+    "days_held": 536
    },
    {
     "iWine": "4641506",
@@ -9243,7 +9335,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 513
+    "days_held": 514
    },
    {
     "iWine": "4638895",
@@ -9251,7 +9343,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 513
+    "days_held": 514
    },
    {
     "iWine": "4876898",
@@ -9259,7 +9351,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 504
+    "days_held": 505
    },
    {
     "iWine": "4547984",
@@ -9267,7 +9359,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 504
+    "days_held": 505
    },
    {
     "iWine": "3709255",
@@ -9275,7 +9367,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 504
+    "days_held": 505
    },
    {
     "iWine": "5271148",
@@ -9283,7 +9375,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 504
+    "days_held": 505
    },
    {
     "iWine": "4638813",
@@ -9291,7 +9383,7 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 503
+    "days_held": 504
    }
   ],
   "total_appreciation_pct": 34.6
@@ -9300,7 +9392,7 @@
   {
    "name": "France",
    "bottles": 126,
-   "value": 11393.240000000003,
+   "value": 11398.700000000003,
    "wines": 32,
    "lat": 46.6,
    "lon": 2.2
@@ -9308,7 +9400,7 @@
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7479.4000000000015,
+   "value": 7483.82,
    "wines": 8,
    "lat": -33.9,
    "lon": 143.9
@@ -9316,7 +9408,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4363.070000000001,
+   "value": 4355.14,
    "wines": 18,
    "lat": 42.8,
    "lon": 12.6
@@ -9387,6 +9479,23 @@
   }
  ],
  "purchases": [
+  {
+   "date": "2026-11-28",
+   "year": 2026,
+   "month": "2026-11",
+   "store": "Restaurant",
+   "wine": "Ata Rangi Pinot Noir",
+   "producer": "Ata Rangi",
+   "country": "New Zealand",
+   "region": "North Island",
+   "quantity": 1,
+   "price_bottle": 0.0,
+   "total": 0.0,
+   "color": "Red",
+   "varietal": "Pinot Noir",
+   "iWine": "4643389",
+   "vintage": "2021"
+  },
   {
    "date": "2026-11-22",
    "year": 2026,
@@ -17204,7 +17313,7 @@
   "median_vintage": 2019
  },
  "tasting": {
-  "total_tastings": 506,
+  "total_tastings": 507,
   "avg_personal_rating": 85.4,
   "rating_stdev": 5.4,
   "avg_delta_vs_consensus": -1.5,
@@ -17284,10 +17393,26 @@
    },
    {
     "month": "2026-11",
-    "count": 10
+    "count": 11
    }
   ],
   "recent": [
+   {
+    "iWine": "4643389",
+    "wine": "Ata Rangi Pinot Noir",
+    "vintage": "2021",
+    "producer": "Ata Rangi",
+    "country": "New Zealand",
+    "region": "North Island",
+    "varietal": "Pinot Noir",
+    "color": "Red",
+    "date": "2026-11-28",
+    "month": "2026-11",
+    "rating": 93.0,
+    "community_score": 92.6923076923077,
+    "delta": 0.3,
+    "notes_text": ""
+   },
    {
     "iWine": "5399560",
     "wine": "Bodegas Ximénez-Spínola Delicado",
@@ -17911,25 +18036,25 @@
     "community_score": 91.0,
     "delta": 0.0,
     "notes_text": ""
-   },
-   {
-    "iWine": "5143361",
-    "wine": "Edi Sim&#269;i&#269; Duet Lex (formerly Riserva)",
-    "vintage": "2020",
-    "producer": "Edi Sim&#269;i&#269;",
-    "country": "Slovenia",
-    "region": "Primorska",
-    "varietal": "Red Bordeaux Blend",
-    "color": "Red",
-    "date": "2026-08-22",
-    "month": "2026-08",
-    "rating": 90.0,
-    "community_score": 92.3333333333333,
-    "delta": -2.3,
-    "notes_text": ""
    }
   ],
   "all": [
+   {
+    "iWine": "4643389",
+    "wine": "Ata Rangi Pinot Noir",
+    "vintage": "2021",
+    "producer": "Ata Rangi",
+    "country": "New Zealand",
+    "region": "North Island",
+    "varietal": "Pinot Noir",
+    "color": "Red",
+    "date": "2026-11-28",
+    "month": "2026-11",
+    "rating": 93.0,
+    "community_score": 92.6923076923077,
+    "delta": 0.3,
+    "notes_text": ""
+   },
    {
     "iWine": "5399560",
     "wine": "Bodegas Ximénez-Spínola Delicado",
@@ -19222,7 +19347,7 @@
     "date": "2026-07-17",
     "month": "2026-07",
     "rating": 91.0,
-    "community_score": 92.1578947368421,
+    "community_score": 92.15,
     "delta": -1.2,
     "notes_text": ""
    },
@@ -19510,7 +19635,7 @@
     "date": "2026-06-05",
     "month": "2026-06",
     "rating": 70.0,
-    "community_score": 91.0625,
+    "community_score": 91.1020408163265,
     "delta": -21.1,
     "notes_text": ""
    },
@@ -19830,7 +19955,7 @@
     "date": "2026-05-10",
     "month": "2026-05",
     "rating": 93.0,
-    "community_score": 95.4411764705882,
+    "community_score": 95.43906020558,
     "delta": -2.4,
     "notes_text": ""
    },
@@ -19894,7 +20019,7 @@
     "date": "2026-05-03",
     "month": "2026-05",
     "rating": 93.0,
-    "community_score": 93.3953185955787,
+    "community_score": 93.3929961089494,
     "delta": -0.4,
     "notes_text": ""
    },
@@ -20262,7 +20387,7 @@
     "date": "2026-02-14",
     "month": "2026-02",
     "rating": 87.0,
-    "community_score": 91.1078431372549,
+    "community_score": 91.0970873786408,
     "delta": -4.1,
     "notes_text": ""
    },
@@ -20326,7 +20451,7 @@
     "date": "2026-02-14",
     "month": "2026-02",
     "rating": 85.0,
-    "community_score": 90.2941176470588,
+    "community_score": 90.3333333333333,
     "delta": -5.3,
     "notes_text": ""
    },
@@ -26134,6 +26259,14 @@
      "verdict": "Neutral"
     },
     {
+     "name": "Pinot Noir",
+     "avg_rating": 87.0,
+     "tastings": 49,
+     "cellar_bottles": 12,
+     "cellar_pct": 4.1,
+     "verdict": "Neutral"
+    },
+    {
      "name": "Malvasia",
      "avg_rating": 87.0,
      "tastings": 2,
@@ -26155,14 +26288,6 @@
      "tastings": 19,
      "cellar_bottles": 6,
      "cellar_pct": 2.1,
-     "verdict": "Neutral"
-    },
-    {
-     "name": "Pinot Noir",
-     "avg_rating": 86.8,
-     "tastings": 48,
-     "cellar_bottles": 12,
-     "cellar_pct": 4.1,
      "verdict": "Neutral"
     },
     {
@@ -26457,8 +26582,8 @@
     },
     {
      "name": "New Zealand",
-     "avg_rating": 85.0,
-     "tastings": 32,
+     "avg_rating": 85.3,
+     "tastings": 33,
      "cellar_bottles": 9,
      "cellar_pct": 3.1,
      "verdict": "Neutral"
@@ -26714,6 +26839,14 @@
      "verdict": "Neutral"
     },
     {
+     "name": "North Island",
+     "avg_rating": 85.8,
+     "tastings": 12,
+     "cellar_bottles": 9,
+     "cellar_pct": 3.1,
+     "verdict": "Neutral"
+    },
+    {
      "name": "California",
      "avg_rating": 85.8,
      "tastings": 25,
@@ -26759,14 +26892,6 @@
      "tastings": 20,
      "cellar_bottles": 0,
      "cellar_pct": 0,
-     "verdict": "Neutral"
-    },
-    {
-     "name": "North Island",
-     "avg_rating": 85.1,
-     "tastings": 11,
-     "cellar_bottles": 9,
-     "cellar_pct": 3.1,
      "verdict": "Neutral"
     },
     {
@@ -26950,7 +27075,7 @@
     {
      "name": "Red",
      "avg_rating": 85.6,
-     "tastings": 352,
+     "tastings": 353,
      "cellar_bottles": 256,
      "cellar_pct": 87.7,
      "verdict": "Neutral"
@@ -27449,10 +27574,10 @@
   }
  },
  "consumption": {
-  "total_purchased_ever": 694,
+  "total_purchased_ever": 695,
   "total_remaining_ever": 292,
-  "total_consumed_ever": 402,
-  "consumed_pct": 57.9,
+  "total_consumed_ever": 403,
+  "consumed_pct": 58.0,
   "turnover_series": [
    {
     "year": 2019,
@@ -27491,7 +27616,7 @@
    },
    {
     "year": 2026,
-    "cumulative_purchased": 694,
+    "cumulative_purchased": 695,
     "cumulative_remaining": 292
    }
   ]
