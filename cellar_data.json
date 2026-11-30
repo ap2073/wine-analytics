@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-11-29T15:26:35.332502+00:00",
+ "generated_at": "2026-11-30T18:58:46.790800+00:00",
  "current_year": 2026,
  "summary": {
-  "total_bottles": 292,
+  "total_bottles": 291,
   "total_wines": 89,
-  "total_value": 29143.51,
-  "total_paid": 21647.25,
+  "total_value": 28899.57,
+  "total_paid": 21511.25,
   "countries": 12,
   "avg_critic_score": 91.3
  },
  "by_country": [
   {
    "name": "France",
-   "bottles": 126,
-   "value": 11398.700000000003,
+   "bottles": 125,
+   "value": 11133.990000000002,
    "wines": 32
   },
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7483.82,
+   "value": 7483.6900000000005,
    "wines": 8
   },
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4355.14,
+   "value": 4367.6,
    "wines": 18
   },
   {
@@ -49,7 +49,7 @@
   {
    "name": "Portugal",
    "bottles": 10,
-   "value": 553.5899999999999,
+   "value": 562.03,
    "wines": 5
   },
   {
@@ -86,14 +86,14 @@
  "by_varietal": [
   {
    "name": "Red Bordeaux Blend",
-   "bottles": 103,
-   "value": 10164.119999999997,
+   "bottles": 102,
+   "value": 9967.589999999997,
    "wines": 27
   },
   {
    "name": "Syrah",
    "bottles": 33,
-   "value": 6809.59,
+   "value": 6744.2300000000005,
    "wines": 6
   },
   {
@@ -111,13 +111,13 @@
   {
    "name": "Sangiovese",
    "bottles": 29,
-   "value": 1924.48,
+   "value": 1936.94,
    "wines": 6
   },
   {
    "name": "Pinot Noir",
    "bottles": 12,
-   "value": 851.08,
+   "value": 851.02,
    "wines": 4
   },
   {
@@ -129,13 +129,13 @@
   {
    "name": "Port Blend",
    "bottles": 8,
-   "value": 520.4,
+   "value": 528.84,
    "wines": 3
   },
   {
    "name": "Red Blend",
    "bottles": 8,
-   "value": 438.27000000000004,
+   "value": 438.2,
    "wines": 4
   },
   {
@@ -171,7 +171,7 @@
   {
    "name": "Grenache",
    "bottles": 6,
-   "value": 264.72,
+   "value": 261.9,
    "wines": 2
   },
   {
@@ -208,20 +208,20 @@
  "by_region": [
   {
    "name": "Bordeaux",
-   "bottles": 90,
-   "value": 8623.46,
+   "bottles": 89,
+   "value": 8426.929999999998,
    "wines": 20
   },
   {
    "name": "South Australia",
    "bottles": 25,
-   "value": 7354.91,
+   "value": 7354.84,
    "wines": 6
   },
   {
    "name": "Tuscany",
    "bottles": 35,
-   "value": 3338.34,
+   "value": 3350.8,
    "wines": 7
   },
   {
@@ -233,7 +233,7 @@
   {
    "name": "Rhône",
    "bottles": 16,
-   "value": 1385.1799999999998,
+   "value": 1316.9999999999998,
    "wines": 4
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "Douro",
    "bottles": 9,
-   "value": 540.77,
+   "value": 549.21,
    "wines": 4
   },
   {
@@ -335,8 +335,8 @@
   },
   {
    "name": "Red",
-   "bottles": 256,
-   "value": 27212.769999999997
+   "bottles": 255,
+   "value": 26968.829999999994
   },
   {
    "name": "Orange",
@@ -352,13 +352,13 @@
   },
   {
    "name": "Red",
-   "bottles": 250,
-   "value": 26796.209999999992
+   "bottles": 249,
+   "value": 26543.829999999994
   },
   {
    "name": "Fortified",
    "bottles": 6,
-   "value": 416.55999999999995
+   "value": 425.0
   },
   {
    "name": "Dessert / Sweet",
@@ -380,7 +380,7 @@
   {
    "name": "Penfolds",
    "bottles": 19,
-   "value": 7184.7,
+   "value": 7184.63,
    "wines": 4
   },
   {
@@ -390,16 +390,16 @@
    "wines": 3
   },
   {
-   "name": "Château Pontet-Canet",
-   "bottles": 11,
-   "value": 1595.65,
-   "wines": 2
-  },
-  {
    "name": "Tenuta San Guido",
    "bottles": 6,
    "value": 1413.86,
    "wines": 1
+  },
+  {
+   "name": "Château Pontet-Canet",
+   "bottles": 10,
+   "value": 1387.3,
+   "wines": 2
   },
   {
    "name": "Château Cos d'Estournel",
@@ -416,7 +416,7 @@
   {
    "name": "Château Troplong Mondot",
    "bottles": 9,
-   "value": 859.25,
+   "value": 857.61,
    "wines": 2
   },
   {
@@ -428,19 +428,19 @@
   {
    "name": "Paul Jaboulet Aîné",
    "bottles": 6,
-   "value": 817.16,
+   "value": 751.8,
+   "wines": 1
+  },
+  {
+   "name": "Château Les Carmes Haut-Brion",
+   "bottles": 6,
+   "value": 676.57,
    "wines": 1
   },
   {
    "name": "Château Lynch-Bages",
    "bottles": 4,
    "value": 657.2,
-   "wines": 1
-  },
-  {
-   "name": "Château Les Carmes Haut-Brion",
-   "bottles": 6,
-   "value": 654.88,
    "wines": 1
   },
   {
@@ -452,7 +452,7 @@
   {
    "name": "Château Clinet",
    "bottles": 6,
-   "value": 604.26,
+   "value": 595.94,
    "wines": 1
   },
   {
@@ -471,18 +471,18 @@
  "by_location": [
   {
    "name": "Cellar",
-   "bottles": 67,
-   "value": 4792.509999999999
+   "bottles": 66,
+   "value": 4593.67
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6435.22
+   "value": 6442.0199999999995
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 17915.78
+   "value": 17863.879999999997
   }
  ],
  "drinking_window": {
@@ -614,15 +614,6 @@
     "end": 2037
    },
    {
-    "iWine": "874157",
-    "wine": "Château Pontet-Canet",
-    "vintage": "2009",
-    "producer": "Château Pontet-Canet",
-    "quantity": 5,
-    "begin": 2022,
-    "end": 2054
-   },
-   {
     "iWine": "1739128",
     "wine": "Giacomo Fenocchio Barolo Villero",
     "vintage": "2010",
@@ -639,6 +630,15 @@
     "quantity": 4,
     "begin": 2021,
     "end": 2047
+   },
+   {
+    "iWine": "874157",
+    "wine": "Château Pontet-Canet",
+    "vintage": "2009",
+    "producer": "Château Pontet-Canet",
+    "quantity": 4,
+    "begin": 2022,
+    "end": 2054
    },
    {
     "iWine": "4561278",
@@ -1194,6 +1194,15 @@
     "end": 2059
    },
    {
+    "iWine": "5855670",
+    "wine": "Kanonkop Paul Sauer",
+    "vintage": "2025",
+    "producer": "Kanonkop",
+    "quantity": 1,
+    "begin": 2031,
+    "end": 2042
+   },
+   {
     "iWine": "5855669",
     "wine": "Meerlust Rubicon",
     "vintage": "2025",
@@ -1225,15 +1234,6 @@
     "wine": "Glenelly Estate Lady May",
     "vintage": "2025",
     "producer": "Glenelly Estate",
-    "quantity": 1,
-    "begin": 2032,
-    "end": 2042
-   },
-   {
-    "iWine": "5855670",
-    "wine": "Kanonkop Paul Sauer",
-    "vintage": "2025",
-    "producer": "Kanonkop",
     "quantity": 1,
     "begin": 2032,
     "end": 2042
@@ -1313,9 +1313,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 61.0,
-   "value_bottle": 69.13,
+   "value_bottle": 70.37,
    "total_paid": 183.0,
-   "total_value": 207.39,
+   "total_value": 211.11,
    "avg_critic_score": 96.5,
    "my_score": null,
    "critic_scores": {
@@ -1323,7 +1323,7 @@
    },
    "begin_consume": 2042,
    "end_consume": 2069,
-   "appreciation_pct": 13.3,
+   "appreciation_pct": 15.4,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -1392,9 +1392,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 78.33,
-   "value_bottle": 136.19,
+   "value_bottle": 125.3,
    "total_paid": 469.98,
-   "total_value": 817.16,
+   "total_value": 751.8,
    "avg_critic_score": 95.6,
    "my_score": null,
    "critic_scores": {
@@ -1403,7 +1403,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2046,
-   "appreciation_pct": 73.9,
+   "appreciation_pct": 60.0,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -1415,11 +1415,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   {
    "iWine": "3485127",
@@ -1459,11 +1455,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
-    "url": "https://en.wikipedia.org/wiki/Tempranillo",
-    "title": "Tempranillo"
-   }
+   "wiki": null
   },
   {
    "iWine": "4316519",
@@ -1503,11 +1495,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   {
    "iWine": "5322676",
@@ -1634,6 +1622,45 @@
    }
   },
   {
+   "iWine": "5774384",
+   "wine": "Graham Porto Vintage",
+   "vintage": "2024",
+   "producer": "Graham",
+   "country": "Portugal",
+   "region": "Douro",
+   "subregion": "Unknown",
+   "appellation": "Porto",
+   "color": "Red",
+   "style": "Fortified",
+   "varietal": "Port Blend",
+   "location": "Cellar - Wine Society",
+   "quantity": 3,
+   "price_paid_bottle": 56.0,
+   "value_bottle": 71.3,
+   "total_paid": 168.0,
+   "total_value": 213.89,
+   "avg_critic_score": 94.2,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 92.5
+   },
+   "begin_consume": 2031,
+   "end_consume": 2059,
+   "appreciation_pct": 27.3,
+   "body": "Rich",
+   "tannin": "Low",
+   "pairings": [
+    "dark chocolate",
+    "nuts",
+    "blue cheese"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
    "iWine": "1223731",
    "wine": "Penfolds Grange",
    "vintage": "2008",
@@ -1669,49 +1696,6 @@
    "decant": {
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
-   },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
-  },
-  {
-   "iWine": "5774384",
-   "wine": "Graham Porto Vintage",
-   "vintage": "2024",
-   "producer": "Graham",
-   "country": "Portugal",
-   "region": "Douro",
-   "subregion": "Unknown",
-   "appellation": "Porto",
-   "color": "Red",
-   "style": "Fortified",
-   "varietal": "Port Blend",
-   "location": "Cellar - Wine Society",
-   "quantity": 3,
-   "price_paid_bottle": 56.0,
-   "value_bottle": 69.72,
-   "total_paid": 168.0,
-   "total_value": 209.17,
-   "avg_critic_score": 94.0,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 92.5
-   },
-   "begin_consume": 2031,
-   "end_consume": 2059,
-   "appreciation_pct": 24.5,
-   "body": "Rich",
-   "tannin": "Low",
-   "pairings": [
-    "dark chocolate",
-    "nuts",
-    "blue cheese"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   },
@@ -1908,7 +1892,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
+    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
+    "title": "Mourvèdre"
+   }
   },
   {
    "iWine": "3657038",
@@ -2032,7 +2020,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Muscat is the capital and most populous city of Oman. It is the seat of the Governorate of Muscat. According to the National Centre for Statistics and Information (NCSI), the population of the Muscat Governorate in 2022 was 1.72 million. The metropolitan area includes six provinces, called wilayat, and spans approximately 6,500 km2 (2,500 sq mi). The Hajar Mountains dominate the view from Muscat. The city lies on the Gulf of Oman, near the strategically important Strait of…",
+    "url": "https://en.wikipedia.org/wiki/Muscat",
+    "title": "Muscat"
+   }
   },
   {
    "iWine": "3984055",
@@ -2049,9 +2041,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 109.15,
+   "value_bottle": 112.76,
    "total_paid": 430.02,
-   "total_value": 654.88,
+   "total_value": 676.57,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -2060,7 +2052,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2053,
-   "appreciation_pct": 52.3,
+   "appreciation_pct": 57.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2112,11 +2104,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
-    "url": "https://en.wikipedia.org/wiki/Tempranillo",
-    "title": "Tempranillo"
-   }
+   "wiki": null
   }
  ],
  "top_value_bottles": [
@@ -2158,11 +2146,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   {
    "iWine": "1223731",
@@ -2201,11 +2185,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   {
    "iWine": "3485127",
@@ -2245,11 +2225,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
-    "url": "https://en.wikipedia.org/wiki/Tempranillo",
-    "title": "Tempranillo"
-   }
+   "wiki": null
   },
   {
    "iWine": "3778984",
@@ -2289,11 +2265,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
-    "url": "https://en.wikipedia.org/wiki/Tempranillo",
-    "title": "Tempranillo"
-   }
+   "wiki": null
   },
   {
    "iWine": "3709255",
@@ -2432,11 +2404,11 @@
    "style": "Red",
    "varietal": "Red Bordeaux Blend",
    "location": "Cellar",
-   "quantity": 5,
+   "quantity": 4,
    "price_paid_bottle": 136.0,
    "value_bottle": 208.34,
-   "total_paid": 680.0,
-   "total_value": 1041.72,
+   "total_paid": 544.0,
+   "total_value": 833.37,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -2585,50 +2557,6 @@
    }
   },
   {
-   "iWine": "2925612",
-   "wine": "Paul Jaboulet Aîné Hermitage La Chapelle",
-   "vintage": "2016",
-   "producer": "Paul Jaboulet Aîné",
-   "country": "France",
-   "region": "Rhône",
-   "subregion": "Northern Rhône",
-   "appellation": "Hermitage",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Syrah",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 78.33,
-   "value_bottle": 136.19,
-   "total_paid": 469.98,
-   "total_value": 817.16,
-   "avg_critic_score": 95.6,
-   "my_score": null,
-   "critic_scores": {
-    "JG": 96.0,
-    "DR": 97.0
-   },
-   "begin_consume": 2026,
-   "end_consume": 2046,
-   "appreciation_pct": 73.9,
-   "body": "Full",
-   "tannin": "High",
-   "pairings": [
-    "peppered steak",
-    "game",
-    "barbecue"
-   ],
-   "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
-   },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
-  },
-  {
    "iWine": "4495677",
    "wine": "Bodegas Vega-Sicilia Ribera del Duero Valbuena 5°",
    "vintage": "2018",
@@ -2665,11 +2593,47 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
-    "url": "https://en.wikipedia.org/wiki/Tempranillo",
-    "title": "Tempranillo"
-   }
+   "wiki": null
+  },
+  {
+   "iWine": "2925612",
+   "wine": "Paul Jaboulet Aîné Hermitage La Chapelle",
+   "vintage": "2016",
+   "producer": "Paul Jaboulet Aîné",
+   "country": "France",
+   "region": "Rhône",
+   "subregion": "Northern Rhône",
+   "appellation": "Hermitage",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Syrah",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 78.33,
+   "value_bottle": 125.3,
+   "total_paid": 469.98,
+   "total_value": 751.8,
+   "avg_critic_score": 95.6,
+   "my_score": null,
+   "critic_scores": {
+    "JG": 96.0,
+    "DR": 97.0
+   },
+   "begin_consume": 2026,
+   "end_consume": 2046,
+   "appreciation_pct": 60.0,
+   "body": "Full",
+   "tannin": "High",
+   "pairings": [
+    "peppered steak",
+    "game",
+    "barbecue"
+   ],
+   "decant": {
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
+   },
+   "wiki": null
   },
   {
    "iWine": "4561939",
@@ -2708,11 +2672,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
-    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
-    "title": "Pinot noir"
-   }
+   "wiki": null
   },
   {
    "iWine": "2656322",
@@ -3125,11 +3085,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
-    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
-    "title": "Pinot noir"
-   }
+   "wiki": null
   },
   {
    "iWine": "4561939",
@@ -3168,11 +3124,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
-    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
-    "title": "Pinot noir"
-   }
+   "wiki": null
   },
   {
    "iWine": "5743674",
@@ -3455,11 +3407,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   {
    "iWine": "2329330",
@@ -3619,7 +3567,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Montepulciano is a medieval and Renaissance hill town and comune in the Italian province of Siena in southern Tuscany. It sits high on a 605-metre (1,985 ft) limestone ridge, 13 kilometres (8 mi) east of Pienza, 70 kilometres (43 mi) southeast of Siena, 124 kilometres (77 mi) southeast of Florence, and 186 kilometres (116 mi) north of Rome by car.",
+    "url": "https://en.wikipedia.org/wiki/Montepulciano",
+    "title": "Montepulciano"
+   }
   },
   {
    "iWine": "4641506",
@@ -3636,9 +3588,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 58.33,
-   "value_bottle": 100.71,
+   "value_bottle": 99.32,
    "total_paid": 349.98,
-   "total_value": 604.26,
+   "total_value": 595.94,
    "avg_critic_score": 91.2,
    "my_score": null,
    "critic_scores": {
@@ -3647,7 +3599,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2048,
-   "appreciation_pct": 72.7,
+   "appreciation_pct": 70.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -3950,7 +3902,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
+    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
+    "title": "Nebbiolo"
+   }
   },
   {
    "iWine": "5519448",
@@ -3987,11 +3943,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   {
    "iWine": "3874272",
@@ -4028,11 +3980,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
-    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
-    "title": "Pinot noir"
-   }
+   "wiki": null
   },
   {
    "iWine": "5855672",
@@ -4086,17 +4034,17 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 56.0,
-   "value_bottle": 69.72,
+   "value_bottle": 71.3,
    "total_paid": 168.0,
-   "total_value": 209.17,
-   "avg_critic_score": 94.0,
+   "total_value": 213.89,
+   "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {
     "JR": 92.5
    },
    "begin_consume": 2031,
    "end_consume": 2059,
-   "appreciation_pct": 24.5,
+   "appreciation_pct": 27.3,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -4145,11 +4093,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "4773903",
@@ -4186,11 +4130,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "3124782",
@@ -4207,9 +4147,9 @@
    "location": "Cellar",
    "quantity": 6,
    "price_paid_bottle": 26.0,
-   "value_bottle": 37.22,
+   "value_bottle": 39.3,
    "total_paid": 156.0,
-   "total_value": 223.32,
+   "total_value": 235.78,
    "avg_critic_score": 91.4,
    "my_score": null,
    "critic_scores": {
@@ -4218,7 +4158,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2038,
-   "appreciation_pct": 43.2,
+   "appreciation_pct": 51.2,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -4251,9 +4191,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 78.33,
-   "value_bottle": 136.19,
+   "value_bottle": 125.3,
    "total_paid": 469.98,
-   "total_value": 817.16,
+   "total_value": 751.8,
    "avg_critic_score": 95.6,
    "my_score": null,
    "critic_scores": {
@@ -4262,7 +4202,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2046,
-   "appreciation_pct": 73.9,
+   "appreciation_pct": 60.0,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -4274,11 +4214,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   {
    "iWine": "2856200",
@@ -4295,9 +4231,9 @@
    "location": "Cellar",
    "quantity": 3,
    "price_paid_bottle": 37.0,
-   "value_bottle": 58.55,
+   "value_bottle": 57.61,
    "total_paid": 111.0,
-   "total_value": 175.66,
+   "total_value": 172.84,
    "avg_critic_score": 91.6,
    "my_score": null,
    "critic_scores": {
@@ -4306,7 +4242,7 @@
    },
    "begin_consume": 2021,
    "end_consume": 2035,
-   "appreciation_pct": 58.2,
+   "appreciation_pct": 55.7,
    "body": "Medium-full",
    "tannin": "Medium",
    "pairings": [
@@ -4345,7 +4281,7 @@
    "avg_critic_score": null,
    "my_score": null,
    "critic_scores": {},
-   "begin_consume": 2032,
+   "begin_consume": 2031,
    "end_consume": 2042,
    "appreciation_pct": 17.6,
    "body": "Medium",
@@ -4399,7 +4335,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Muscat is the capital and most populous city of Oman. It is the seat of the Governorate of Muscat. According to the National Centre for Statistics and Information (NCSI), the population of the Muscat Governorate in 2022 was 1.72 million. The metropolitan area includes six provinces, called wilayat, and spans approximately 6,500 km2 (2,500 sq mi). The Hajar Mountains dominate the view from Muscat. The city lies on the Gulf of Oman, near the strategically important Strait of…",
+    "url": "https://en.wikipedia.org/wiki/Muscat",
+    "title": "Muscat"
+   }
   },
   {
    "iWine": "4800037",
@@ -4438,11 +4378,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "3151572",
@@ -4618,9 +4554,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.33,
-   "value_bottle": 31.62,
+   "value_bottle": 31.63,
    "total_paid": 109.98,
-   "total_value": 189.72,
+   "total_value": 189.81,
    "avg_critic_score": 87.7,
    "my_score": null,
    "critic_scores": {
@@ -4629,7 +4565,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2044,
-   "appreciation_pct": 72.5,
+   "appreciation_pct": 72.6,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4778,9 +4714,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 109.15,
+   "value_bottle": 112.76,
    "total_paid": 430.02,
-   "total_value": 654.88,
+   "total_value": 676.57,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -4789,7 +4725,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2053,
-   "appreciation_pct": 52.3,
+   "appreciation_pct": 57.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4879,7 +4815,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Montepulciano is a medieval and Renaissance hill town and comune in the Italian province of Siena in southern Tuscany. It sits high on a 605-metre (1,985 ft) limestone ridge, 13 kilometres (8 mi) east of Pienza, 70 kilometres (43 mi) southeast of Siena, 124 kilometres (77 mi) southeast of Florence, and 186 kilometres (116 mi) north of Rome by car.",
+    "url": "https://en.wikipedia.org/wiki/Montepulciano",
+    "title": "Montepulciano"
+   }
   },
   {
    "iWine": "4547984",
@@ -4919,7 +4859,11 @@
     "hours": 3.0,
     "label": "~3–3.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
+    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
+    "title": "Nebbiolo"
+   }
   },
   {
    "iWine": "5855669",
@@ -5071,11 +5015,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
-    "url": "https://en.wikipedia.org/wiki/Tempranillo",
-    "title": "Tempranillo"
-   }
+   "wiki": null
   },
   {
    "iWine": "5749116",
@@ -5218,9 +5158,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 48.78,
+   "value_bottle": 48.71,
    "total_paid": 0.0,
-   "total_value": 48.78,
+   "total_value": 48.71,
    "avg_critic_score": 92.2,
    "my_score": null,
    "critic_scores": {
@@ -5324,11 +5264,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   {
    "iWine": "4316519",
@@ -5368,11 +5304,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   {
    "iWine": "5370346",
@@ -5427,11 +5359,11 @@
    "style": "Red",
    "varietal": "Red Bordeaux Blend",
    "location": "Cellar",
-   "quantity": 5,
+   "quantity": 4,
    "price_paid_bottle": 136.0,
    "value_bottle": 208.34,
-   "total_paid": 680.0,
-   "total_value": 1041.72,
+   "total_paid": 544.0,
+   "total_value": 833.37,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -5531,11 +5463,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   {
    "iWine": "4520343",
@@ -5609,11 +5537,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "5386889",
@@ -6111,9 +6035,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 61.0,
-   "value_bottle": 69.13,
+   "value_bottle": 70.37,
    "total_paid": 183.0,
-   "total_value": 207.39,
+   "total_value": 211.11,
    "avg_critic_score": 96.5,
    "my_score": null,
    "critic_scores": {
@@ -6121,7 +6045,7 @@
    },
    "begin_consume": 2042,
    "end_consume": 2069,
-   "appreciation_pct": 13.3,
+   "appreciation_pct": 15.4,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -6207,7 +6131,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
+    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
+    "title": "Mourvèdre"
+   }
   },
   {
    "iWine": "5478726",
@@ -6224,9 +6152,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 53.23,
+   "value_bottle": 53.17,
    "total_paid": 0.0,
-   "total_value": 53.23,
+   "total_value": 53.17,
    "avg_critic_score": 90.2,
    "my_score": 90.0,
    "critic_scores": {
@@ -6247,11 +6175,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
-    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
-    "title": "Pinot noir"
-   }
+   "wiki": null
   },
   {
    "iWine": "4638895",
@@ -6307,9 +6231,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 74.0,
-   "value_bottle": 78.62,
+   "value_bottle": 78.07,
    "total_paid": 222.0,
-   "total_value": 235.86,
+   "total_value": 234.22,
    "avg_critic_score": 92.5,
    "my_score": null,
    "critic_scores": {
@@ -6318,7 +6242,7 @@
    },
    "begin_consume": 2032,
    "end_consume": 2054,
-   "appreciation_pct": 6.2,
+   "appreciation_pct": 5.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6408,7 +6332,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
+    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
+    "title": "Mourvèdre"
+   }
   },
   {
    "iWine": "3485127",
@@ -6448,11 +6376,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
-    "url": "https://en.wikipedia.org/wiki/Tempranillo",
-    "title": "Tempranillo"
-   }
+   "wiki": null
   },
   {
    "iWine": "3778984",
@@ -6492,11 +6416,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
-    "url": "https://en.wikipedia.org/wiki/Tempranillo",
-    "title": "Tempranillo"
-   }
+   "wiki": null
   },
   {
    "iWine": "4495677",
@@ -6535,11 +6455,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
-    "url": "https://en.wikipedia.org/wiki/Tempranillo",
-    "title": "Tempranillo"
-   }
+   "wiki": null
   },
   {
    "iWine": "5855671",
@@ -6736,94 +6652,6 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
-  },
-  {
-   "iWine": "2925612",
-   "wine": "Paul Jaboulet Aîné Hermitage La Chapelle",
-   "vintage": "2016",
-   "producer": "Paul Jaboulet Aîné",
-   "country": "France",
-   "region": "Rhône",
-   "subregion": "Northern Rhône",
-   "appellation": "Hermitage",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Syrah",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 78.33,
-   "value_bottle": 136.19,
-   "total_paid": 469.98,
-   "total_value": 817.16,
-   "avg_critic_score": 95.6,
-   "my_score": null,
-   "critic_scores": {
-    "JG": 96.0,
-    "DR": 97.0
-   },
-   "begin_consume": 2026,
-   "end_consume": 2046,
-   "appreciation_pct": 73.9,
-   "body": "Full",
-   "tannin": "High",
-   "pairings": [
-    "peppered steak",
-    "game",
-    "barbecue"
-   ],
-   "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
-   },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
-  },
-  {
-   "iWine": "4641506",
-   "wine": "Château Clinet",
-   "vintage": "2022",
-   "producer": "Château Clinet",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Libournais",
-   "appellation": "Pomerol",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 58.33,
-   "value_bottle": 100.71,
-   "total_paid": 349.98,
-   "total_value": 604.26,
-   "avg_critic_score": 91.2,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 82.5,
-    "DR": 96.0
-   },
-   "begin_consume": 2029,
-   "end_consume": 2048,
-   "appreciation_pct": 72.7,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
    "wiki": null
   },
   {
@@ -6841,9 +6669,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.33,
-   "value_bottle": 31.62,
+   "value_bottle": 31.63,
    "total_paid": 109.98,
-   "total_value": 189.72,
+   "total_value": 189.81,
    "avg_critic_score": 87.7,
    "my_score": null,
    "critic_scores": {
@@ -6852,7 +6680,47 @@
    },
    "begin_consume": 2028,
    "end_consume": 2044,
-   "appreciation_pct": 72.5,
+   "appreciation_pct": 72.6,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "4641506",
+   "wine": "Château Clinet",
+   "vintage": "2022",
+   "producer": "Château Clinet",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Libournais",
+   "appellation": "Pomerol",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 58.33,
+   "value_bottle": 99.32,
+   "total_paid": 349.98,
+   "total_value": 595.94,
+   "avg_critic_score": 91.2,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 82.5,
+    "DR": 96.0
+   },
+   "begin_consume": 2029,
+   "end_consume": 2048,
+   "appreciation_pct": 70.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6941,11 +6809,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
-    "url": "https://en.wikipedia.org/wiki/Tempranillo",
-    "title": "Tempranillo"
-   }
+   "wiki": null
   },
   {
    "iWine": "1739128",
@@ -6985,7 +6849,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
+    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
+    "title": "Nebbiolo"
+   }
   },
   {
    "iWine": "3656215",
@@ -7028,48 +6896,84 @@
    "wiki": null
   },
   {
-   "iWine": "2856200",
-   "wine": "Domaine de la Janasse Châteauneuf-du-Pape Cuvée Chaupin",
+   "iWine": "2925612",
+   "wine": "Paul Jaboulet Aîné Hermitage La Chapelle",
    "vintage": "2016",
-   "producer": "Domaine de la Janasse",
+   "producer": "Paul Jaboulet Aîné",
    "country": "France",
    "region": "Rhône",
-   "subregion": "Southern Rhône",
-   "appellation": "Châteauneuf-du-Pape",
+   "subregion": "Northern Rhône",
+   "appellation": "Hermitage",
    "color": "Red",
    "style": "Red",
-   "varietal": "Grenache",
-   "location": "Cellar",
-   "quantity": 3,
-   "price_paid_bottle": 37.0,
-   "value_bottle": 58.55,
-   "total_paid": 111.0,
-   "total_value": 175.66,
-   "avg_critic_score": 91.6,
+   "varietal": "Syrah",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 78.33,
+   "value_bottle": 125.3,
+   "total_paid": 469.98,
+   "total_value": 751.8,
+   "avg_critic_score": 95.6,
    "my_score": null,
    "critic_scores": {
-    "JR": 87.5,
-    "DR": 95.0
+    "JG": 96.0,
+    "DR": 97.0
    },
-   "begin_consume": 2021,
-   "end_consume": 2035,
-   "appreciation_pct": 58.2,
-   "body": "Medium-full",
-   "tannin": "Medium",
+   "begin_consume": 2026,
+   "end_consume": 2046,
+   "appreciation_pct": 60.0,
+   "body": "Full",
+   "tannin": "High",
    "pairings": [
-    "roast lamb",
-    "hearty stew",
-    "spiced/North African dishes"
+    "peppered steak",
+    "game",
+    "barbecue"
    ],
    "decant": {
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Grenache or Garnacha is one of the most widely planted red wine grape varieties in the world. It ripens late, so it needs hot, dry conditions such as those found in Spain, where the grape is believed to have originated. It is also grown on the Italian island of Sardinia, in the Colli Berici hills in the Vicenza province of Veneto in Northern Italy where it is known as Tocai Rosso, the south of France, Australia, and California's Monterey AVA, Paso Robles, Santa Barbara…",
-    "url": "https://en.wikipedia.org/wiki/Grenache",
-    "title": "Grenache"
-   }
+   "wiki": null
+  },
+  {
+   "iWine": "3984055",
+   "wine": "Château Les Carmes Haut-Brion",
+   "vintage": "2020",
+   "producer": "Château Les Carmes Haut-Brion",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Graves",
+   "appellation": "Pessac-Léognan",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 71.67,
+   "value_bottle": 112.76,
+   "total_paid": 430.02,
+   "total_value": 676.57,
+   "avg_critic_score": 93.3,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 85.0,
+    "DR": 100.0
+   },
+   "begin_consume": 2030,
+   "end_consume": 2053,
+   "appreciation_pct": 57.3,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
   },
   {
    "iWine": "3377461",
@@ -7106,10 +7010,50 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
+   "wiki": null
+  },
+  {
+   "iWine": "2856200",
+   "wine": "Domaine de la Janasse Châteauneuf-du-Pape Cuvée Chaupin",
+   "vintage": "2016",
+   "producer": "Domaine de la Janasse",
+   "country": "France",
+   "region": "Rhône",
+   "subregion": "Southern Rhône",
+   "appellation": "Châteauneuf-du-Pape",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Grenache",
+   "location": "Cellar",
+   "quantity": 3,
+   "price_paid_bottle": 37.0,
+   "value_bottle": 57.61,
+   "total_paid": 111.0,
+   "total_value": 172.84,
+   "avg_critic_score": 91.6,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 87.5,
+    "DR": 95.0
+   },
+   "begin_consume": 2021,
+   "end_consume": 2035,
+   "appreciation_pct": 55.7,
+   "body": "Medium-full",
+   "tannin": "Medium",
+   "pairings": [
+    "roast lamb",
+    "hearty stew",
+    "spiced/North African dishes"
+   ],
+   "decant": {
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
+   },
    "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
+    "summary": "Grenache or Garnacha is one of the most widely planted red wine grape varieties in the world. It ripens late, so it needs hot, dry conditions such as those found in Spain, where the grape is believed to have originated. It is also grown on the Italian island of Sardinia, in the Colli Berici hills in the Vicenza province of Veneto in Northern Italy where it is known as Tocai Rosso, the south of France, Australia, and California's Monterey AVA, Paso Robles, Santa Barbara…",
+    "url": "https://en.wikipedia.org/wiki/Grenache",
+    "title": "Grenache"
    }
   },
   {
@@ -7125,11 +7069,11 @@
    "style": "Red",
    "varietal": "Red Bordeaux Blend",
    "location": "Cellar",
-   "quantity": 5,
+   "quantity": 4,
    "price_paid_bottle": 136.0,
    "value_bottle": 208.34,
-   "total_paid": 680.0,
-   "total_value": 1041.72,
+   "total_paid": 544.0,
+   "total_value": 833.37,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -7149,46 +7093,6 @@
    "decant": {
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
-   },
-   "wiki": null
-  },
-  {
-   "iWine": "3984055",
-   "wine": "Château Les Carmes Haut-Brion",
-   "vintage": "2020",
-   "producer": "Château Les Carmes Haut-Brion",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Graves",
-   "appellation": "Pessac-Léognan",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 71.67,
-   "value_bottle": 109.15,
-   "total_paid": 430.02,
-   "total_value": 654.88,
-   "avg_critic_score": 93.3,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 85.0,
-    "DR": 100.0
-   },
-   "begin_consume": 2030,
-   "end_consume": 2053,
-   "appreciation_pct": 52.3,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   },
@@ -7234,47 +7138,47 @@
    "wiki": null
   },
   {
-   "iWine": "3778984",
-   "wine": "Bodegas Vega-Sicilia Ribera del Duero Único",
-   "vintage": "2011",
-   "producer": "Bodegas Vega-Sicilia",
-   "country": "Spain",
-   "region": "Castilla y León",
-   "subregion": "Unknown",
-   "appellation": "Ribera del Duero",
+   "iWine": "3124782",
+   "wine": "Il Poggione (Proprietá Franceschi) Brunello di Montalcino",
+   "vintage": "2016",
+   "producer": "Il Poggione (Proprietá Franceschi)",
+   "country": "Italy",
+   "region": "Tuscany",
+   "subregion": "Montalcino",
+   "appellation": "Brunello di Montalcino",
    "color": "Red",
    "style": "Red",
-   "varietal": "Tempranillo",
-   "location": "Cellar - BB&R",
-   "quantity": 3,
-   "price_paid_bottle": 225.0,
-   "value_bottle": 337.23,
-   "total_paid": 675.0,
-   "total_value": 1011.68,
-   "avg_critic_score": 93.3,
+   "varietal": "Sangiovese",
+   "location": "Cellar",
+   "quantity": 6,
+   "price_paid_bottle": 26.0,
+   "value_bottle": 39.3,
+   "total_paid": 156.0,
+   "total_value": 235.78,
+   "avg_critic_score": 91.4,
    "my_score": null,
    "critic_scores": {
-    "JR": 90.0,
+    "JR": 87.5,
     "DR": 95.0
    },
    "begin_consume": 2024,
-   "end_consume": 2041,
-   "appreciation_pct": 49.9,
-   "body": "Medium-full",
+   "end_consume": 2038,
+   "appreciation_pct": 51.2,
+   "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
-    "roast lamb",
-    "chorizo & charcuterie",
-    "manchego cheese"
+    "tomato-based pasta",
+    "pizza",
+    "grilled poultry"
    ],
    "decant": {
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": {
-    "summary": "Tempranillo is a black grape variety widely grown to make full-bodied red wines in its native Spain. Its name is the diminutive of the Spanish temprano (\"early\"), a reference to the fact that it ripens several weeks earlier than most Spanish red grapes. Tempranillo has been grown on the Iberian Peninsula since the time of Phoenician settlements. It is the main grape used in Rioja, and is often referred to as Spain's noble grape. The grape has been planted throughout the…",
-    "url": "https://en.wikipedia.org/wiki/Tempranillo",
-    "title": "Tempranillo"
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
    }
   }
  ],
@@ -7588,11 +7492,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   {
    "iWine": "5855672",
@@ -7707,11 +7607,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   {
    "iWine": "4800037",
@@ -7750,11 +7646,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "5552048",
@@ -7828,11 +7720,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "4773903",
@@ -7869,11 +7757,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   }
  ],
  "price_distribution": [
@@ -7900,7 +7784,7 @@
   {
    "label": "£100-150",
    "wines": 6,
-   "bottles": 27
+   "bottles": 26
   },
   {
    "label": "£150-250",
@@ -7919,7 +7803,7 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7184.7,
+   "value": 7184.63,
    "appreciation_pct": 42.1,
    "avg_score": 93.5,
    "countries": [
@@ -7950,28 +7834,12 @@
    "regions": [
     "Castilla y León"
    ],
-   "wikidata": null
-  },
-  {
-   "name": "Château Pontet-Canet",
-   "wines": 2,
-   "bottles": 11,
-   "paid": 980.0,
-   "value": 1595.65,
-   "appreciation_pct": 62.8,
-   "avg_score": 90.9,
-   "countries": [
-    "France"
-   ],
-   "regions": [
-    "Bordeaux"
-   ],
    "wikidata": {
-    "description": "Bordeaux wine estate, originally named canet",
-    "founded": null,
-    "lat": 45.2083722,
-    "lon": -0.7705639,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Château_Pontet-Canet"
+    "description": "Spanish winery in the ribera del duero",
+    "founded": 1864,
+    "lat": null,
+    "lon": null,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Vega_Sicilia"
    }
   },
   {
@@ -7994,6 +7862,28 @@
     "lat": null,
     "lon": null,
     "wikipedia_url": null
+   }
+  },
+  {
+   "name": "Château Pontet-Canet",
+   "wines": 2,
+   "bottles": 10,
+   "paid": 844.0,
+   "value": 1387.3,
+   "appreciation_pct": 64.4,
+   "avg_score": 90.9,
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Bordeaux"
+   ],
+   "wikidata": {
+    "description": "Bordeaux wine estate, originally named canet",
+    "founded": null,
+    "lat": 45.2083722,
+    "lon": -0.7705639,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Château_Pontet-Canet"
    }
   },
   {
@@ -8039,8 +7929,8 @@
    "wines": 2,
    "bottles": 9,
    "paid": 856.98,
-   "value": 859.25,
-   "appreciation_pct": 0.3,
+   "value": 857.61,
+   "appreciation_pct": 0.1,
    "avg_score": 91.2,
    "countries": [
     "France"
@@ -8071,14 +7961,30 @@
    "wines": 1,
    "bottles": 6,
    "paid": 469.98,
-   "value": 817.16,
-   "appreciation_pct": 73.9,
+   "value": 751.8,
+   "appreciation_pct": 60.0,
    "avg_score": 95.6,
    "countries": [
     "France"
    ],
    "regions": [
     "Rhône"
+   ],
+   "wikidata": null
+  },
+  {
+   "name": "Château Les Carmes Haut-Brion",
+   "wines": 1,
+   "bottles": 6,
+   "paid": 430.02,
+   "value": 676.57,
+   "appreciation_pct": 57.3,
+   "avg_score": 93.3,
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Bordeaux"
    ],
    "wikidata": null
   },
@@ -8103,22 +8009,6 @@
     "lon": -0.75561,
     "wikipedia_url": "https://en.wikipedia.org/wiki/Château_Lynch-Bages"
    }
-  },
-  {
-   "name": "Château Les Carmes Haut-Brion",
-   "wines": 1,
-   "bottles": 6,
-   "paid": 430.02,
-   "value": 654.88,
-   "appreciation_pct": 52.3,
-   "avg_score": 93.3,
-   "countries": [
-    "France"
-   ],
-   "regions": [
-    "Bordeaux"
-   ],
-   "wikidata": null
   },
   {
    "name": "Château Palmer",
@@ -8147,8 +8037,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 349.98,
-   "value": 604.26,
-   "appreciation_pct": 72.7,
+   "value": 595.94,
+   "appreciation_pct": 70.3,
    "avg_score": 91.2,
    "countries": [
     "France"
@@ -8249,8 +8139,8 @@
    "wines": 2,
    "bottles": 12,
    "paid": 217.98,
-   "value": 362.8,
-   "appreciation_pct": 66.4,
+   "value": 362.89,
+   "appreciation_pct": 66.5,
    "avg_score": 88.9,
    "countries": [
     "France"
@@ -8423,6 +8313,22 @@
    "wikidata": null
   },
   {
+   "name": "Il Poggione (Proprietá Franceschi)",
+   "wines": 1,
+   "bottles": 6,
+   "paid": 156.0,
+   "value": 235.78,
+   "appreciation_pct": 51.1,
+   "avg_score": 91.4,
+   "countries": [
+    "Italy"
+   ],
+   "regions": [
+    "Tuscany"
+   ],
+   "wikidata": null
+  },
+  {
    "name": "Domaine de Bellene",
    "wines": 1,
    "bottles": 2,
@@ -8435,22 +8341,6 @@
    ],
    "regions": [
     "Burgundy"
-   ],
-   "wikidata": null
-  },
-  {
-   "name": "Il Poggione (Proprietá Franceschi)",
-   "wines": 1,
-   "bottles": 6,
-   "paid": 156.0,
-   "value": 223.32,
-   "appreciation_pct": 43.2,
-   "avg_score": 91.4,
-   "countries": [
-    "Italy"
-   ],
-   "regions": [
-    "Tuscany"
    ],
    "wikidata": null
   },
@@ -8471,29 +8361,13 @@
    "wikidata": null
   },
   {
-   "name": "Giacomo Fenocchio",
-   "wines": 1,
-   "bottles": 4,
-   "paid": 130.0,
-   "value": 210.94,
-   "appreciation_pct": 62.3,
-   "avg_score": 91.1,
-   "countries": [
-    "Italy"
-   ],
-   "regions": [
-    "Piedmont"
-   ],
-   "wikidata": null
-  },
-  {
    "name": "Graham",
    "wines": 1,
    "bottles": 3,
    "paid": 168.0,
-   "value": 209.17,
-   "appreciation_pct": 24.5,
-   "avg_score": 94.0,
+   "value": 213.89,
+   "appreciation_pct": 27.3,
+   "avg_score": 94.2,
    "countries": [
     "Portugal"
    ],
@@ -8507,14 +8381,30 @@
    "wines": 1,
    "bottles": 3,
    "paid": 183.0,
-   "value": 207.39,
-   "appreciation_pct": 13.3,
+   "value": 211.11,
+   "appreciation_pct": 15.4,
    "avg_score": 96.5,
    "countries": [
     "Portugal"
    ],
    "regions": [
     "Douro"
+   ],
+   "wikidata": null
+  },
+  {
+   "name": "Giacomo Fenocchio",
+   "wines": 1,
+   "bottles": 4,
+   "paid": 130.0,
+   "value": 210.94,
+   "appreciation_pct": 62.3,
+   "avg_score": 91.1,
+   "countries": [
+    "Italy"
+   ],
+   "regions": [
+    "Piedmont"
    ],
    "wikidata": null
   },
@@ -8609,8 +8499,8 @@
    "wines": 1,
    "bottles": 3,
    "paid": 111.0,
-   "value": 175.66,
-   "appreciation_pct": 58.3,
+   "value": 172.84,
+   "appreciation_pct": 55.7,
    "avg_score": 91.6,
    "countries": [
     "France"
@@ -8730,7 +8620,13 @@
    "regions": [
     "Rhône"
    ],
-   "wikidata": null
+   "wikidata": {
+    "description": "Winery",
+    "founded": null,
+    "lat": 44.0496,
+    "lon": 4.85836,
+    "wikipedia_url": null
+   }
   },
   {
    "name": "Othello",
@@ -8801,7 +8697,7 @@
    "wines": 1,
    "bottles": 1,
    "paid": 0.0,
-   "value": 53.23,
+   "value": 53.17,
    "appreciation_pct": null,
    "avg_score": 90.2,
    "countries": [
@@ -9230,18 +9126,14 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
-    "url": "https://en.wikipedia.org/wiki/Syrah",
-    "title": "Syrah"
-   }
+   "wiki": null
   },
   "biggest_producer_by_bottles": {
    "name": "Penfolds",
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7184.7,
+   "value": 7184.63,
    "appreciation_pct": 42.1,
    "avg_score": 93.5,
    "countries": [
@@ -9263,7 +9155,7 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7184.7,
+   "value": 7184.63,
    "appreciation_pct": 42.1,
    "avg_score": 93.5,
    "countries": [
@@ -9280,8 +9172,8 @@
     "wikipedia_url": "https://en.wikipedia.org/wiki/Penfolds"
    }
   },
-  "avg_bottle_price_paid": 74.13,
-  "avg_bottle_value_now": 99.81,
+  "avg_bottle_price_paid": 73.92,
+  "avg_bottle_value_now": 99.31,
   "avg_cellar_age_years": 17.3,
   "largest_single_purchase": {
    "date": "2026-03-06",
@@ -9311,7 +9203,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 568
+    "days_held": 569
    },
    {
     "iWine": "4986829",
@@ -9319,7 +9211,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 540
+    "days_held": 541
    },
    {
     "iWine": "4390612",
@@ -9327,7 +9219,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 536
+    "days_held": 537
    },
    {
     "iWine": "4641506",
@@ -9335,7 +9227,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 514
+    "days_held": 515
    },
    {
     "iWine": "4638895",
@@ -9343,7 +9235,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 514
+    "days_held": 515
    },
    {
     "iWine": "4876898",
@@ -9351,7 +9243,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 505
+    "days_held": 506
    },
    {
     "iWine": "4547984",
@@ -9359,7 +9251,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 505
+    "days_held": 506
    },
    {
     "iWine": "3709255",
@@ -9367,7 +9259,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 505
+    "days_held": 506
    },
    {
     "iWine": "5271148",
@@ -9375,7 +9267,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 505
+    "days_held": 506
    },
    {
     "iWine": "4638813",
@@ -9383,16 +9275,16 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 504
+    "days_held": 505
    }
   ],
-  "total_appreciation_pct": 34.6
+  "total_appreciation_pct": 34.3
  },
  "map_countries": [
   {
    "name": "France",
-   "bottles": 126,
-   "value": 11398.700000000003,
+   "bottles": 125,
+   "value": 11133.990000000002,
    "wines": 32,
    "lat": 46.6,
    "lon": 2.2
@@ -9400,7 +9292,7 @@
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7483.82,
+   "value": 7483.6900000000005,
    "wines": 8,
    "lat": -33.9,
    "lon": 143.9
@@ -9408,7 +9300,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4355.14,
+   "value": 4367.6,
    "wines": 18,
    "lat": 42.8,
    "lon": 12.6
@@ -9440,7 +9332,7 @@
   {
    "name": "Portugal",
    "bottles": 10,
-   "value": 553.5899999999999,
+   "value": 562.03,
    "wines": 5,
    "lat": 39.6,
    "lon": -8.0
@@ -16995,8 +16887,8 @@
   }
  ],
  "diversification": {
-  "varietal_score": 83.8,
-  "country_score": 74.8,
+  "varietal_score": 84.0,
+  "country_score": 74.9,
   "varietal_label": "Highly diversified",
   "country_label": "Well diversified",
   "palate_gaps": [
@@ -17093,7 +16985,7 @@
     "wines": 7
    },
    "low": {
-    "bottles": 276,
+    "bottles": 275,
     "wines": 76
    },
    "unknown": {
@@ -17251,7 +17143,7 @@
    },
    {
     "vintage": 2009,
-    "bottles": 5
+    "bottles": 4
    },
    {
     "vintage": 2010,
@@ -17633,8 +17525,8 @@
     "date": "2026-10-27",
     "month": "2026-10",
     "rating": 88.0,
-    "community_score": 91.2727272727273,
-    "delta": -3.3,
+    "community_score": 91.25,
+    "delta": -3.2,
     "notes_text": ""
    },
    {
@@ -17905,7 +17797,7 @@
     "date": "2026-08-30",
     "month": "2026-08",
     "rating": 94.0,
-    "community_score": 94.7894736842105,
+    "community_score": 94.8,
     "delta": -0.8,
     "notes_text": ""
    },
@@ -18275,8 +18167,8 @@
     "date": "2026-10-27",
     "month": "2026-10",
     "rating": 88.0,
-    "community_score": 91.2727272727273,
-    "delta": -3.3,
+    "community_score": 91.25,
+    "delta": -3.2,
     "notes_text": ""
    },
    {
@@ -18547,7 +18439,7 @@
     "date": "2026-08-30",
     "month": "2026-08",
     "rating": 94.0,
-    "community_score": 94.7894736842105,
+    "community_score": 94.8,
     "delta": -0.8,
     "notes_text": ""
    },
@@ -18979,7 +18871,7 @@
     "date": "2026-08-08",
     "month": "2026-08",
     "rating": 92.0,
-    "community_score": 94.2087912087912,
+    "community_score": 94.1847826086957,
     "delta": -2.2,
     "notes_text": ""
    },
@@ -19107,7 +18999,7 @@
     "date": "2026-07-31",
     "month": "2026-07",
     "rating": 87.0,
-    "community_score": 89.7222222222222,
+    "community_score": 89.7368421052632,
     "delta": -2.7,
     "notes_text": ""
    },
@@ -19779,7 +19671,7 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 90.0,
-    "community_score": 92.1733333333333,
+    "community_score": 92.1578947368421,
     "delta": -2.2,
     "notes_text": ""
    },
@@ -19795,7 +19687,7 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 89.0,
-    "community_score": 92.3248407643312,
+    "community_score": 92.3037974683544,
     "delta": -3.3,
     "notes_text": ""
    },
@@ -20275,7 +20167,7 @@
     "date": "2026-03-06",
     "month": "2026-03",
     "rating": 92.0,
-    "community_score": 93.5141700404858,
+    "community_score": 93.5161290322581,
     "delta": -1.5,
     "notes_text": ""
    },
@@ -20467,7 +20359,7 @@
     "date": "2026-02-14",
     "month": "2026-02",
     "rating": 85.0,
-    "community_score": 92.1733333333333,
+    "community_score": 92.1578947368421,
     "delta": -7.2,
     "notes_text": ""
    },
@@ -21491,8 +21383,8 @@
     "date": "2025-08-04",
     "month": "2025-08",
     "rating": 86.0,
-    "community_score": 88.5,
-    "delta": -2.5,
+    "community_score": 91.0,
+    "delta": -5.0,
     "notes_text": ""
    },
    {
@@ -21699,8 +21591,8 @@
     "date": "2025-07-04",
     "month": "2025-07",
     "rating": 88.0,
-    "community_score": 89.56,
-    "delta": -1.6,
+    "community_score": 89.4901960784314,
+    "delta": -1.5,
     "notes_text": ""
    },
    {
@@ -26238,8 +26130,8 @@
      "name": "Red Bordeaux Blend",
      "avg_rating": 87.9,
      "tastings": 69,
-     "cellar_bottles": 103,
-     "cellar_pct": 35.3,
+     "cellar_bottles": 102,
+     "cellar_pct": 35.1,
      "verdict": "Neutral"
     },
     {
@@ -26295,7 +26187,7 @@
      "avg_rating": 86.7,
      "tastings": 17,
      "cellar_bottles": 29,
-     "cellar_pct": 9.9,
+     "cellar_pct": 10.0,
      "verdict": "Neutral"
     },
     {
@@ -26552,8 +26444,8 @@
      "name": "France",
      "avg_rating": 86.6,
      "tastings": 168,
-     "cellar_bottles": 126,
-     "cellar_pct": 43.2,
+     "cellar_bottles": 125,
+     "cellar_pct": 43.0,
      "verdict": "Neutral"
     },
     {
@@ -26593,7 +26485,7 @@
      "avg_rating": 84.9,
      "tastings": 97,
      "cellar_bottles": 59,
-     "cellar_pct": 20.2,
+     "cellar_pct": 20.3,
      "verdict": "Neutral"
     },
     {
@@ -26601,7 +26493,7 @@
      "avg_rating": 84.5,
      "tastings": 14,
      "cellar_bottles": 29,
-     "cellar_pct": 9.9,
+     "cellar_pct": 10.0,
      "verdict": "Neutral"
     },
     {
@@ -26625,7 +26517,7 @@
      "avg_rating": 82.8,
      "tastings": 17,
      "cellar_bottles": 29,
-     "cellar_pct": 9.9,
+     "cellar_pct": 10.0,
      "verdict": "Neutral"
     },
     {
@@ -26738,8 +26630,8 @@
      "name": "Bordeaux",
      "avg_rating": 87.5,
      "tastings": 69,
-     "cellar_bottles": 90,
-     "cellar_pct": 30.8,
+     "cellar_bottles": 89,
+     "cellar_pct": 30.6,
      "verdict": "Neutral"
     },
     {
@@ -27076,8 +26968,8 @@
      "name": "Red",
      "avg_rating": 85.6,
      "tastings": 353,
-     "cellar_bottles": 256,
-     "cellar_pct": 87.7,
+     "cellar_bottles": 255,
+     "cellar_pct": 87.6,
      "verdict": "Neutral"
     },
     {
@@ -27575,9 +27467,9 @@
  },
  "consumption": {
   "total_purchased_ever": 695,
-  "total_remaining_ever": 292,
-  "total_consumed_ever": 403,
-  "consumed_pct": 58.0,
+  "total_remaining_ever": 291,
+  "total_consumed_ever": 404,
+  "consumed_pct": 58.1,
   "turnover_series": [
    {
     "year": 2019,
@@ -27617,7 +27509,7 @@
    {
     "year": 2026,
     "cumulative_purchased": 695,
-    "cumulative_remaining": 292
+    "cumulative_remaining": 291
    }
   ]
  },
