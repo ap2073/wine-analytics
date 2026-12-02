@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-30T18:58:46.790800+00:00",
+ "generated_at": "2026-12-02T02:01:57.443035+00:00",
  "current_year": 2026,
  "summary": {
   "total_bottles": 291,
   "total_wines": 89,
-  "total_value": 28899.57,
+  "total_value": 28903.75,
   "total_paid": 21511.25,
   "countries": 12,
   "avg_critic_score": 91.3
@@ -13,7 +13,7 @@
   {
    "name": "France",
    "bottles": 125,
-   "value": 11133.990000000002,
+   "value": 11129.700000000003,
    "wines": 32
   },
   {
@@ -25,7 +25,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4367.6,
+   "value": 4371.68,
    "wines": 18
   },
   {
@@ -37,7 +37,7 @@
   {
    "name": "South Africa",
    "bottles": 29,
-   "value": 1320.64,
+   "value": 1318.5400000000002,
    "wines": 11
   },
   {
@@ -49,7 +49,7 @@
   {
    "name": "Portugal",
    "bottles": 10,
-   "value": 562.03,
+   "value": 568.52,
    "wines": 5
   },
   {
@@ -87,13 +87,13 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 102,
-   "value": 9967.589999999997,
+   "value": 9967.799999999997,
    "wines": 27
   },
   {
    "name": "Syrah",
    "bottles": 33,
-   "value": 6744.2300000000005,
+   "value": 6742.130000000001,
    "wines": 6
   },
   {
@@ -111,7 +111,7 @@
   {
    "name": "Sangiovese",
    "bottles": 29,
-   "value": 1936.94,
+   "value": 1936.52,
    "wines": 6
   },
   {
@@ -129,7 +129,7 @@
   {
    "name": "Port Blend",
    "bottles": 8,
-   "value": 528.84,
+   "value": 535.33,
    "wines": 3
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "Bordeaux",
    "bottles": 89,
-   "value": 8426.929999999998,
+   "value": 8422.640000000001,
    "wines": 20
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Tuscany",
    "bottles": 35,
-   "value": 3350.8,
+   "value": 3354.88,
    "wines": 7
   },
   {
@@ -239,7 +239,7 @@
   {
    "name": "Coastal Region",
    "bottles": 23,
-   "value": 1135.9800000000002,
+   "value": 1133.88,
    "wines": 10
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "Douro",
    "bottles": 9,
-   "value": 549.21,
+   "value": 555.7,
    "wines": 4
   },
   {
@@ -336,7 +336,7 @@
   {
    "name": "Red",
    "bottles": 255,
-   "value": 26968.829999999994
+   "value": 26973.00999999999
   },
   {
    "name": "Orange",
@@ -353,12 +353,12 @@
   {
    "name": "Red",
    "bottles": 249,
-   "value": 26543.829999999994
+   "value": 26541.519999999997
   },
   {
    "name": "Fortified",
    "bottles": 6,
-   "value": 425.0
+   "value": 431.49
   },
   {
    "name": "Dessert / Sweet",
@@ -392,19 +392,19 @@
   {
    "name": "Tenuta San Guido",
    "bottles": 6,
-   "value": 1413.86,
+   "value": 1418.36,
    "wines": 1
   },
   {
    "name": "Château Pontet-Canet",
    "bottles": 10,
-   "value": 1387.3,
+   "value": 1382.4499999999998,
    "wines": 2
   },
   {
    "name": "Château Cos d'Estournel",
    "bottles": 6,
-   "value": 1113.82,
+   "value": 1112.27,
    "wines": 1
   },
   {
@@ -434,7 +434,7 @@
   {
    "name": "Château Les Carmes Haut-Brion",
    "bottles": 6,
-   "value": 676.57,
+   "value": 679.14,
    "wines": 1
   },
   {
@@ -472,17 +472,17 @@
   {
    "name": "Cellar",
    "bottles": 66,
-   "value": 4593.67
+   "value": 4588.82
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6442.0199999999995
+   "value": 6444.980000000001
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 17863.879999999997
+   "value": 17869.95
   }
  ],
  "drinking_window": {
@@ -1313,9 +1313,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 61.0,
-   "value_bottle": 70.37,
+   "value_bottle": 71.95,
    "total_paid": 183.0,
-   "total_value": 211.11,
+   "total_value": 215.84,
    "avg_critic_score": 96.5,
    "my_score": null,
    "critic_scores": {
@@ -1323,7 +1323,7 @@
    },
    "begin_consume": 2042,
    "end_consume": 2069,
-   "appreciation_pct": 15.4,
+   "appreciation_pct": 18.0,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -1636,9 +1636,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 56.0,
-   "value_bottle": 71.3,
+   "value_bottle": 71.88,
    "total_paid": 168.0,
-   "total_value": 213.89,
+   "total_value": 215.65,
    "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {
@@ -1646,7 +1646,7 @@
    },
    "begin_consume": 2031,
    "end_consume": 2059,
-   "appreciation_pct": 27.3,
+   "appreciation_pct": 28.4,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -1714,9 +1714,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 235.64,
+   "value_bottle": 236.39,
    "total_paid": 1164.0,
-   "total_value": 1413.86,
+   "total_value": 1418.36,
    "avg_critic_score": 94.0,
    "my_score": null,
    "critic_scores": {
@@ -1725,7 +1725,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 21.5,
+   "appreciation_pct": 21.9,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -1892,11 +1892,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
-    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
-    "title": "Mourvèdre"
-   }
+   "wiki": null
   },
   {
    "iWine": "3657038",
@@ -1953,9 +1949,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 57.0,
-   "value_bottle": 62.22,
+   "value_bottle": 62.15,
    "total_paid": 342.0,
-   "total_value": 373.32,
+   "total_value": 372.9,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -1964,7 +1960,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2040,
-   "appreciation_pct": 9.2,
+   "appreciation_pct": 9.0,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -1976,11 +1972,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
-    "url": "https://en.wikipedia.org/wiki/Sangiovese",
-    "title": "Sangiovese"
-   }
+   "wiki": null
   },
   {
    "iWine": "1399146",
@@ -2041,9 +2033,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 112.76,
+   "value_bottle": 113.19,
    "total_paid": 430.02,
-   "total_value": 676.57,
+   "total_value": 679.14,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -2052,7 +2044,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2053,
-   "appreciation_pct": 57.3,
+   "appreciation_pct": 57.9,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2326,9 +2318,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 235.64,
+   "value_bottle": 236.39,
    "total_paid": 1164.0,
-   "total_value": 1413.86,
+   "total_value": 1418.36,
    "avg_critic_score": 94.0,
    "my_score": null,
    "critic_scores": {
@@ -2337,7 +2329,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 21.5,
+   "appreciation_pct": 21.9,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2406,9 +2398,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 208.34,
+   "value_bottle": 207.13,
    "total_paid": 544.0,
-   "total_value": 833.37,
+   "total_value": 828.52,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -2417,7 +2409,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 53.2,
+   "appreciation_pct": 52.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2446,9 +2438,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 129.0,
-   "value_bottle": 185.64,
+   "value_bottle": 185.38,
    "total_paid": 774.0,
-   "total_value": 1113.82,
+   "total_value": 1112.27,
    "avg_critic_score": 90.2,
    "my_score": null,
    "critic_scores": {
@@ -2457,7 +2449,7 @@
    },
    "begin_consume": 2027,
    "end_consume": 2057,
-   "appreciation_pct": 43.9,
+   "appreciation_pct": 43.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2550,11 +2542,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
-    "url": "https://en.wikipedia.org/wiki/Sangiovese",
-    "title": "Sangiovese"
-   }
+   "wiki": null
   },
   {
    "iWine": "4495677",
@@ -2675,32 +2663,32 @@
    "wiki": null
   },
   {
-   "iWine": "2656322",
-   "wine": "Château Léoville Barton",
-   "vintage": "2016",
-   "producer": "Château Léoville Barton",
+   "iWine": "3984055",
+   "wine": "Château Les Carmes Haut-Brion",
+   "vintage": "2020",
+   "producer": "Château Les Carmes Haut-Brion",
    "country": "France",
    "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Saint-Julien",
+   "subregion": "Graves",
+   "appellation": "Pessac-Léognan",
    "color": "Red",
    "style": "Red",
    "varietal": "Red Bordeaux Blend",
    "location": "Cellar - BB&R",
    "quantity": 6,
-   "price_paid_bottle": 68.33,
-   "value_bottle": 112.95,
-   "total_paid": 409.98,
-   "total_value": 677.72,
-   "avg_critic_score": 93.5,
+   "price_paid_bottle": 71.67,
+   "value_bottle": 113.19,
+   "total_paid": 430.02,
+   "total_value": 679.14,
+   "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
-    "JR": 90.0,
-    "DR": 96.0
+    "JR": 85.0,
+    "DR": 100.0
    },
-   "begin_consume": 2026,
-   "end_consume": 2047,
-   "appreciation_pct": 65.3,
+   "begin_consume": 2030,
+   "end_consume": 2053,
+   "appreciation_pct": 57.9,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2709,8 +2697,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   }
@@ -3238,11 +3226,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
-    "url": "https://en.wikipedia.org/wiki/Sangiovese",
-    "title": "Sangiovese"
-   }
+   "wiki": null
   },
   {
    "iWine": "4876898",
@@ -3282,11 +3266,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
-    "url": "https://en.wikipedia.org/wiki/Sangiovese",
-    "title": "Sangiovese"
-   }
+   "wiki": null
   },
   {
    "iWine": "3661490",
@@ -3303,9 +3283,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 51.0,
-   "value_bottle": 44.81,
+   "value_bottle": 44.64,
    "total_paid": 306.0,
-   "total_value": 268.86,
+   "total_value": 267.85,
    "avg_critic_score": 87.9,
    "my_score": null,
    "critic_scores": {
@@ -3314,7 +3294,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2045,
-   "appreciation_pct": -12.1,
+   "appreciation_pct": -12.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -3672,9 +3652,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 129.0,
-   "value_bottle": 185.64,
+   "value_bottle": 185.38,
    "total_paid": 774.0,
-   "total_value": 1113.82,
+   "total_value": 1112.27,
    "avg_critic_score": 90.2,
    "my_score": null,
    "critic_scores": {
@@ -3683,7 +3663,7 @@
    },
    "begin_consume": 2027,
    "end_consume": 2057,
-   "appreciation_pct": 43.9,
+   "appreciation_pct": 43.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -3712,9 +3692,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 57.0,
-   "value_bottle": 62.22,
+   "value_bottle": 62.15,
    "total_paid": 342.0,
-   "total_value": 373.32,
+   "total_value": 372.9,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -3723,7 +3703,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2040,
-   "appreciation_pct": 9.2,
+   "appreciation_pct": 9.0,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -3735,11 +3715,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
-    "url": "https://en.wikipedia.org/wiki/Sangiovese",
-    "title": "Sangiovese"
-   }
+   "wiki": null
   },
   {
    "iWine": "3661320",
@@ -3902,11 +3878,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
-    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
-    "title": "Nebbiolo"
-   }
+   "wiki": null
   },
   {
    "iWine": "5519448",
@@ -4034,9 +4006,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 56.0,
-   "value_bottle": 71.3,
+   "value_bottle": 71.88,
    "total_paid": 168.0,
-   "total_value": 213.89,
+   "total_value": 215.65,
    "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {
@@ -4044,7 +4016,7 @@
    },
    "begin_consume": 2031,
    "end_consume": 2059,
-   "appreciation_pct": 27.3,
+   "appreciation_pct": 28.4,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -4070,12 +4042,12 @@
    "color": "White",
    "style": "White",
    "varietal": "Riesling",
-   "location": "Cellar",
-   "quantity": 1,
+   "location": "Cellar - Wine Society",
+   "quantity": 3,
    "price_paid_bottle": 45.0,
    "value_bottle": 45.52,
-   "total_paid": 45.0,
-   "total_value": 45.52,
+   "total_paid": 135.0,
+   "total_value": 136.55,
    "avg_critic_score": 92.8,
    "my_score": null,
    "critic_scores": {},
@@ -4107,12 +4079,12 @@
    "color": "White",
    "style": "White",
    "varietal": "Riesling",
-   "location": "Cellar - Wine Society",
-   "quantity": 3,
+   "location": "Cellar",
+   "quantity": 1,
    "price_paid_bottle": 45.0,
    "value_bottle": 45.52,
-   "total_paid": 135.0,
-   "total_value": 136.55,
+   "total_paid": 45.0,
+   "total_value": 45.52,
    "avg_critic_score": 92.8,
    "my_score": null,
    "critic_scores": {},
@@ -4170,11 +4142,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
-    "url": "https://en.wikipedia.org/wiki/Sangiovese",
-    "title": "Sangiovese"
-   }
+   "wiki": null
   },
   {
    "iWine": "2925612",
@@ -4554,9 +4522,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.33,
-   "value_bottle": 31.63,
+   "value_bottle": 31.73,
    "total_paid": 109.98,
-   "total_value": 189.81,
+   "total_value": 190.36,
    "avg_critic_score": 87.7,
    "my_score": null,
    "critic_scores": {
@@ -4565,7 +4533,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2044,
-   "appreciation_pct": 72.6,
+   "appreciation_pct": 73.1,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4714,9 +4682,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 112.76,
+   "value_bottle": 113.19,
    "total_paid": 430.02,
-   "total_value": 676.57,
+   "total_value": 679.14,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -4725,7 +4693,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2053,
-   "appreciation_pct": 57.3,
+   "appreciation_pct": 57.9,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4859,11 +4827,7 @@
     "hours": 3.0,
     "label": "~3–3.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
-    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
-    "title": "Nebbiolo"
-   }
+   "wiki": null
   },
   {
    "iWine": "5855669",
@@ -5361,9 +5325,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 208.34,
+   "value_bottle": 207.13,
    "total_paid": 544.0,
-   "total_value": 833.37,
+   "total_value": 828.52,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -5372,7 +5336,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 53.2,
+   "appreciation_pct": 52.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5441,9 +5405,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 54.0,
-   "value_bottle": 53.54,
+   "value_bottle": 52.84,
    "total_paid": 162.0,
-   "total_value": 160.62,
+   "total_value": 158.52,
    "avg_critic_score": 91.2,
    "my_score": null,
    "critic_scores": {
@@ -5451,7 +5415,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2040,
-   "appreciation_pct": -0.9,
+   "appreciation_pct": -2.1,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -5792,9 +5756,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 235.64,
+   "value_bottle": 236.39,
    "total_paid": 1164.0,
-   "total_value": 1413.86,
+   "total_value": 1418.36,
    "avg_critic_score": 94.0,
    "my_score": null,
    "critic_scores": {
@@ -5803,7 +5767,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 21.5,
+   "appreciation_pct": 21.9,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5855,11 +5819,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
-    "url": "https://en.wikipedia.org/wiki/Sangiovese",
-    "title": "Sangiovese"
-   }
+   "wiki": null
   },
   {
    "iWine": "5271148",
@@ -5899,11 +5859,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
-    "url": "https://en.wikipedia.org/wiki/Sangiovese",
-    "title": "Sangiovese"
-   }
+   "wiki": null
   },
   {
    "iWine": "5855674",
@@ -6035,9 +5991,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 61.0,
-   "value_bottle": 70.37,
+   "value_bottle": 71.95,
    "total_paid": 183.0,
-   "total_value": 211.11,
+   "total_value": 215.84,
    "avg_critic_score": 96.5,
    "my_score": null,
    "critic_scores": {
@@ -6045,7 +6001,7 @@
    },
    "begin_consume": 2042,
    "end_consume": 2069,
-   "appreciation_pct": 15.4,
+   "appreciation_pct": 18.0,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -6131,11 +6087,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
-    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
-    "title": "Mourvèdre"
-   }
+   "wiki": null
   },
   {
    "iWine": "5478726",
@@ -6332,11 +6284,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
-    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
-    "title": "Mourvèdre"
-   }
+   "wiki": null
   },
   {
    "iWine": "3485127",
@@ -6669,9 +6617,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.33,
-   "value_bottle": 31.63,
+   "value_bottle": 31.73,
    "total_paid": 109.98,
-   "total_value": 189.81,
+   "total_value": 190.36,
    "avg_critic_score": 87.7,
    "my_score": null,
    "critic_scores": {
@@ -6680,7 +6628,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2044,
-   "appreciation_pct": 72.6,
+   "appreciation_pct": 73.1,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6849,11 +6797,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
-    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
-    "title": "Nebbiolo"
-   }
+   "wiki": null
   },
   {
    "iWine": "3656215",
@@ -6950,9 +6894,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 112.76,
+   "value_bottle": 113.19,
    "total_paid": 430.02,
-   "total_value": 676.57,
+   "total_value": 679.14,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -6961,7 +6905,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2053,
-   "appreciation_pct": 57.3,
+   "appreciation_pct": 57.9,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7071,9 +7015,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 208.34,
+   "value_bottle": 207.13,
    "total_paid": 544.0,
-   "total_value": 833.37,
+   "total_value": 828.52,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -7082,7 +7026,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 53.2,
+   "appreciation_pct": 52.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7175,11 +7119,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
-    "url": "https://en.wikipedia.org/wiki/Sangiovese",
-    "title": "Sangiovese"
-   }
+   "wiki": null
   }
  ],
  "top_losers": [
@@ -7392,9 +7332,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 51.0,
-   "value_bottle": 44.81,
+   "value_bottle": 44.64,
    "total_paid": 306.0,
-   "total_value": 268.86,
+   "total_value": 267.85,
    "avg_critic_score": 87.9,
    "my_score": null,
    "critic_scores": {
@@ -7403,7 +7343,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2045,
-   "appreciation_pct": -12.1,
+   "appreciation_pct": -12.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7532,6 +7472,45 @@
    "wiki": null
   },
   {
+   "iWine": "5456365",
+   "wine": "Porseleinberg Swartland",
+   "vintage": "2023",
+   "producer": "Porseleinberg",
+   "country": "South Africa",
+   "region": "Coastal Region",
+   "subregion": "Swartland",
+   "appellation": "Unknown",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Syrah",
+   "location": "Cellar - Wine Society",
+   "quantity": 3,
+   "price_paid_bottle": 54.0,
+   "value_bottle": 52.84,
+   "total_paid": 162.0,
+   "total_value": 158.52,
+   "avg_critic_score": 91.2,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 87.5
+   },
+   "begin_consume": 2028,
+   "end_consume": 2040,
+   "appreciation_pct": -2.1,
+   "body": "Full",
+   "tannin": "High",
+   "pairings": [
+    "peppered steak",
+    "game",
+    "barbecue"
+   ],
+   "decant": {
+    "hours": 1.5,
+    "label": "~1.5–2 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
    "iWine": "4638895",
    "wine": "Château Troplong Mondot",
    "vintage": "2022",
@@ -7567,45 +7546,6 @@
    "decant": {
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
-   "iWine": "5456365",
-   "wine": "Porseleinberg Swartland",
-   "vintage": "2023",
-   "producer": "Porseleinberg",
-   "country": "South Africa",
-   "region": "Coastal Region",
-   "subregion": "Swartland",
-   "appellation": "Unknown",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Syrah",
-   "location": "Cellar - Wine Society",
-   "quantity": 3,
-   "price_paid_bottle": 54.0,
-   "value_bottle": 53.54,
-   "total_paid": 162.0,
-   "total_value": 160.62,
-   "avg_critic_score": 91.2,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 87.5
-   },
-   "begin_consume": 2028,
-   "end_consume": 2040,
-   "appreciation_pct": -0.9,
-   "body": "Full",
-   "tannin": "High",
-   "pairings": [
-    "peppered steak",
-    "game",
-    "barbecue"
-   ],
-   "decant": {
-    "hours": 1.5,
-    "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   },
@@ -7697,12 +7637,12 @@
    "color": "White",
    "style": "White",
    "varietal": "Riesling",
-   "location": "Cellar",
-   "quantity": 1,
+   "location": "Cellar - Wine Society",
+   "quantity": 3,
    "price_paid_bottle": 45.0,
    "value_bottle": 45.52,
-   "total_paid": 45.0,
-   "total_value": 45.52,
+   "total_paid": 135.0,
+   "total_value": 136.55,
    "avg_critic_score": 92.8,
    "my_score": null,
    "critic_scores": {},
@@ -7734,12 +7674,12 @@
    "color": "White",
    "style": "White",
    "varietal": "Riesling",
-   "location": "Cellar - Wine Society",
-   "quantity": 3,
+   "location": "Cellar",
+   "quantity": 1,
    "price_paid_bottle": 45.0,
    "value_bottle": 45.52,
-   "total_paid": 135.0,
-   "total_value": 136.55,
+   "total_paid": 45.0,
+   "total_value": 45.52,
    "avg_critic_score": 92.8,
    "my_score": null,
    "critic_scores": {},
@@ -7847,8 +7787,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 1164.0,
-   "value": 1413.86,
-   "appreciation_pct": 21.5,
+   "value": 1418.36,
+   "appreciation_pct": 21.9,
    "avg_score": 94.0,
    "countries": [
     "Italy"
@@ -7869,8 +7809,8 @@
    "wines": 2,
    "bottles": 10,
    "paid": 844.0,
-   "value": 1387.3,
-   "appreciation_pct": 64.4,
+   "value": 1382.45,
+   "appreciation_pct": 63.8,
    "avg_score": 90.9,
    "countries": [
     "France"
@@ -7891,8 +7831,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 774.0,
-   "value": 1113.82,
-   "appreciation_pct": 43.9,
+   "value": 1112.27,
+   "appreciation_pct": 43.7,
    "avg_score": 90.2,
    "countries": [
     "France"
@@ -7977,8 +7917,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 430.02,
-   "value": 676.57,
-   "appreciation_pct": 57.3,
+   "value": 679.14,
+   "appreciation_pct": 57.9,
    "avg_score": 93.3,
    "countries": [
     "France"
@@ -8107,8 +8047,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 342.0,
-   "value": 373.32,
-   "appreciation_pct": 9.2,
+   "value": 372.9,
+   "appreciation_pct": 9.0,
    "avg_score": 93.3,
    "countries": [
     "Italy"
@@ -8139,8 +8079,8 @@
    "wines": 2,
    "bottles": 12,
    "paid": 217.98,
-   "value": 362.89,
-   "appreciation_pct": 66.5,
+   "value": 363.44,
+   "appreciation_pct": 66.7,
    "avg_score": 88.9,
    "countries": [
     "France"
@@ -8279,8 +8219,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 306.0,
-   "value": 268.86,
-   "appreciation_pct": -12.1,
+   "value": 267.85,
+   "appreciation_pct": -12.5,
    "avg_score": 87.9,
    "countries": [
     "France"
@@ -8361,13 +8301,13 @@
    "wikidata": null
   },
   {
-   "name": "Graham",
+   "name": "Taylor (Fladgate)",
    "wines": 1,
    "bottles": 3,
-   "paid": 168.0,
-   "value": 213.89,
-   "appreciation_pct": 27.3,
-   "avg_score": 94.2,
+   "paid": 183.0,
+   "value": 215.84,
+   "appreciation_pct": 17.9,
+   "avg_score": 96.5,
    "countries": [
     "Portugal"
    ],
@@ -8377,13 +8317,13 @@
    "wikidata": null
   },
   {
-   "name": "Taylor (Fladgate)",
+   "name": "Graham",
    "wines": 1,
    "bottles": 3,
-   "paid": 183.0,
-   "value": 211.11,
-   "appreciation_pct": 15.4,
-   "avg_score": 96.5,
+   "paid": 168.0,
+   "value": 215.65,
+   "appreciation_pct": 28.4,
+   "avg_score": 94.2,
    "countries": [
     "Portugal"
    ],
@@ -8531,8 +8471,8 @@
    "wines": 1,
    "bottles": 3,
    "paid": 162.0,
-   "value": 160.62,
-   "appreciation_pct": -0.9,
+   "value": 158.52,
+   "appreciation_pct": -2.1,
    "avg_score": 91.2,
    "countries": [
     "South Africa"
@@ -9173,7 +9113,7 @@
    }
   },
   "avg_bottle_price_paid": 73.92,
-  "avg_bottle_value_now": 99.31,
+  "avg_bottle_value_now": 99.33,
   "avg_cellar_age_years": 17.3,
   "largest_single_purchase": {
    "date": "2026-03-06",
@@ -9203,7 +9143,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 569
+    "days_held": 571
    },
    {
     "iWine": "4986829",
@@ -9211,7 +9151,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 541
+    "days_held": 543
    },
    {
     "iWine": "4390612",
@@ -9219,7 +9159,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 537
+    "days_held": 539
    },
    {
     "iWine": "4641506",
@@ -9227,7 +9167,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 515
+    "days_held": 517
    },
    {
     "iWine": "4638895",
@@ -9235,7 +9175,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 515
+    "days_held": 517
    },
    {
     "iWine": "4876898",
@@ -9243,7 +9183,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 506
+    "days_held": 508
    },
    {
     "iWine": "4547984",
@@ -9251,7 +9191,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 506
+    "days_held": 508
    },
    {
     "iWine": "3709255",
@@ -9259,7 +9199,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 506
+    "days_held": 508
    },
    {
     "iWine": "5271148",
@@ -9267,7 +9207,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 506
+    "days_held": 508
    },
    {
     "iWine": "4638813",
@@ -9275,16 +9215,16 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 505
+    "days_held": 507
    }
   ],
-  "total_appreciation_pct": 34.3
+  "total_appreciation_pct": 34.4
  },
  "map_countries": [
   {
    "name": "France",
    "bottles": 125,
-   "value": 11133.990000000002,
+   "value": 11129.700000000003,
    "wines": 32,
    "lat": 46.6,
    "lon": 2.2
@@ -9300,7 +9240,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4367.6,
+   "value": 4371.68,
    "wines": 18,
    "lat": 42.8,
    "lon": 12.6
@@ -9316,7 +9256,7 @@
   {
    "name": "South Africa",
    "bottles": 29,
-   "value": 1320.64,
+   "value": 1318.5400000000002,
    "wines": 11,
    "lat": -33.9,
    "lon": 20.0
@@ -9332,7 +9272,7 @@
   {
    "name": "Portugal",
    "bottles": 10,
-   "value": 562.03,
+   "value": 568.52,
    "wines": 5,
    "lat": 39.6,
    "lon": -8.0
@@ -19031,7 +18971,7 @@
     "date": "2026-07-24",
     "month": "2026-07",
     "rating": 90.0,
-    "community_score": 89.9918032786885,
+    "community_score": 89.983606557377,
     "delta": 0.0,
     "notes_text": ""
    },
@@ -19255,8 +19195,8 @@
     "date": "2026-07-11",
     "month": "2026-07",
     "rating": 90.0,
-    "community_score": 92.6666666666667,
-    "delta": -2.7,
+    "community_score": 92.625,
+    "delta": -2.6,
     "notes_text": ""
    },
    {
@@ -19671,8 +19611,8 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 90.0,
-    "community_score": 92.1578947368421,
-    "delta": -2.2,
+    "community_score": 92.1298701298701,
+    "delta": -2.1,
     "notes_text": ""
    },
    {
@@ -19911,7 +19851,7 @@
     "date": "2026-05-03",
     "month": "2026-05",
     "rating": 93.0,
-    "community_score": 93.3929961089494,
+    "community_score": 93.3950777202073,
     "delta": -0.4,
     "notes_text": ""
    },
@@ -20167,7 +20107,7 @@
     "date": "2026-03-06",
     "month": "2026-03",
     "rating": 92.0,
-    "community_score": 93.5161290322581,
+    "community_score": 93.5060240963855,
     "delta": -1.5,
     "notes_text": ""
    },
@@ -20359,8 +20299,8 @@
     "date": "2026-02-14",
     "month": "2026-02",
     "rating": 85.0,
-    "community_score": 92.1578947368421,
-    "delta": -7.2,
+    "community_score": 92.1298701298701,
+    "delta": -7.1,
     "notes_text": ""
    },
    {
