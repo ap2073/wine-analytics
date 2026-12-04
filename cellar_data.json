@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03T06:57:52.584150+00:00",
+ "generated_at": "2026-12-04T14:40:37.780392+00:00",
  "current_year": 2026,
  "summary": {
   "total_bottles": 291,
   "total_wines": 89,
-  "total_value": 28884.11,
+  "total_value": 28944.55,
   "total_paid": 21511.25,
   "countries": 12,
   "avg_critic_score": 91.3
@@ -13,37 +13,37 @@
   {
    "name": "France",
    "bottles": 125,
-   "value": 11120.380000000001,
+   "value": 11108.890000000001,
    "wines": 32
   },
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7483.6900000000005,
+   "value": 7483.4800000000005,
    "wines": 8
   },
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4358.01,
+   "value": 4447.6900000000005,
    "wines": 18
   },
   {
    "name": "Spain",
    "bottles": 13,
-   "value": 2654.3,
+   "value": 2635.06,
    "wines": 7
   },
   {
    "name": "South Africa",
    "bottles": 29,
-   "value": 1318.5400000000002,
+   "value": 1319.68,
    "wines": 11
   },
   {
    "name": "Portugal",
    "bottles": 10,
-   "value": 573.71,
+   "value": 574.27,
    "wines": 5
   },
   {
@@ -87,7 +87,7 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 102,
-   "value": 9948.129999999996,
+   "value": 10026.319999999996,
    "wines": 27
   },
   {
@@ -99,13 +99,13 @@
   {
    "name": "Tempranillo",
    "bottles": 10,
-   "value": 2530.78,
+   "value": 2509.27,
    "wines": 4
   },
   {
    "name": "Cabernet Sauvignon",
    "bottles": 18,
-   "value": 2484.88,
+   "value": 2486.02,
    "wines": 3
   },
   {
@@ -117,7 +117,7 @@
   {
    "name": "Pinot Noir",
    "bottles": 12,
-   "value": 851.02,
+   "value": 850.8100000000001,
    "wines": 4
   },
   {
@@ -129,7 +129,7 @@
   {
    "name": "Port Blend",
    "bottles": 8,
-   "value": 540.52,
+   "value": 541.08,
    "wines": 3
   },
   {
@@ -189,7 +189,7 @@
   {
    "name": "Albariño",
    "bottles": 2,
-   "value": 93.72,
+   "value": 95.99000000000001,
    "wines": 2
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "Bordeaux",
    "bottles": 89,
-   "value": 8413.32,
+   "value": 8401.83,
    "wines": 20
   },
   {
@@ -221,13 +221,13 @@
   {
    "name": "Tuscany",
    "bottles": 35,
-   "value": 3344.5299999999997,
+   "value": 3434.21,
    "wines": 7
   },
   {
    "name": "Castilla y León",
    "bottles": 10,
-   "value": 2530.78,
+   "value": 2509.27,
    "wines": 4
   },
   {
@@ -239,7 +239,7 @@
   {
    "name": "Coastal Region",
    "bottles": 23,
-   "value": 1133.88,
+   "value": 1135.02,
    "wines": 10
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "Douro",
    "bottles": 9,
-   "value": 560.89,
+   "value": 561.45,
    "wines": 4
   },
   {
@@ -311,7 +311,7 @@
   {
    "name": "Galicia",
    "bottles": 2,
-   "value": 93.72,
+   "value": 95.99000000000001,
    "wines": 2
   },
   {
@@ -331,12 +331,12 @@
   {
    "name": "White",
    "bottles": 35,
-   "value": 1923.8500000000001
+   "value": 1926.1200000000001
   },
   {
    "name": "Red",
    "bottles": 255,
-   "value": 26953.369999999988
+   "value": 27011.53999999999
   },
   {
    "name": "Orange",
@@ -348,17 +348,17 @@
   {
    "name": "White",
    "bottles": 26,
-   "value": 1276.16
+   "value": 1278.43
   },
   {
    "name": "Red",
    "bottles": 249,
-   "value": 26516.689999999988
+   "value": 26574.299999999992
   },
   {
    "name": "Fortified",
    "bottles": 6,
-   "value": 436.68
+   "value": 437.24
   },
   {
    "name": "Dessert / Sweet",
@@ -386,19 +386,19 @@
   {
    "name": "Bodegas Vega-Sicilia",
    "bottles": 9,
-   "value": 2492.6,
+   "value": 2471.7900000000004,
    "wines": 3
   },
   {
    "name": "Tenuta San Guido",
    "bottles": 6,
-   "value": 1408.01,
+   "value": 1497.69,
    "wines": 1
   },
   {
    "name": "Château Pontet-Canet",
    "bottles": 10,
-   "value": 1382.4499999999998,
+   "value": 1379.79,
    "wines": 2
   },
   {
@@ -410,13 +410,13 @@
   {
    "name": "Château Léoville Barton",
    "bottles": 9,
-   "value": 874.1500000000001,
+   "value": 855.8599999999999,
    "wines": 2
   },
   {
    "name": "Château Troplong Mondot",
    "bottles": 9,
-   "value": 857.61,
+   "value": 849.52,
    "wines": 2
   },
   {
@@ -434,13 +434,13 @@
   {
    "name": "Château Les Carmes Haut-Brion",
    "bottles": 6,
-   "value": 675.28,
+   "value": 675.09,
    "wines": 1
   },
   {
    "name": "Château Lynch-Bages",
    "bottles": 4,
-   "value": 657.2,
+   "value": 674.94,
    "wines": 1
   },
   {
@@ -472,17 +472,17 @@
   {
    "name": "Cellar",
    "bottles": 66,
-   "value": 4588.82
+   "value": 4605.26
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6449.02
+   "value": 6450.720000000001
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 17846.269999999997
+   "value": 17888.569999999996
   }
  ],
  "drinking_window": {
@@ -1218,7 +1218,7 @@
     "producer": "Raats",
     "quantity": 1,
     "begin": 2031,
-    "end": 2042
+    "end": 2043
    },
    {
     "iWine": "5855674",
@@ -1432,9 +1432,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 288.0,
-   "value_bottle": 359.66,
+   "value_bottle": 354.71,
    "total_paid": 864.0,
-   "total_value": 1078.98,
+   "total_value": 1064.14,
    "avg_critic_score": 95.1,
    "my_score": null,
    "critic_scores": {
@@ -1443,7 +1443,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2044,
-   "appreciation_pct": 24.9,
+   "appreciation_pct": 23.2,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -1636,9 +1636,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 56.0,
-   "value_bottle": 71.88,
+   "value_bottle": 72.07,
    "total_paid": 168.0,
-   "total_value": 215.65,
+   "total_value": 216.21,
    "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {
@@ -1646,7 +1646,7 @@
    },
    "begin_consume": 2031,
    "end_consume": 2059,
-   "appreciation_pct": 28.4,
+   "appreciation_pct": 28.7,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -1714,9 +1714,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 234.67,
+   "value_bottle": 249.61,
    "total_paid": 1164.0,
-   "total_value": 1408.01,
+   "total_value": 1497.69,
    "avg_critic_score": 94.0,
    "my_score": null,
    "critic_scores": {
@@ -1725,7 +1725,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 21.0,
+   "appreciation_pct": 28.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -1754,9 +1754,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 108.0,
-   "value_bottle": 164.3,
+   "value_bottle": 168.74,
    "total_paid": 432.0,
-   "total_value": 657.2,
+   "total_value": 674.94,
    "avg_critic_score": 93.6,
    "my_score": 92.0,
    "critic_scores": {
@@ -1766,7 +1766,7 @@
    },
    "begin_consume": 2021,
    "end_consume": 2047,
-   "appreciation_pct": 52.1,
+   "appreciation_pct": 56.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -1795,9 +1795,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 68.33,
-   "value_bottle": 112.95,
+   "value_bottle": 109.9,
    "total_paid": 409.98,
-   "total_value": 677.72,
+   "total_value": 659.43,
    "avg_critic_score": 93.5,
    "my_score": null,
    "critic_scores": {
@@ -1806,7 +1806,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2047,
-   "appreciation_pct": 65.3,
+   "appreciation_pct": 60.8,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2033,9 +2033,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 112.55,
+   "value_bottle": 112.52,
    "total_paid": 430.02,
-   "total_value": 675.28,
+   "total_value": 675.09,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -2073,9 +2073,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 225.0,
-   "value_bottle": 337.23,
+   "value_bottle": 335.24,
    "total_paid": 675.0,
-   "total_value": 1011.68,
+   "total_value": 1005.71,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -2084,7 +2084,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2041,
-   "appreciation_pct": 49.9,
+   "appreciation_pct": 49.0,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -2194,9 +2194,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 288.0,
-   "value_bottle": 359.66,
+   "value_bottle": 354.71,
    "total_paid": 864.0,
-   "total_value": 1078.98,
+   "total_value": 1064.14,
    "avg_critic_score": 95.1,
    "my_score": null,
    "critic_scores": {
@@ -2205,7 +2205,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2044,
-   "appreciation_pct": 24.9,
+   "appreciation_pct": 23.2,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -2234,9 +2234,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 225.0,
-   "value_bottle": 337.23,
+   "value_bottle": 335.24,
    "total_paid": 675.0,
-   "total_value": 1011.68,
+   "total_value": 1005.71,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -2245,7 +2245,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2041,
-   "appreciation_pct": 49.9,
+   "appreciation_pct": 49.0,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -2318,9 +2318,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 234.67,
+   "value_bottle": 249.61,
    "total_paid": 1164.0,
-   "total_value": 1408.01,
+   "total_value": 1497.69,
    "avg_critic_score": 94.0,
    "my_score": null,
    "critic_scores": {
@@ -2329,7 +2329,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 21.0,
+   "appreciation_pct": 28.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2398,9 +2398,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 207.13,
+   "value_bottle": 206.46,
    "total_paid": 544.0,
-   "total_value": 828.52,
+   "total_value": 825.86,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -2409,7 +2409,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 52.3,
+   "appreciation_pct": 51.8,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2478,9 +2478,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 108.0,
-   "value_bottle": 164.3,
+   "value_bottle": 168.74,
    "total_paid": 432.0,
-   "total_value": 657.2,
+   "total_value": 674.94,
    "avg_critic_score": 93.6,
    "my_score": 92.0,
    "critic_scores": {
@@ -2490,7 +2490,7 @@
    },
    "begin_consume": 2021,
    "end_consume": 2047,
-   "appreciation_pct": 52.1,
+   "appreciation_pct": 56.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2663,32 +2663,32 @@
    "wiki": null
   },
   {
-   "iWine": "2656322",
-   "wine": "Château Léoville Barton",
-   "vintage": "2016",
-   "producer": "Château Léoville Barton",
+   "iWine": "3984055",
+   "wine": "Château Les Carmes Haut-Brion",
+   "vintage": "2020",
+   "producer": "Château Les Carmes Haut-Brion",
    "country": "France",
    "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Saint-Julien",
+   "subregion": "Graves",
+   "appellation": "Pessac-Léognan",
    "color": "Red",
    "style": "Red",
    "varietal": "Red Bordeaux Blend",
    "location": "Cellar - BB&R",
    "quantity": 6,
-   "price_paid_bottle": 68.33,
-   "value_bottle": 112.95,
-   "total_paid": 409.98,
-   "total_value": 677.72,
-   "avg_critic_score": 93.5,
+   "price_paid_bottle": 71.67,
+   "value_bottle": 112.52,
+   "total_paid": 430.02,
+   "total_value": 675.09,
+   "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
-    "JR": 90.0,
-    "DR": 96.0
+    "JR": 85.0,
+    "DR": 100.0
    },
-   "begin_consume": 2026,
-   "end_consume": 2047,
-   "appreciation_pct": 65.3,
+   "begin_consume": 2030,
+   "end_consume": 2053,
+   "appreciation_pct": 57.0,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2697,8 +2697,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   }
@@ -3547,11 +3547,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Montepulciano is a medieval and Renaissance hill town and comune in the Italian province of Siena in southern Tuscany. It sits high on a 605-metre (1,985 ft) limestone ridge, 13 kilometres (8 mi) east of Pienza, 70 kilometres (43 mi) southeast of Siena, 124 kilometres (77 mi) southeast of Florence, and 186 kilometres (116 mi) north of Rome by car.",
-    "url": "https://en.wikipedia.org/wiki/Montepulciano",
-    "title": "Montepulciano"
-   }
+   "wiki": null
   },
   {
    "iWine": "4641506",
@@ -4006,9 +4002,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 56.0,
-   "value_bottle": 71.88,
+   "value_bottle": 72.07,
    "total_paid": 168.0,
-   "total_value": 215.65,
+   "total_value": 216.21,
    "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {
@@ -4016,7 +4012,7 @@
    },
    "begin_consume": 2031,
    "end_consume": 2059,
-   "appreciation_pct": 28.4,
+   "appreciation_pct": 28.7,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -4602,9 +4598,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 68.33,
-   "value_bottle": 112.95,
+   "value_bottle": 109.9,
    "total_paid": 409.98,
-   "total_value": 677.72,
+   "total_value": 659.43,
    "avg_critic_score": 93.5,
    "my_score": null,
    "critic_scores": {
@@ -4613,7 +4609,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2047,
-   "appreciation_pct": 65.3,
+   "appreciation_pct": 60.8,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4682,9 +4678,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 112.55,
+   "value_bottle": 112.52,
    "total_paid": 430.02,
-   "total_value": 675.28,
+   "total_value": 675.09,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -4722,9 +4718,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 108.0,
-   "value_bottle": 164.3,
+   "value_bottle": 168.74,
    "total_paid": 432.0,
-   "total_value": 657.2,
+   "total_value": 674.94,
    "avg_critic_score": 93.6,
    "my_score": 92.0,
    "critic_scores": {
@@ -4734,7 +4730,7 @@
    },
    "begin_consume": 2021,
    "end_consume": 2047,
-   "appreciation_pct": 52.1,
+   "appreciation_pct": 56.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4783,11 +4779,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Montepulciano is a medieval and Renaissance hill town and comune in the Italian province of Siena in southern Tuscany. It sits high on a 605-metre (1,985 ft) limestone ridge, 13 kilometres (8 mi) east of Pienza, 70 kilometres (43 mi) southeast of Siena, 124 kilometres (77 mi) southeast of Florence, and 186 kilometres (116 mi) north of Rome by car.",
-    "url": "https://en.wikipedia.org/wiki/Montepulciano",
-    "title": "Montepulciano"
-   }
+   "wiki": null
   },
   {
    "iWine": "4547984",
@@ -4881,15 +4873,15 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 22.0,
-   "value_bottle": 31.62,
+   "value_bottle": 31.81,
    "total_paid": 132.0,
-   "total_value": 189.74,
+   "total_value": 190.88,
    "avg_critic_score": null,
    "my_score": null,
    "critic_scores": {},
    "begin_consume": 2030,
    "end_consume": 2039,
-   "appreciation_pct": 43.7,
+   "appreciation_pct": 44.6,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -4959,15 +4951,15 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 23.33,
-   "value_bottle": 38.18,
+   "value_bottle": 37.48,
    "total_paid": 23.33,
-   "total_value": 38.18,
+   "total_value": 37.48,
    "avg_critic_score": 91.4,
    "my_score": 90.0,
    "critic_scores": {},
    "begin_consume": 2025,
    "end_consume": 2038,
-   "appreciation_pct": 63.7,
+   "appreciation_pct": 60.7,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -5079,9 +5071,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 46.0,
-   "value_bottle": 47.04,
+   "value_bottle": 49.31,
    "total_paid": 46.0,
-   "total_value": 47.04,
+   "total_value": 49.31,
    "avg_critic_score": 87.8,
    "my_score": null,
    "critic_scores": {
@@ -5090,7 +5082,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2031,
-   "appreciation_pct": 2.3,
+   "appreciation_pct": 7.2,
    "body": "Light-medium",
    "tannin": "None",
    "pairings": [
@@ -5326,9 +5318,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 207.13,
+   "value_bottle": 206.46,
    "total_paid": 544.0,
-   "total_value": 828.52,
+   "total_value": 825.86,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -5337,7 +5329,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 52.3,
+   "appreciation_pct": 51.8,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5565,7 +5557,7 @@
    "my_score": null,
    "critic_scores": {},
    "begin_consume": 2031,
-   "end_consume": 2042,
+   "end_consume": 2043,
    "appreciation_pct": 42.3,
    "body": "Medium",
    "tannin": "Medium",
@@ -5757,9 +5749,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 234.67,
+   "value_bottle": 249.61,
    "total_paid": 1164.0,
-   "total_value": 1408.01,
+   "total_value": 1497.69,
    "avg_critic_score": 94.0,
    "my_score": null,
    "critic_scores": {
@@ -5768,7 +5760,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 21.0,
+   "appreciation_pct": 28.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6105,9 +6097,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 53.17,
+   "value_bottle": 52.96,
    "total_paid": 0.0,
-   "total_value": 53.17,
+   "total_value": 52.96,
    "avg_critic_score": 90.2,
    "my_score": 90.0,
    "critic_scores": {
@@ -6145,9 +6137,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 105.83,
-   "value_bottle": 103.9,
+   "value_bottle": 102.55,
    "total_paid": 634.98,
-   "total_value": 623.39,
+   "total_value": 615.3,
    "avg_critic_score": 89.9,
    "my_score": null,
    "critic_scores": {
@@ -6155,7 +6147,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2056,
-   "appreciation_pct": -1.8,
+   "appreciation_pct": -3.1,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6302,9 +6294,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 288.0,
-   "value_bottle": 359.66,
+   "value_bottle": 354.71,
    "total_paid": 864.0,
-   "total_value": 1078.98,
+   "total_value": 1064.14,
    "avg_critic_score": 95.1,
    "my_score": null,
    "critic_scores": {
@@ -6313,7 +6305,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2044,
-   "appreciation_pct": 24.9,
+   "appreciation_pct": 23.2,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -6342,9 +6334,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 225.0,
-   "value_bottle": 337.23,
+   "value_bottle": 335.24,
    "total_paid": 675.0,
-   "total_value": 1011.68,
+   "total_value": 1005.71,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -6353,7 +6345,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2041,
-   "appreciation_pct": 49.9,
+   "appreciation_pct": 49.0,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -6684,83 +6676,6 @@
    "wiki": null
   },
   {
-   "iWine": "2656322",
-   "wine": "Château Léoville Barton",
-   "vintage": "2016",
-   "producer": "Château Léoville Barton",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Saint-Julien",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 68.33,
-   "value_bottle": 112.95,
-   "total_paid": 409.98,
-   "total_value": 677.72,
-   "avg_critic_score": 93.5,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 90.0,
-    "DR": 96.0
-   },
-   "begin_consume": 2026,
-   "end_consume": 2047,
-   "appreciation_pct": 65.3,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
-   },
-   "wiki": null
-  },
-  {
-   "iWine": "5458680",
-   "wine": "Pago de Carraovejas Ribera del Duero",
-   "vintage": "2023",
-   "producer": "Pago de Carraovejas",
-   "country": "Spain",
-   "region": "Castilla y León",
-   "subregion": "Unknown",
-   "appellation": "Ribera del Duero",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Tempranillo",
-   "location": "Cellar",
-   "quantity": 1,
-   "price_paid_bottle": 23.33,
-   "value_bottle": 38.18,
-   "total_paid": 23.33,
-   "total_value": 38.18,
-   "avg_critic_score": 91.4,
-   "my_score": 90.0,
-   "critic_scores": {},
-   "begin_consume": 2025,
-   "end_consume": 2038,
-   "appreciation_pct": 63.7,
-   "body": "Medium-full",
-   "tannin": "Medium-high",
-   "pairings": [
-    "roast lamb",
-    "chorizo & charcuterie",
-    "manchego cheese"
-   ],
-   "decant": {
-    "hours": 1.5,
-    "label": "~1.5–2 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "1739128",
    "wine": "Giacomo Fenocchio Barolo Villero",
    "vintage": "2010",
@@ -6797,6 +6712,83 @@
    "decant": {
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "2656322",
+   "wine": "Château Léoville Barton",
+   "vintage": "2016",
+   "producer": "Château Léoville Barton",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Saint-Julien",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 68.33,
+   "value_bottle": 109.9,
+   "total_paid": 409.98,
+   "total_value": 659.43,
+   "avg_critic_score": 93.5,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 90.0,
+    "DR": 96.0
+   },
+   "begin_consume": 2026,
+   "end_consume": 2047,
+   "appreciation_pct": 60.8,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "5458680",
+   "wine": "Pago de Carraovejas Ribera del Duero",
+   "vintage": "2023",
+   "producer": "Pago de Carraovejas",
+   "country": "Spain",
+   "region": "Castilla y León",
+   "subregion": "Unknown",
+   "appellation": "Ribera del Duero",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Tempranillo",
+   "location": "Cellar",
+   "quantity": 1,
+   "price_paid_bottle": 23.33,
+   "value_bottle": 37.48,
+   "total_paid": 23.33,
+   "total_value": 37.48,
+   "avg_critic_score": 91.4,
+   "my_score": 90.0,
+   "critic_scores": {},
+   "begin_consume": 2025,
+   "end_consume": 2038,
+   "appreciation_pct": 60.7,
+   "body": "Medium-full",
+   "tannin": "Medium-high",
+   "pairings": [
+    "roast lamb",
+    "chorizo & charcuterie",
+    "manchego cheese"
+   ],
+   "decant": {
+    "hours": 1.5,
+    "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   },
@@ -6895,9 +6887,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 112.55,
+   "value_bottle": 112.52,
    "total_paid": 430.02,
-   "total_value": 675.28,
+   "total_value": 675.09,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -6954,6 +6946,47 @@
    "decant": {
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "1123088",
+   "wine": "Château Lynch-Bages",
+   "vintage": "2010",
+   "producer": "Château Lynch-Bages",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Pauillac",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar",
+   "quantity": 4,
+   "price_paid_bottle": 108.0,
+   "value_bottle": 168.74,
+   "total_paid": 432.0,
+   "total_value": 674.94,
+   "avg_critic_score": 93.6,
+   "my_score": 92.0,
+   "critic_scores": {
+    "JR": 90.0,
+    "JG": 94.0,
+    "DR": 97.0
+   },
+   "begin_consume": 2021,
+   "end_consume": 2047,
+   "appreciation_pct": 56.2,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -7016,9 +7049,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 207.13,
+   "value_bottle": 206.46,
    "total_paid": 544.0,
-   "total_value": 828.52,
+   "total_value": 825.86,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -7027,48 +7060,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 52.3,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
-   },
-   "wiki": null
-  },
-  {
-   "iWine": "1123088",
-   "wine": "Château Lynch-Bages",
-   "vintage": "2010",
-   "producer": "Château Lynch-Bages",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Pauillac",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar",
-   "quantity": 4,
-   "price_paid_bottle": 108.0,
-   "value_bottle": 164.3,
-   "total_paid": 432.0,
-   "total_value": 657.2,
-   "avg_critic_score": 93.6,
-   "my_score": 92.0,
-   "critic_scores": {
-    "JR": 90.0,
-    "JG": 94.0,
-    "DR": 97.0
-   },
-   "begin_consume": 2021,
-   "end_consume": 2047,
-   "appreciation_pct": 52.1,
+   "appreciation_pct": 51.8,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7473,6 +7465,45 @@
    "wiki": null
   },
   {
+   "iWine": "4638895",
+   "wine": "Château Troplong Mondot",
+   "vintage": "2022",
+   "producer": "Château Troplong Mondot",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Libournais",
+   "appellation": "Saint-Émilion Grand Cru",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 105.83,
+   "value_bottle": 102.55,
+   "total_paid": 634.98,
+   "total_value": 615.3,
+   "avg_critic_score": 89.9,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 85.0
+   },
+   "begin_consume": 2030,
+   "end_consume": 2056,
+   "appreciation_pct": -3.1,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
    "iWine": "5456365",
    "wine": "Porseleinberg Swartland",
    "vintage": "2023",
@@ -7508,45 +7539,6 @@
    "decant": {
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
-   "iWine": "4638895",
-   "wine": "Château Troplong Mondot",
-   "vintage": "2022",
-   "producer": "Château Troplong Mondot",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Libournais",
-   "appellation": "Saint-Émilion Grand Cru",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 105.83,
-   "value_bottle": 103.9,
-   "total_paid": 634.98,
-   "total_value": 623.39,
-   "avg_critic_score": 89.9,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 85.0
-   },
-   "begin_consume": 2030,
-   "end_consume": 2056,
-   "appreciation_pct": -1.8,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   },
@@ -7766,8 +7758,8 @@
    "wines": 3,
    "bottles": 9,
    "paid": 1899.0,
-   "value": 2492.6,
-   "appreciation_pct": 31.3,
+   "value": 2471.79,
+   "appreciation_pct": 30.2,
    "avg_score": 93.4,
    "countries": [
     "Spain"
@@ -7788,8 +7780,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 1164.0,
-   "value": 1408.01,
-   "appreciation_pct": 21.0,
+   "value": 1497.69,
+   "appreciation_pct": 28.7,
    "avg_score": 94.0,
    "countries": [
     "Italy"
@@ -7810,8 +7802,8 @@
    "wines": 2,
    "bottles": 10,
    "paid": 844.0,
-   "value": 1382.45,
-   "appreciation_pct": 63.8,
+   "value": 1379.79,
+   "appreciation_pct": 63.5,
    "avg_score": 90.9,
    "countries": [
     "France"
@@ -7854,8 +7846,8 @@
    "wines": 2,
    "bottles": 9,
    "paid": 568.98,
-   "value": 874.15,
-   "appreciation_pct": 53.6,
+   "value": 855.86,
+   "appreciation_pct": 50.4,
    "avg_score": 92.8,
    "countries": [
     "France"
@@ -7870,8 +7862,8 @@
    "wines": 2,
    "bottles": 9,
    "paid": 856.98,
-   "value": 857.61,
-   "appreciation_pct": 0.1,
+   "value": 849.52,
+   "appreciation_pct": -0.9,
    "avg_score": 91.2,
    "countries": [
     "France"
@@ -7918,7 +7910,7 @@
    "wines": 1,
    "bottles": 6,
    "paid": 430.02,
-   "value": 675.28,
+   "value": 675.09,
    "appreciation_pct": 57.0,
    "avg_score": 93.3,
    "countries": [
@@ -7934,8 +7926,8 @@
    "wines": 1,
    "bottles": 4,
    "paid": 432.0,
-   "value": 657.2,
-   "appreciation_pct": 52.1,
+   "value": 674.94,
+   "appreciation_pct": 56.2,
    "avg_score": 93.6,
    "countries": [
     "France"
@@ -8322,8 +8314,8 @@
    "wines": 1,
    "bottles": 3,
    "paid": 168.0,
-   "value": 215.65,
-   "appreciation_pct": 28.4,
+   "value": 216.21,
+   "appreciation_pct": 28.7,
    "avg_score": 94.2,
    "countries": [
     "Portugal"
@@ -8392,8 +8384,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 132.0,
-   "value": 189.74,
-   "appreciation_pct": 43.7,
+   "value": 190.88,
+   "appreciation_pct": 44.6,
    "avg_score": null,
    "countries": [
     "South Africa"
@@ -8520,8 +8512,8 @@
    "wines": 2,
    "bottles": 2,
    "paid": 92.0,
-   "value": 93.72,
-   "appreciation_pct": 1.9,
+   "value": 95.99,
+   "appreciation_pct": 4.3,
    "avg_score": 88.9,
    "countries": [
     "Spain"
@@ -8638,7 +8630,7 @@
    "wines": 1,
    "bottles": 1,
    "paid": 0.0,
-   "value": 53.17,
+   "value": 52.96,
    "appreciation_pct": null,
    "avg_score": 90.2,
    "countries": [
@@ -8682,22 +8674,6 @@
    "wikidata": null
   },
   {
-   "name": "Pago de Carraovejas",
-   "wines": 1,
-   "bottles": 1,
-   "paid": 23.33,
-   "value": 38.18,
-   "appreciation_pct": 63.7,
-   "avg_score": 91.4,
-   "countries": [
-    "Spain"
-   ],
-   "regions": [
-    "Castilla y León"
-   ],
-   "wikidata": null
-  },
-  {
    "name": "Château de Pez",
    "wines": 1,
    "bottles": 1,
@@ -8732,6 +8708,22 @@
    ],
    "regions": [
     "Tokaji"
+   ],
+   "wikidata": null
+  },
+  {
+   "name": "Pago de Carraovejas",
+   "wines": 1,
+   "bottles": 1,
+   "paid": 23.33,
+   "value": 37.48,
+   "appreciation_pct": 60.7,
+   "avg_score": 91.4,
+   "countries": [
+    "Spain"
+   ],
+   "regions": [
+    "Castilla y León"
    ],
    "wikidata": null
   },
@@ -9114,7 +9106,7 @@
    }
   },
   "avg_bottle_price_paid": 73.92,
-  "avg_bottle_value_now": 99.26,
+  "avg_bottle_value_now": 99.47,
   "avg_cellar_age_years": 17.3,
   "largest_single_purchase": {
    "date": "2026-03-06",
@@ -9144,7 +9136,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 572
+    "days_held": 573
    },
    {
     "iWine": "4986829",
@@ -9152,7 +9144,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 544
+    "days_held": 545
    },
    {
     "iWine": "4390612",
@@ -9160,7 +9152,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 540
+    "days_held": 541
    },
    {
     "iWine": "4641506",
@@ -9168,7 +9160,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 518
+    "days_held": 519
    },
    {
     "iWine": "4638895",
@@ -9176,7 +9168,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 518
+    "days_held": 519
    },
    {
     "iWine": "4876898",
@@ -9184,7 +9176,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 509
+    "days_held": 510
    },
    {
     "iWine": "4547984",
@@ -9192,7 +9184,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 509
+    "days_held": 510
    },
    {
     "iWine": "3709255",
@@ -9200,7 +9192,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 509
+    "days_held": 510
    },
    {
     "iWine": "5271148",
@@ -9208,7 +9200,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 509
+    "days_held": 510
    },
    {
     "iWine": "4638813",
@@ -9216,16 +9208,16 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 508
+    "days_held": 509
    }
   ],
-  "total_appreciation_pct": 34.3
+  "total_appreciation_pct": 34.6
  },
  "map_countries": [
   {
    "name": "France",
    "bottles": 125,
-   "value": 11120.380000000001,
+   "value": 11108.890000000001,
    "wines": 32,
    "lat": 46.6,
    "lon": 2.2
@@ -9233,7 +9225,7 @@
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7483.6900000000005,
+   "value": 7483.4800000000005,
    "wines": 8,
    "lat": -33.9,
    "lon": 143.9
@@ -9241,7 +9233,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4358.01,
+   "value": 4447.6900000000005,
    "wines": 18,
    "lat": 42.8,
    "lon": 12.6
@@ -9249,7 +9241,7 @@
   {
    "name": "Spain",
    "bottles": 13,
-   "value": 2654.3,
+   "value": 2635.06,
    "wines": 7,
    "lat": 40.3,
    "lon": -3.7
@@ -9257,7 +9249,7 @@
   {
    "name": "South Africa",
    "bottles": 29,
-   "value": 1318.5400000000002,
+   "value": 1319.68,
    "wines": 11,
    "lat": -33.9,
    "lon": 20.0
@@ -9265,7 +9257,7 @@
   {
    "name": "Portugal",
    "bottles": 10,
-   "value": 573.71,
+   "value": 574.27,
    "wines": 5,
    "lat": 39.6,
    "lon": -8.0
@@ -17466,8 +17458,8 @@
     "date": "2026-10-27",
     "month": "2026-10",
     "rating": 88.0,
-    "community_score": 91.3076923076923,
-    "delta": -3.3,
+    "community_score": 91.6428571428571,
+    "delta": -3.6,
     "notes_text": ""
    },
    {
@@ -18108,8 +18100,8 @@
     "date": "2026-10-27",
     "month": "2026-10",
     "rating": 88.0,
-    "community_score": 91.3076923076923,
-    "delta": -3.3,
+    "community_score": 91.6428571428571,
+    "delta": -3.6,
     "notes_text": ""
    },
    {
@@ -18812,7 +18804,7 @@
     "date": "2026-08-08",
     "month": "2026-08",
     "rating": 92.0,
-    "community_score": 94.1847826086957,
+    "community_score": 94.1720430107527,
     "delta": -2.2,
     "notes_text": ""
    },
@@ -23948,7 +23940,7 @@
     "date": "2025-06-01",
     "month": "2025-06",
     "rating": 86.0,
-    "community_score": 92.3962264150943,
+    "community_score": 92.392523364486,
     "delta": -6.4,
     "notes_text": ""
    },
@@ -25356,7 +25348,7 @@
     "date": "2025-06-01",
     "month": "2025-06",
     "rating": 85.0,
-    "community_score": 89.0655737704918,
+    "community_score": 89.0967741935484,
     "delta": -4.1,
     "notes_text": ""
    },
