@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T19:02:22.954632+00:00",
+ "generated_at": "2026-12-08T18:05:33.598220+00:00",
  "current_year": 2026,
  "summary": {
   "total_bottles": 290,
   "total_wines": 88,
-  "total_value": 28782.59,
+  "total_value": 28787.06,
   "total_paid": 21511.25,
   "countries": 12,
   "avg_critic_score": 91.3
@@ -13,7 +13,7 @@
   {
    "name": "France",
    "bottles": 125,
-   "value": 11063.11,
+   "value": 11057.869999999999,
    "wines": 32
   },
   {
@@ -25,7 +25,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4414.03,
+   "value": 4421.68,
    "wines": 18
   },
   {
@@ -49,7 +49,7 @@
   {
    "name": "Portugal",
    "bottles": 9,
-   "value": 556.49,
+   "value": 558.55,
    "wines": 4
   },
   {
@@ -87,13 +87,13 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 102,
-   "value": 9941.839999999997,
+   "value": 9939.849999999997,
    "wines": 27
   },
   {
    "name": "Syrah",
    "bottles": 33,
-   "value": 6709.72,
+   "value": 6706.47,
    "wines": 6
   },
   {
@@ -111,7 +111,7 @@
   {
    "name": "Sangiovese",
    "bottles": 29,
-   "value": 1940.19,
+   "value": 1947.8400000000001,
    "wines": 6
   },
   {
@@ -129,7 +129,7 @@
   {
    "name": "Port Blend",
    "bottles": 8,
-   "value": 543.6700000000001,
+   "value": 545.73,
    "wines": 3
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "Bordeaux",
    "bottles": 89,
-   "value": 8350.269999999999,
+   "value": 8348.279999999999,
    "wines": 20
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Tuscany",
    "bottles": 35,
-   "value": 3403.9700000000003,
+   "value": 3411.62,
    "wines": 7
   },
   {
@@ -233,7 +233,7 @@
   {
    "name": "Rhône",
    "bottles": 16,
-   "value": 1316.9999999999998,
+   "value": 1313.7499999999998,
    "wines": 4
   },
   {
@@ -257,7 +257,7 @@
   {
    "name": "Douro",
    "bottles": 8,
-   "value": 543.6700000000001,
+   "value": 545.73,
    "wines": 3
   },
   {
@@ -336,7 +336,7 @@
   {
    "name": "Red",
    "bottles": 254,
-   "value": 26844.59999999999
+   "value": 26849.069999999992
   },
   {
    "name": "Orange",
@@ -353,12 +353,12 @@
   {
    "name": "Red",
    "bottles": 248,
-   "value": 26404.769999999993
+   "value": 26407.179999999993
   },
   {
    "name": "Fortified",
    "bottles": 6,
-   "value": 439.83000000000004
+   "value": 441.89
   },
   {
    "name": "Dessert / Sweet",
@@ -398,7 +398,7 @@
   {
    "name": "Château Pontet-Canet",
    "bottles": 10,
-   "value": 1368.8899999999999,
+   "value": 1359.82,
    "wines": 2
   },
   {
@@ -410,7 +410,7 @@
   {
    "name": "Château Léoville Barton",
    "bottles": 9,
-   "value": 848.76,
+   "value": 849.03,
    "wines": 2
   },
   {
@@ -422,13 +422,13 @@
   {
    "name": "Château Troplong Mondot",
    "bottles": 9,
-   "value": 820.94,
+   "value": 826.46,
    "wines": 2
   },
   {
    "name": "Paul Jaboulet Aîné",
    "bottles": 6,
-   "value": 751.8,
+   "value": 748.55,
    "wines": 1
   },
   {
@@ -472,17 +472,17 @@
   {
    "name": "Cellar",
    "bottles": 65,
-   "value": 4583.6
+   "value": 4582.18
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6456.88
+   "value": 6459.210000000001
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 17742.109999999997
+   "value": 17745.67
   }
  ],
  "drinking_window": {
@@ -1304,9 +1304,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 61.0,
-   "value_bottle": 74.54,
+   "value_bottle": 75.23,
    "total_paid": 183.0,
-   "total_value": 223.62,
+   "total_value": 225.68,
    "avg_critic_score": 96.5,
    "my_score": null,
    "critic_scores": {
@@ -1314,7 +1314,7 @@
    },
    "begin_consume": 2042,
    "end_consume": 2069,
-   "appreciation_pct": 22.2,
+   "appreciation_pct": 23.3,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -1383,9 +1383,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 78.33,
-   "value_bottle": 125.3,
+   "value_bottle": 124.76,
    "total_paid": 469.98,
-   "total_value": 751.8,
+   "total_value": 748.55,
    "avg_critic_score": 95.6,
    "my_score": null,
    "critic_scores": {
@@ -1394,7 +1394,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2046,
-   "appreciation_pct": 60.0,
+   "appreciation_pct": 59.3,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -2043,7 +2043,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Muscat is the capital and most populous city of Oman. It is the seat of the Governorate of Muscat. According to the National Centre for Statistics and Information (NCSI), the population of the Muscat Governorate in 2022 was 1.72 million. The metropolitan area includes six provinces, called wilayat, and spans approximately 6,500 km2 (2,500 sq mi). The Hajar Mountains dominate the view from Muscat. The city lies on the Gulf of Oman, near the strategically important Strait of…",
+    "url": "https://en.wikipedia.org/wiki/Muscat",
+    "title": "Muscat"
+   }
   },
   {
    "iWine": "3778984",
@@ -2385,9 +2389,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 206.46,
+   "value_bottle": 204.2,
    "total_paid": 544.0,
-   "total_value": 825.86,
+   "total_value": 816.79,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -2396,7 +2400,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 51.8,
+   "appreciation_pct": 50.1,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2585,9 +2589,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 78.33,
-   "value_bottle": 125.3,
+   "value_bottle": 124.76,
    "total_paid": 469.98,
-   "total_value": 751.8,
+   "total_value": 748.55,
    "avg_critic_score": 95.6,
    "my_score": null,
    "critic_scores": {
@@ -2596,7 +2600,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2046,
-   "appreciation_pct": 60.0,
+   "appreciation_pct": 59.3,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -3534,7 +3538,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Montepulciano is a medieval and Renaissance hill town and comune in the Italian province of Siena in southern Tuscany. It sits high on a 605-metre (1,985 ft) limestone ridge, 13 kilometres (8 mi) east of Pienza, 70 kilometres (43 mi) southeast of Siena, 124 kilometres (77 mi) southeast of Florence, and 186 kilometres (116 mi) north of Rome by car.",
+    "url": "https://en.wikipedia.org/wiki/Montepulciano",
+    "title": "Montepulciano"
+   }
   },
   {
    "iWine": "4641506",
@@ -4102,9 +4110,9 @@
    "location": "Cellar",
    "quantity": 6,
    "price_paid_bottle": 26.0,
-   "value_bottle": 39.04,
+   "value_bottle": 40.32,
    "total_paid": 156.0,
-   "total_value": 234.26,
+   "total_value": 241.91,
    "avg_critic_score": 91.4,
    "my_score": null,
    "critic_scores": {
@@ -4113,7 +4121,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2038,
-   "appreciation_pct": 50.2,
+   "appreciation_pct": 55.1,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -4142,9 +4150,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 78.33,
-   "value_bottle": 125.3,
+   "value_bottle": 124.76,
    "total_paid": 469.98,
-   "total_value": 751.8,
+   "total_value": 748.55,
    "avg_critic_score": 95.6,
    "my_score": null,
    "critic_scores": {
@@ -4153,7 +4161,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2046,
-   "appreciation_pct": 60.0,
+   "appreciation_pct": 59.3,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -4286,7 +4294,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Muscat is the capital and most populous city of Oman. It is the seat of the Governorate of Muscat. According to the National Centre for Statistics and Information (NCSI), the population of the Muscat Governorate in 2022 was 1.72 million. The metropolitan area includes six provinces, called wilayat, and spans approximately 6,500 km2 (2,500 sq mi). The Hajar Mountains dominate the view from Muscat. The city lies on the Gulf of Oman, near the strategically important Strait of…",
+    "url": "https://en.wikipedia.org/wiki/Muscat",
+    "title": "Muscat"
+   }
   },
   {
    "iWine": "4800037",
@@ -4501,9 +4513,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.33,
-   "value_bottle": 31.72,
+   "value_bottle": 31.94,
    "total_paid": 109.98,
-   "total_value": 190.34,
+   "total_value": 191.63,
    "avg_critic_score": 87.7,
    "my_score": null,
    "critic_scores": {
@@ -4512,7 +4524,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2044,
-   "appreciation_pct": 73.0,
+   "appreciation_pct": 74.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4621,9 +4633,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 53.0,
-   "value_bottle": 64.39,
+   "value_bottle": 64.48,
    "total_paid": 159.0,
-   "total_value": 193.18,
+   "total_value": 193.45,
    "avg_critic_score": 92.2,
    "my_score": null,
    "critic_scores": {
@@ -4632,7 +4644,7 @@
    },
    "begin_consume": 2034,
    "end_consume": 2057,
-   "appreciation_pct": 21.5,
+   "appreciation_pct": 21.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4762,7 +4774,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Montepulciano is a medieval and Renaissance hill town and comune in the Italian province of Siena in southern Tuscany. It sits high on a 605-metre (1,985 ft) limestone ridge, 13 kilometres (8 mi) east of Pienza, 70 kilometres (43 mi) southeast of Siena, 124 kilometres (77 mi) southeast of Florence, and 186 kilometres (116 mi) north of Rome by car.",
+    "url": "https://en.wikipedia.org/wiki/Montepulciano",
+    "title": "Montepulciano"
+   }
   },
   {
    "iWine": "4547984",
@@ -5301,9 +5317,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 206.46,
+   "value_bottle": 204.2,
    "total_paid": 544.0,
-   "total_value": 825.86,
+   "total_value": 816.79,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -5312,7 +5328,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 51.8,
+   "appreciation_pct": 50.1,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5930,9 +5946,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 61.0,
-   "value_bottle": 74.54,
+   "value_bottle": 75.23,
    "total_paid": 183.0,
-   "total_value": 223.62,
+   "total_value": 225.68,
    "avg_critic_score": 96.5,
    "my_score": null,
    "critic_scores": {
@@ -5940,7 +5956,7 @@
    },
    "begin_consume": 2042,
    "end_consume": 2069,
-   "appreciation_pct": 22.2,
+   "appreciation_pct": 23.3,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -6083,9 +6099,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 105.83,
-   "value_bottle": 97.79,
+   "value_bottle": 98.71,
    "total_paid": 634.98,
-   "total_value": 586.72,
+   "total_value": 592.24,
    "avg_critic_score": 89.9,
    "my_score": null,
    "critic_scores": {
@@ -6093,7 +6109,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2056,
-   "appreciation_pct": -7.6,
+   "appreciation_pct": -6.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6556,9 +6572,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.33,
-   "value_bottle": 31.72,
+   "value_bottle": 31.94,
    "total_paid": 109.98,
-   "total_value": 190.34,
+   "total_value": 191.63,
    "avg_critic_score": 87.7,
    "my_score": null,
    "critic_scores": {
@@ -6567,7 +6583,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2044,
-   "appreciation_pct": 73.0,
+   "appreciation_pct": 74.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6739,46 +6755,6 @@
    "wiki": null
   },
   {
-   "iWine": "2925612",
-   "wine": "Paul Jaboulet Aîné Hermitage La Chapelle",
-   "vintage": "2016",
-   "producer": "Paul Jaboulet Aîné",
-   "country": "France",
-   "region": "Rhône",
-   "subregion": "Northern Rhône",
-   "appellation": "Hermitage",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Syrah",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 78.33,
-   "value_bottle": 125.3,
-   "total_paid": 469.98,
-   "total_value": 751.8,
-   "avg_critic_score": 95.6,
-   "my_score": null,
-   "critic_scores": {
-    "JG": 96.0,
-    "DR": 97.0
-   },
-   "begin_consume": 2026,
-   "end_consume": 2046,
-   "appreciation_pct": 60.0,
-   "body": "Full",
-   "tannin": "High",
-   "pairings": [
-    "peppered steak",
-    "game",
-    "barbecue"
-   ],
-   "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "2656322",
    "wine": "Château Léoville Barton",
    "vintage": "2016",
@@ -6811,6 +6787,46 @@
     "red meat",
     "hard cheese",
     "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "2925612",
+   "wine": "Paul Jaboulet Aîné Hermitage La Chapelle",
+   "vintage": "2016",
+   "producer": "Paul Jaboulet Aîné",
+   "country": "France",
+   "region": "Rhône",
+   "subregion": "Northern Rhône",
+   "appellation": "Hermitage",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Syrah",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 78.33,
+   "value_bottle": 124.76,
+   "total_paid": 469.98,
+   "total_value": 748.55,
+   "avg_critic_score": 95.6,
+   "my_score": null,
+   "critic_scores": {
+    "JG": 96.0,
+    "DR": 97.0
+   },
+   "begin_consume": 2026,
+   "end_consume": 2046,
+   "appreciation_pct": 59.3,
+   "body": "Full",
+   "tannin": "High",
+   "pairings": [
+    "peppered steak",
+    "game",
+    "barbecue"
    ],
    "decant": {
     "hours": 0.5,
@@ -6941,6 +6957,46 @@
    }
   },
   {
+   "iWine": "3124782",
+   "wine": "Il Poggione (Proprietá Franceschi) Brunello di Montalcino",
+   "vintage": "2016",
+   "producer": "Il Poggione (Proprietá Franceschi)",
+   "country": "Italy",
+   "region": "Tuscany",
+   "subregion": "Montalcino",
+   "appellation": "Brunello di Montalcino",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Sangiovese",
+   "location": "Cellar",
+   "quantity": 6,
+   "price_paid_bottle": 26.0,
+   "value_bottle": 40.32,
+   "total_paid": 156.0,
+   "total_value": 241.91,
+   "avg_critic_score": 91.4,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 87.5,
+    "DR": 95.0
+   },
+   "begin_consume": 2024,
+   "end_consume": 2038,
+   "appreciation_pct": 55.1,
+   "body": "Medium",
+   "tannin": "Medium-high",
+   "pairings": [
+    "tomato-based pasta",
+    "pizza",
+    "grilled poultry"
+   ],
+   "decant": {
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
+   },
+   "wiki": null
+  },
+  {
    "iWine": "3984055",
    "wine": "Château Les Carmes Haut-Brion",
    "vintage": "2020",
@@ -6995,9 +7051,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 206.46,
+   "value_bottle": 204.2,
    "total_paid": 544.0,
-   "total_value": 825.86,
+   "total_value": 816.79,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -7006,53 +7062,13 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 51.8,
+   "appreciation_pct": 50.1,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
     "red meat",
     "hard cheese",
     "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
-   },
-   "wiki": null
-  },
-  {
-   "iWine": "3124782",
-   "wine": "Il Poggione (Proprietá Franceschi) Brunello di Montalcino",
-   "vintage": "2016",
-   "producer": "Il Poggione (Proprietá Franceschi)",
-   "country": "Italy",
-   "region": "Tuscany",
-   "subregion": "Montalcino",
-   "appellation": "Brunello di Montalcino",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Sangiovese",
-   "location": "Cellar",
-   "quantity": 6,
-   "price_paid_bottle": 26.0,
-   "value_bottle": 39.04,
-   "total_paid": 156.0,
-   "total_value": 234.26,
-   "avg_critic_score": 91.4,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 87.5,
-    "DR": 95.0
-   },
-   "begin_consume": 2024,
-   "end_consume": 2038,
-   "appreciation_pct": 50.2,
-   "body": "Medium",
-   "tannin": "Medium-high",
-   "pairings": [
-    "tomato-based pasta",
-    "pizza",
-    "grilled poultry"
    ],
    "decant": {
     "hours": 0.5,
@@ -7334,45 +7350,6 @@
    "wiki": null
   },
   {
-   "iWine": "4638895",
-   "wine": "Château Troplong Mondot",
-   "vintage": "2022",
-   "producer": "Château Troplong Mondot",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Libournais",
-   "appellation": "Saint-Émilion Grand Cru",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 105.83,
-   "value_bottle": 97.79,
-   "total_paid": 634.98,
-   "total_value": 586.72,
-   "avg_critic_score": 89.9,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 85.0
-   },
-   "begin_consume": 2030,
-   "end_consume": 2056,
-   "appreciation_pct": -7.6,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "4657249",
    "wine": "M. Chapoutier Saint-Joseph Les Granits",
    "vintage": "2022",
@@ -7436,6 +7413,45 @@
    "begin_consume": 2032,
    "end_consume": 2042,
    "appreciation_pct": -6.8,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "4638895",
+   "wine": "Château Troplong Mondot",
+   "vintage": "2022",
+   "producer": "Château Troplong Mondot",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Libournais",
+   "appellation": "Saint-Émilion Grand Cru",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 105.83,
+   "value_bottle": 98.71,
+   "total_paid": 634.98,
+   "total_value": 592.24,
+   "avg_critic_score": 89.9,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 85.0
+   },
+   "begin_consume": 2030,
+   "end_consume": 2056,
+   "appreciation_pct": -6.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7748,8 +7764,8 @@
    "wines": 2,
    "bottles": 10,
    "paid": 844.0,
-   "value": 1368.89,
-   "appreciation_pct": 62.2,
+   "value": 1359.82,
+   "appreciation_pct": 61.1,
    "avg_score": 90.9,
    "countries": [
     "France"
@@ -7792,7 +7808,7 @@
    "wines": 2,
    "bottles": 9,
    "paid": 568.98,
-   "value": 848.76,
+   "value": 849.03,
    "appreciation_pct": 49.2,
    "avg_score": 92.8,
    "countries": [
@@ -7824,8 +7840,8 @@
    "wines": 2,
    "bottles": 9,
    "paid": 856.98,
-   "value": 820.94,
-   "appreciation_pct": -4.2,
+   "value": 826.46,
+   "appreciation_pct": -3.6,
    "avg_score": 91.2,
    "countries": [
     "France"
@@ -7840,8 +7856,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 469.98,
-   "value": 751.8,
-   "appreciation_pct": 60.0,
+   "value": 748.55,
+   "appreciation_pct": 59.3,
    "avg_score": 95.6,
    "countries": [
     "France"
@@ -8018,8 +8034,8 @@
    "wines": 2,
    "bottles": 12,
    "paid": 217.98,
-   "value": 363.42,
-   "appreciation_pct": 66.7,
+   "value": 364.71,
+   "appreciation_pct": 67.3,
    "avg_score": 88.9,
    "countries": [
     "France"
@@ -8196,8 +8212,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 156.0,
-   "value": 234.26,
-   "appreciation_pct": 50.2,
+   "value": 241.91,
+   "appreciation_pct": 55.1,
    "avg_score": 91.4,
    "countries": [
     "Italy"
@@ -8228,8 +8244,8 @@
    "wines": 1,
    "bottles": 3,
    "paid": 183.0,
-   "value": 223.62,
-   "appreciation_pct": 22.2,
+   "value": 225.68,
+   "appreciation_pct": 23.3,
    "avg_score": 96.5,
    "countries": [
     "Portugal"
@@ -9036,7 +9052,7 @@
    }
   },
   "avg_bottle_price_paid": 74.18,
-  "avg_bottle_value_now": 99.25,
+  "avg_bottle_value_now": 99.27,
   "avg_cellar_age_years": 17.4,
   "largest_single_purchase": {
    "date": "2026-03-06",
@@ -9066,7 +9082,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 576
+    "days_held": 577
    },
    {
     "iWine": "4986829",
@@ -9074,7 +9090,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 548
+    "days_held": 549
    },
    {
     "iWine": "4390612",
@@ -9082,7 +9098,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 544
+    "days_held": 545
    },
    {
     "iWine": "4641506",
@@ -9090,7 +9106,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 522
+    "days_held": 523
    },
    {
     "iWine": "4638895",
@@ -9098,7 +9114,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 522
+    "days_held": 523
    },
    {
     "iWine": "4876898",
@@ -9106,7 +9122,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 513
+    "days_held": 514
    },
    {
     "iWine": "4547984",
@@ -9114,7 +9130,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 513
+    "days_held": 514
    },
    {
     "iWine": "3709255",
@@ -9122,7 +9138,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 513
+    "days_held": 514
    },
    {
     "iWine": "5271148",
@@ -9130,7 +9146,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 513
+    "days_held": 514
    },
    {
     "iWine": "4638813",
@@ -9138,7 +9154,7 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 512
+    "days_held": 513
    }
   ],
   "total_appreciation_pct": 33.8
@@ -9147,7 +9163,7 @@
   {
    "name": "France",
    "bottles": 125,
-   "value": 11063.11,
+   "value": 11057.869999999999,
    "wines": 32,
    "lat": 46.6,
    "lon": 2.2
@@ -9163,7 +9179,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4414.03,
+   "value": 4421.68,
    "wines": 18,
    "lat": 42.8,
    "lon": 12.6
@@ -9195,7 +9211,7 @@
   {
    "name": "Portugal",
    "bottles": 9,
-   "value": 556.49,
+   "value": 558.55,
    "wines": 4,
    "lat": 39.6,
    "lon": -8.0
@@ -18898,8 +18914,8 @@
     "date": "2026-07-28",
     "month": "2026-07",
     "rating": 85.0,
-    "community_score": 88.6,
-    "delta": -3.6,
+    "community_score": 89.1666666666667,
+    "delta": -4.2,
     "notes_text": ""
    },
    {
@@ -19474,7 +19490,7 @@
     "date": "2026-05-24",
     "month": "2026-05",
     "rating": 90.0,
-    "community_score": 92.1063829787234,
+    "community_score": 92.0947368421053,
     "delta": -2.1,
     "notes_text": ""
    },
@@ -21490,7 +21506,7 @@
     "date": "2025-06-28",
     "month": "2025-06",
     "rating": 92.0,
-    "community_score": 91.9908814589666,
+    "community_score": 91.9909090909091,
     "delta": 0.0,
     "notes_text": ""
    },
@@ -25442,7 +25458,7 @@
     "date": "2025-06-01",
     "month": "2025-06",
     "rating": 89.0,
-    "community_score": 92.5,
+    "community_score": 92.505376344086,
     "delta": -3.5,
     "notes_text": ""
    },
