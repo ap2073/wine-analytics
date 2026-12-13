@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T21:57:51.628102+00:00",
+ "generated_at": "2026-12-13T21:19:08.850281+00:00",
  "current_year": 2026,
  "summary": {
   "total_bottles": 290,
   "total_wines": 88,
-  "total_value": 28821.94,
+  "total_value": 28837.98,
   "total_paid": 21511.25,
   "countries": 12,
   "avg_critic_score": 91.3
@@ -13,19 +13,19 @@
   {
    "name": "France",
    "bottles": 125,
-   "value": 11038.880000000001,
+   "value": 11057.160000000002,
    "wines": 32
   },
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7449.860000000001,
+   "value": 7449.740000000001,
    "wines": 8
   },
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4464.2300000000005,
+   "value": 4461.25,
    "wines": 18
   },
   {
@@ -55,7 +55,7 @@
   {
    "name": "New Zealand",
    "bottles": 9,
-   "value": 423.95000000000005,
+   "value": 424.81,
    "wines": 2
   },
   {
@@ -87,7 +87,7 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 102,
-   "value": 9937.989999999998,
+   "value": 9954.15,
    "wines": 27
   },
   {
@@ -117,7 +117,7 @@
   {
    "name": "Pinot Noir",
    "bottles": 12,
-   "value": 850.22,
+   "value": 850.1,
    "wines": 4
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "Bordeaux",
    "bottles": 89,
-   "value": 8302.07,
+   "value": 8320.35,
    "wines": 20
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Tuscany",
    "bottles": 35,
-   "value": 3454.3100000000004,
+   "value": 3451.33,
    "wines": 7
   },
   {
@@ -263,7 +263,7 @@
   {
    "name": "North Island",
    "bottles": 9,
-   "value": 423.95000000000005,
+   "value": 424.81,
    "wines": 2
   },
   {
@@ -336,7 +336,7 @@
   {
    "name": "Red",
    "bottles": 254,
-   "value": 26866.079999999994
+   "value": 26882.11999999999
   },
   {
    "name": "Orange",
@@ -353,7 +353,7 @@
   {
    "name": "Red",
    "bottles": 248,
-   "value": 26398.339999999993
+   "value": 26414.37999999999
   },
   {
    "name": "Fortified",
@@ -392,13 +392,13 @@
   {
    "name": "Tenuta San Guido",
    "bottles": 6,
-   "value": 1508.51,
+   "value": 1505.53,
    "wines": 1
   },
   {
    "name": "Château Pontet-Canet",
    "bottles": 10,
-   "value": 1380.3400000000001,
+   "value": 1385.71,
    "wines": 2
   },
   {
@@ -472,17 +472,17 @@
   {
    "name": "Cellar",
    "bottles": 65,
-   "value": 4574.660000000001
+   "value": 4574.540000000001
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6504.55
+   "value": 6514.459999999999
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 17742.729999999996
+   "value": 17748.98
   }
  ],
  "drinking_window": {
@@ -1717,9 +1717,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 251.42,
+   "value_bottle": 250.92,
    "total_paid": 1164.0,
-   "total_value": 1508.51,
+   "total_value": 1505.53,
    "avg_critic_score": 93.9,
    "my_score": null,
    "critic_scores": {
@@ -1728,7 +1728,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 29.6,
+   "appreciation_pct": 29.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -1838,15 +1838,15 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 48.0,
-   "value_bottle": 67.28,
+   "value_bottle": 67.56,
    "total_paid": 144.0,
-   "total_value": 201.83,
+   "total_value": 202.69,
    "avg_critic_score": 93.5,
    "my_score": null,
    "critic_scores": {},
    "begin_consume": 2030,
    "end_consume": 2045,
-   "appreciation_pct": 40.2,
+   "appreciation_pct": 40.8,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2059,7 +2059,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Muscat is the capital and most populous city of Oman. It is the seat of the Governorate of Muscat. According to the National Centre for Statistics and Information (NCSI), the population of the Muscat Governorate in 2022 was 1.72 million. The metropolitan area includes six provinces, called wilayat, and spans approximately 6,500 km2 (2,500 sq mi). The Hajar Mountains dominate the view from Muscat. The city lies on the Gulf of Oman, near the strategically important Strait of…",
+    "url": "https://en.wikipedia.org/wiki/Muscat",
+    "title": "Muscat"
+   }
   },
   {
    "iWine": "3778984",
@@ -2329,9 +2333,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 251.42,
+   "value_bottle": 250.92,
    "total_paid": 1164.0,
-   "total_value": 1508.51,
+   "total_value": 1505.53,
    "avg_critic_score": 93.9,
    "my_score": null,
    "critic_scores": {
@@ -2340,7 +2344,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 29.6,
+   "appreciation_pct": 29.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -3298,9 +3302,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 51.0,
-   "value_bottle": 45.22,
+   "value_bottle": 46.73,
    "total_paid": 306.0,
-   "total_value": 271.32,
+   "total_value": 280.37,
    "avg_critic_score": 87.9,
    "my_score": null,
    "critic_scores": {
@@ -3309,7 +3313,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2045,
-   "appreciation_pct": -11.3,
+   "appreciation_pct": -8.4,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -3359,7 +3363,7 @@
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
    "wiki": {
-    "summary": "Malbec is a purple grape variety used in making red wine. The grapes tend to have an inky dark color and robust tannins, and are known as one of the six grapes allowed in the blend of red Bordeaux wine. In France, plantations of Malbec are now found primarily in Cahors in South West France, though the grape is grown worldwide. It is also available as an Argentine varietal.",
+    "summary": "Malbec is a purple grape variety used in making red wine. The grapes tend to have an inky dark color and robust tannins, and are known as one of the six grapes allowed in the blend of red Bordeaux wine. In France, plantations of Malbec are now found primarily in Cahors in South West France, though the grape is grown worldwide. It is also available as a varietal in Argentine wine.",
     "url": "https://en.wikipedia.org/wiki/Malbec",
     "title": "Malbec"
    }
@@ -4330,7 +4334,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Muscat is the capital and most populous city of Oman. It is the seat of the Governorate of Muscat. According to the National Centre for Statistics and Information (NCSI), the population of the Muscat Governorate in 2022 was 1.72 million. The metropolitan area includes six provinces, called wilayat, and spans approximately 6,500 km2 (2,500 sq mi). The Hajar Mountains dominate the view from Muscat. The city lies on the Gulf of Oman, near the strategically important Strait of…",
+    "url": "https://en.wikipedia.org/wiki/Muscat",
+    "title": "Muscat"
+   }
   },
   {
    "iWine": "4800037",
@@ -4545,9 +4553,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.33,
-   "value_bottle": 31.75,
+   "value_bottle": 32.4,
    "total_paid": 109.98,
-   "total_value": 190.52,
+   "total_value": 194.38,
    "avg_critic_score": 87.7,
    "my_score": null,
    "critic_scores": {
@@ -4556,7 +4564,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2044,
-   "appreciation_pct": 73.2,
+   "appreciation_pct": 76.8,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4830,7 +4838,7 @@
    "value_bottle": 32.47,
    "total_paid": 150.0,
    "total_value": 194.81,
-   "avg_critic_score": 88.7,
+   "avg_critic_score": 88.8,
    "my_score": null,
    "critic_scores": {
     "JR": 85.0,
@@ -5397,9 +5405,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 50.0,
-   "value_bottle": 92.41,
+   "value_bottle": 93.31,
    "total_paid": 300.0,
-   "total_value": 554.48,
+   "total_value": 559.85,
    "avg_critic_score": 91.3,
    "my_score": null,
    "critic_scores": {
@@ -5408,7 +5416,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2051,
-   "appreciation_pct": 84.8,
+   "appreciation_pct": 86.6,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5755,9 +5763,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 251.42,
+   "value_bottle": 250.92,
    "total_paid": 1164.0,
-   "total_value": 1508.51,
+   "total_value": 1505.53,
    "avg_critic_score": 93.9,
    "my_score": null,
    "critic_scores": {
@@ -5766,7 +5774,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 29.6,
+   "appreciation_pct": 29.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6029,15 +6037,15 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 48.0,
-   "value_bottle": 67.28,
+   "value_bottle": 67.56,
    "total_paid": 144.0,
-   "total_value": 201.83,
+   "total_value": 202.69,
    "avg_critic_score": 93.5,
    "my_score": null,
    "critic_scores": {},
    "begin_consume": 2030,
    "end_consume": 2045,
-   "appreciation_pct": 40.2,
+   "appreciation_pct": 40.8,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6107,9 +6115,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 52.37,
+   "value_bottle": 52.25,
    "total_paid": 0.0,
-   "total_value": 52.37,
+   "total_value": 52.25,
    "avg_critic_score": 90.2,
    "my_score": 90.0,
    "critic_scores": {
@@ -6544,9 +6552,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 50.0,
-   "value_bottle": 92.41,
+   "value_bottle": 93.31,
    "total_paid": 300.0,
-   "total_value": 554.48,
+   "total_value": 559.85,
    "avg_critic_score": 91.3,
    "my_score": null,
    "critic_scores": {
@@ -6555,7 +6563,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2051,
-   "appreciation_pct": 84.8,
+   "appreciation_pct": 86.6,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6628,9 +6636,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.33,
-   "value_bottle": 31.75,
+   "value_bottle": 32.4,
    "total_paid": 109.98,
-   "total_value": 190.52,
+   "total_value": 194.38,
    "avg_critic_score": 87.7,
    "my_score": null,
    "critic_scores": {
@@ -6639,7 +6647,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2044,
-   "appreciation_pct": 73.2,
+   "appreciation_pct": 76.8,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7370,46 +7378,6 @@
    "wiki": null
   },
   {
-   "iWine": "3661490",
-   "wine": "Château Cantenac Brown",
-   "vintage": "2019",
-   "producer": "Château Cantenac Brown",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Margaux",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - Wine Society",
-   "quantity": 6,
-   "price_paid_bottle": 51.0,
-   "value_bottle": 45.22,
-   "total_paid": 306.0,
-   "total_value": 271.32,
-   "avg_critic_score": 87.9,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 77.5,
-    "DR": 94.0
-   },
-   "begin_consume": 2026,
-   "end_consume": 2045,
-   "appreciation_pct": -11.3,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "4638895",
    "wine": "Château Troplong Mondot",
    "vintage": "2022",
@@ -7435,6 +7403,46 @@
    "begin_consume": 2030,
    "end_consume": 2056,
    "appreciation_pct": -8.9,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "3661490",
+   "wine": "Château Cantenac Brown",
+   "vintage": "2019",
+   "producer": "Château Cantenac Brown",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Margaux",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - Wine Society",
+   "quantity": 6,
+   "price_paid_bottle": 51.0,
+   "value_bottle": 46.73,
+   "total_paid": 306.0,
+   "total_value": 280.37,
+   "avg_critic_score": 87.9,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 77.5,
+    "DR": 94.0
+   },
+   "begin_consume": 2026,
+   "end_consume": 2045,
+   "appreciation_pct": -8.4,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7810,8 +7818,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 1164.0,
-   "value": 1508.51,
-   "appreciation_pct": 29.6,
+   "value": 1505.53,
+   "appreciation_pct": 29.3,
    "avg_score": 93.9,
    "countries": [
     "Italy"
@@ -7832,8 +7840,8 @@
    "wines": 2,
    "bottles": 10,
    "paid": 844.0,
-   "value": 1380.34,
-   "appreciation_pct": 63.5,
+   "value": 1385.71,
+   "appreciation_pct": 64.2,
    "avg_score": 90.9,
    "countries": [
     "France"
@@ -8102,8 +8110,8 @@
    "wines": 2,
    "bottles": 12,
    "paid": 217.98,
-   "value": 363.6,
-   "appreciation_pct": 66.8,
+   "value": 367.46,
+   "appreciation_pct": 68.6,
    "avg_score": 88.9,
    "countries": [
     "France"
@@ -8242,8 +8250,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 306.0,
-   "value": 271.32,
-   "appreciation_pct": -11.3,
+   "value": 280.37,
+   "appreciation_pct": -8.4,
    "avg_score": 87.9,
    "countries": [
     "France"
@@ -8376,8 +8384,8 @@
    "wines": 1,
    "bottles": 3,
    "paid": 144.0,
-   "value": 201.83,
-   "appreciation_pct": 40.2,
+   "value": 202.69,
+   "appreciation_pct": 40.8,
    "avg_score": 93.5,
    "countries": [
     "New Zealand"
@@ -8400,7 +8408,7 @@
    "paid": 150.0,
    "value": 194.81,
    "appreciation_pct": 29.9,
-   "avg_score": 88.7,
+   "avg_score": 88.8,
    "countries": [
     "Italy"
    ],
@@ -8660,7 +8668,7 @@
    "wines": 1,
    "bottles": 1,
    "paid": 0.0,
-   "value": 52.37,
+   "value": 52.25,
    "appreciation_pct": null,
    "avg_score": 90.2,
    "countries": [
@@ -9124,7 +9132,7 @@
    }
   },
   "avg_bottle_price_paid": 74.18,
-  "avg_bottle_value_now": 99.39,
+  "avg_bottle_value_now": 99.44,
   "avg_cellar_age_years": 17.4,
   "largest_single_purchase": {
    "date": "2026-03-06",
@@ -9154,7 +9162,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 581
+    "days_held": 582
    },
    {
     "iWine": "4986829",
@@ -9162,7 +9170,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 553
+    "days_held": 554
    },
    {
     "iWine": "4390612",
@@ -9170,7 +9178,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 549
+    "days_held": 550
    },
    {
     "iWine": "4641506",
@@ -9178,7 +9186,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 527
+    "days_held": 528
    },
    {
     "iWine": "4638895",
@@ -9186,7 +9194,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 527
+    "days_held": 528
    },
    {
     "iWine": "4876898",
@@ -9194,7 +9202,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 518
+    "days_held": 519
    },
    {
     "iWine": "4547984",
@@ -9202,7 +9210,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 518
+    "days_held": 519
    },
    {
     "iWine": "3709255",
@@ -9210,7 +9218,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 518
+    "days_held": 519
    },
    {
     "iWine": "5271148",
@@ -9218,7 +9226,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 518
+    "days_held": 519
    },
    {
     "iWine": "4638813",
@@ -9226,16 +9234,16 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 517
+    "days_held": 518
    }
   ],
-  "total_appreciation_pct": 34.0
+  "total_appreciation_pct": 34.1
  },
  "map_countries": [
   {
    "name": "France",
    "bottles": 125,
-   "value": 11038.880000000001,
+   "value": 11057.160000000002,
    "wines": 32,
    "lat": 46.6,
    "lon": 2.2
@@ -9243,7 +9251,7 @@
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7449.860000000001,
+   "value": 7449.740000000001,
    "wines": 8,
    "lat": -33.9,
    "lon": 143.9
@@ -9251,7 +9259,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4464.2300000000005,
+   "value": 4461.25,
    "wines": 18,
    "lat": 42.8,
    "lon": 12.6
@@ -9291,7 +9299,7 @@
   {
    "name": "New Zealand",
    "bottles": 9,
-   "value": 423.95000000000005,
+   "value": 424.81,
    "wines": 2,
    "lat": -41.5,
    "lon": 173.5
@@ -12965,15 +12973,15 @@
    "year": 2025,
    "month": "2025-05",
    "store": "Unknown",
-   "wine": "Terre di Sanvito Mosi Terre Rosate",
-   "producer": "Terre di Sanvito",
+   "wine": "Tenuta Terre di San Vito Mosì Rosato",
+   "producer": "Tenuta Terre di San Vito",
    "country": "Italy",
    "region": "Puglia",
    "quantity": 1,
    "price_bottle": 0.0,
    "total": 0.0,
    "color": "Rosé",
-   "varietal": "Zinfandel",
+   "varietal": "Bombino Nero",
    "iWine": "5370189",
    "vintage": "2021"
   },
@@ -17496,8 +17504,8 @@
     "date": "2026-10-27",
     "month": "2026-10",
     "rating": 88.0,
-    "community_score": 91.6666666666667,
-    "delta": -3.7,
+    "community_score": 91.75,
+    "delta": -3.8,
     "notes_text": ""
    },
    {
@@ -18138,8 +18146,8 @@
     "date": "2026-10-27",
     "month": "2026-10",
     "rating": 88.0,
-    "community_score": 91.6666666666667,
-    "delta": -3.7,
+    "community_score": 91.75,
+    "delta": -3.8,
     "notes_text": ""
    },
    {
@@ -19706,7 +19714,7 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 88.0,
-    "community_score": 92.2981366459627,
+    "community_score": 92.3024691358025,
     "delta": -4.3,
     "notes_text": ""
    },
@@ -20250,7 +20258,7 @@
     "date": "2026-02-14",
     "month": "2026-02",
     "rating": 87.0,
-    "community_score": 91.0865384615385,
+    "community_score": 91.0952380952381,
     "delta": -4.1,
     "notes_text": ""
    },
@@ -21578,7 +21586,7 @@
     "date": "2025-06-28",
     "month": "2025-06",
     "rating": 92.0,
-    "community_score": 91.9909090909091,
+    "community_score": 91.9939577039275,
     "delta": 0.0,
     "notes_text": ""
    },
@@ -21728,12 +21736,12 @@
    },
    {
     "iWine": "5370189",
-    "wine": "Terre di Sanvito Mosi Terre Rosate",
+    "wine": "Tenuta Terre di San Vito Mosì Rosato",
     "vintage": "2021",
-    "producer": "Terre di Sanvito",
+    "producer": "Tenuta Terre di San Vito",
     "country": "Italy",
     "region": "Puglia",
-    "varietal": "Zinfandel",
+    "varietal": "Bombino Nero",
     "color": "Rosé",
     "date": "2025-06-07",
     "month": "2025-06",
@@ -25306,7 +25314,7 @@
     "date": "2025-06-01",
     "month": "2025-06",
     "rating": 88.0,
-    "community_score": 88.75,
+    "community_score": 88.8,
     "delta": -0.8,
     "notes_text": ""
    },
@@ -26186,19 +26194,19 @@
      "verdict": "Neutral"
     },
     {
+     "name": "Zinfandel",
+     "avg_rating": 85.8,
+     "tastings": 16,
+     "cellar_bottles": 0,
+     "cellar_pct": 0,
+     "verdict": "Neutral"
+    },
+    {
      "name": "Port Blend",
      "avg_rating": 85.5,
      "tastings": 6,
      "cellar_bottles": 8,
      "cellar_pct": 2.8,
-     "verdict": "Neutral"
-    },
-    {
-     "name": "Zinfandel",
-     "avg_rating": 85.5,
-     "tastings": 17,
-     "cellar_bottles": 0,
-     "cellar_pct": 0,
      "verdict": "Neutral"
     },
     {
@@ -27266,14 +27274,6 @@
      "verdict": "Neutral"
     },
     {
-     "name": "Tenuta Terre di San Vito",
-     "avg_rating": 85.3,
-     "tastings": 3,
-     "cellar_bottles": 0,
-     "cellar_pct": 0,
-     "verdict": "Neutral"
-    },
-    {
      "name": "Petri&#269;",
      "avg_rating": 85.2,
      "tastings": 5,
@@ -27317,6 +27317,14 @@
      "name": "Greywacke",
      "avg_rating": 84.5,
      "tastings": 2,
+     "cellar_bottles": 0,
+     "cellar_pct": 0,
+     "verdict": "Neutral"
+    },
+    {
+     "name": "Tenuta Terre di San Vito",
+     "avg_rating": 84.0,
+     "tastings": 4,
      "cellar_bottles": 0,
      "cellar_pct": 0,
      "verdict": "Neutral"
