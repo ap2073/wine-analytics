@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T02:11:38.423072+00:00",
+ "generated_at": "2026-12-16T17:01:11.899746+00:00",
  "current_year": 2026,
  "summary": {
   "total_bottles": 290,
   "total_wines": 88,
-  "total_value": 29498.26,
+  "total_value": 29481.69,
   "total_paid": 21511.25,
   "countries": 12,
   "avg_critic_score": 91.3
@@ -13,13 +13,13 @@
   {
    "name": "France",
    "bottles": 125,
-   "value": 11250.109999999999,
+   "value": 11252.589999999998,
    "wines": 32
   },
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7775.839999999999,
+   "value": 7775.389999999999,
    "wines": 8
   },
   {
@@ -31,7 +31,7 @@
   {
    "name": "Spain",
    "bottles": 13,
-   "value": 2627.8199999999997,
+   "value": 2609.22,
    "wines": 7
   },
   {
@@ -87,7 +87,7 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 102,
-   "value": 10141.42,
+   "value": 10143.9,
    "wines": 27
   },
   {
@@ -105,7 +105,7 @@
   {
    "name": "Tempranillo",
    "bottles": 10,
-   "value": 2498.6299999999997,
+   "value": 2480.0299999999997,
    "wines": 4
   },
   {
@@ -117,7 +117,7 @@
   {
    "name": "Pinot Noir",
    "bottles": 12,
-   "value": 876.0900000000001,
+   "value": 875.6400000000001,
    "wines": 4
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "Bordeaux",
    "bottles": 89,
-   "value": 8524.719999999998,
+   "value": 8527.199999999999,
    "wines": 20
   },
   {
@@ -227,7 +227,7 @@
   {
    "name": "Castilla y León",
    "bottles": 10,
-   "value": 2498.6299999999997,
+   "value": 2480.0299999999997,
    "wines": 4
   },
   {
@@ -336,7 +336,7 @@
   {
    "name": "Red",
    "bottles": 254,
-   "value": 27520.75000000001
+   "value": 27504.180000000008
   },
   {
    "name": "Orange",
@@ -353,7 +353,7 @@
   {
    "name": "Red",
    "bottles": 248,
-   "value": 27043.33000000001
+   "value": 27026.760000000006
   },
   {
    "name": "Fortified",
@@ -386,7 +386,7 @@
   {
    "name": "Bodegas Vega-Sicilia",
    "bottles": 9,
-   "value": 2459.3099999999995,
+   "value": 2440.71,
    "wines": 3
   },
   {
@@ -472,7 +472,7 @@
   {
    "name": "Cellar",
    "bottles": 65,
-   "value": 4706.27
+   "value": 4705.820000000001
   },
   {
    "name": "Cellar - Wine Society",
@@ -482,7 +482,7 @@
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 18208.55
+   "value": 18192.429999999997
   }
  ],
  "drinking_window": {
@@ -1185,15 +1185,6 @@
     "end": 2059
    },
    {
-    "iWine": "5855670",
-    "wine": "Kanonkop Paul Sauer",
-    "vintage": "2025",
-    "producer": "Kanonkop",
-    "quantity": 1,
-    "begin": 2031,
-    "end": 2042
-   },
-   {
     "iWine": "5855669",
     "wine": "Meerlust Rubicon",
     "vintage": "2025",
@@ -1221,19 +1212,19 @@
     "end": 2043
    },
    {
-    "iWine": "5764519",
-    "wine": "Taylor (Fladgate) Porto Vintage",
-    "vintage": "2024",
-    "producer": "Taylor (Fladgate)",
-    "quantity": 3,
-    "begin": 2031,
-    "end": 2068
-   },
-   {
     "iWine": "5855672",
     "wine": "Glenelly Estate Lady May",
     "vintage": "2025",
     "producer": "Glenelly Estate",
+    "quantity": 1,
+    "begin": 2032,
+    "end": 2042
+   },
+   {
+    "iWine": "5855670",
+    "wine": "Kanonkop Paul Sauer",
+    "vintage": "2025",
+    "producer": "Kanonkop",
     "quantity": 1,
     "begin": 2032,
     "end": 2042
@@ -1246,6 +1237,15 @@
     "quantity": 3,
     "begin": 2032,
     "end": 2054
+   },
+   {
+    "iWine": "5764519",
+    "wine": "Taylor (Fladgate) Porto Vintage",
+    "vintage": "2024",
+    "producer": "Taylor (Fladgate)",
+    "quantity": 3,
+    "begin": 2033,
+    "end": 2070
    },
    {
     "iWine": "5749031",
@@ -1312,8 +1312,8 @@
    "critic_scores": {
     "JR": 95.0
    },
-   "begin_consume": 2031,
-   "end_consume": 2068,
+   "begin_consume": 2033,
+   "end_consume": 2070,
    "appreciation_pct": 33.8,
    "body": "Rich",
    "tannin": "Low",
@@ -2015,7 +2015,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "1399146",
@@ -2055,7 +2059,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "The Muscat family of grapes includes over 200 grape varieties belonging to the Vitis vinifera species that have been used in wine production and as raisin and table grapes around the globe for many centuries. Their colors range from white, to yellow, to pink to near black. Muscat grapes and wines almost always have a pronounced floral aroma. The breadth and number of varieties of Muscat suggest that it is perhaps the oldest domesticated grape variety, and there are theories…",
+    "url": "https://en.wikipedia.org/wiki/Muscat_(grape)",
+    "title": "Muscat (grape)"
+   }
   },
   {
    "iWine": "3778984",
@@ -2072,9 +2080,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 225.0,
-   "value_bottle": 339.6,
+   "value_bottle": 333.4,
    "total_paid": 675.0,
-   "total_value": 1018.79,
+   "total_value": 1000.19,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -2083,7 +2091,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2041,
-   "appreciation_pct": 50.9,
+   "appreciation_pct": 48.2,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -2241,9 +2249,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 225.0,
-   "value_bottle": 339.6,
+   "value_bottle": 333.4,
    "total_paid": 675.0,
-   "total_value": 1018.79,
+   "total_value": 1000.19,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -2252,7 +2260,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2041,
-   "appreciation_pct": 50.9,
+   "appreciation_pct": 48.2,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -2549,7 +2557,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "4495677",
@@ -3237,7 +3249,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "4876898",
@@ -3277,7 +3293,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "3661490",
@@ -3730,7 +3750,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "3661320",
@@ -4161,7 +4185,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "2925612",
@@ -4272,7 +4300,7 @@
    "avg_critic_score": null,
    "my_score": null,
    "critic_scores": {},
-   "begin_consume": 2031,
+   "begin_consume": 2032,
    "end_consume": 2042,
    "appreciation_pct": 17.1,
    "body": "Medium",
@@ -4326,7 +4354,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "The Muscat family of grapes includes over 200 grape varieties belonging to the Vitis vinifera species that have been used in wine production and as raisin and table grapes around the globe for many centuries. Their colors range from white, to yellow, to pink to near black. Muscat grapes and wines almost always have a pronounced floral aroma. The breadth and number of varieties of Muscat suggest that it is perhaps the oldest domesticated grape variety, and there are theories…",
+    "url": "https://en.wikipedia.org/wiki/Muscat_(grape)",
+    "title": "Muscat (grape)"
+   }
   },
   {
    "iWine": "4800037",
@@ -4501,9 +4533,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.0,
-   "value_bottle": 29.03,
+   "value_bottle": 29.44,
    "total_paid": 108.0,
-   "total_value": 174.18,
+   "total_value": 176.66,
    "avg_critic_score": 90.1,
    "my_score": null,
    "critic_scores": {
@@ -4512,7 +4544,7 @@
    },
    "begin_consume": 2025,
    "end_consume": 2041,
-   "appreciation_pct": 61.3,
+   "appreciation_pct": 63.6,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5814,7 +5846,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "5271148",
@@ -5854,7 +5890,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "5855674",
@@ -5994,8 +6034,8 @@
    "critic_scores": {
     "JR": 95.0
    },
-   "begin_consume": 2031,
-   "end_consume": 2068,
+   "begin_consume": 2033,
+   "end_consume": 2070,
    "appreciation_pct": 33.8,
    "body": "Rich",
    "tannin": "Low",
@@ -6099,9 +6139,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 53.7,
+   "value_bottle": 53.25,
    "total_paid": 0.0,
-   "total_value": 53.7,
+   "total_value": 53.25,
    "avg_critic_score": 90.2,
    "my_score": 90.0,
    "critic_scores": {
@@ -6336,9 +6376,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 225.0,
-   "value_bottle": 339.6,
+   "value_bottle": 333.4,
    "total_paid": 675.0,
-   "total_value": 1018.79,
+   "total_value": 1000.19,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -6347,7 +6387,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2041,
-   "appreciation_pct": 50.9,
+   "appreciation_pct": 48.2,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -6759,6 +6799,46 @@
    "wiki": null
   },
   {
+   "iWine": "3656215",
+   "wine": "Château Laroque Saint-Émilion Grand Cru",
+   "vintage": "2019",
+   "producer": "Château Laroque",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Libournais",
+   "appellation": "Saint-Émilion Grand Cru",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 18.0,
+   "value_bottle": 29.44,
+   "total_paid": 108.0,
+   "total_value": 176.66,
+   "avg_critic_score": 90.1,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 82.5,
+    "DR": 96.0
+   },
+   "begin_consume": 2025,
+   "end_consume": 2041,
+   "appreciation_pct": 63.6,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
    "iWine": "3984055",
    "wine": "Château Les Carmes Haut-Brion",
    "vintage": "2020",
@@ -6884,46 +6964,6 @@
    "wiki": null
   },
   {
-   "iWine": "3656215",
-   "wine": "Château Laroque Saint-Émilion Grand Cru",
-   "vintage": "2019",
-   "producer": "Château Laroque",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Libournais",
-   "appellation": "Saint-Émilion Grand Cru",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 18.0,
-   "value_bottle": 29.03,
-   "total_paid": 108.0,
-   "total_value": 174.18,
-   "avg_critic_score": 90.1,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 82.5,
-    "DR": 96.0
-   },
-   "begin_consume": 2025,
-   "end_consume": 2041,
-   "appreciation_pct": 61.3,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "874157",
    "wine": "Château Pontet-Canet",
    "vintage": "2009",
@@ -7041,7 +7081,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Sangiovese is a red Italian wine grape variety that derives its name from the Latin sanguis Jovis, \"blood of Jupiter\".",
+    "url": "https://en.wikipedia.org/wiki/Sangiovese",
+    "title": "Sangiovese"
+   }
   },
   {
    "iWine": "3377461",
@@ -7706,7 +7750,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "The Muscat family of grapes includes over 200 grape varieties belonging to the Vitis vinifera species that have been used in wine production and as raisin and table grapes around the globe for many centuries. Their colors range from white, to yellow, to pink to near black. Muscat grapes and wines almost always have a pronounced floral aroma. The breadth and number of varieties of Muscat suggest that it is perhaps the oldest domesticated grape variety, and there are theories…",
+    "url": "https://en.wikipedia.org/wiki/Muscat_(grape)",
+    "title": "Muscat (grape)"
+   }
   }
  ],
  "price_distribution": [
@@ -7761,21 +7809,15 @@
    "regions": [
     "South Australia"
    ],
-   "wikidata": {
-    "description": "Wine producer and winery in south australia, australia",
-    "founded": null,
-    "lat": null,
-    "lon": null,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Penfolds"
-   }
+   "wikidata": null
   },
   {
    "name": "Bodegas Vega-Sicilia",
    "wines": 3,
    "bottles": 9,
    "paid": 1899.0,
-   "value": 2459.31,
-   "appreciation_pct": 29.5,
+   "value": 2440.71,
+   "appreciation_pct": 28.5,
    "avg_score": 93.4,
    "countries": [
     "Spain"
@@ -7805,13 +7847,7 @@
    "regions": [
     "Tuscany"
    ],
-   "wikidata": {
-    "description": "Italian wine estate producing sassicaia, bolgheri (tuscany)",
-    "founded": 1944,
-    "lat": null,
-    "lon": null,
-    "wikipedia_url": null
-   }
+   "wikidata": null
   },
   {
    "name": "Château Pontet-Canet",
@@ -8088,8 +8124,8 @@
    "wines": 2,
    "bottles": 12,
    "paid": 217.98,
-   "value": 377.64,
-   "appreciation_pct": 73.2,
+   "value": 380.12,
+   "appreciation_pct": 74.4,
    "avg_score": 88.9,
    "countries": [
     "France"
@@ -8646,7 +8682,7 @@
    "wines": 1,
    "bottles": 1,
    "paid": 0.0,
-   "value": 53.7,
+   "value": 53.25,
    "appreciation_pct": null,
    "avg_score": 90.2,
    "countries": [
@@ -9079,13 +9115,7 @@
    "regions": [
     "South Australia"
    ],
-   "wikidata": {
-    "description": "Wine producer and winery in south australia, australia",
-    "founded": null,
-    "lat": null,
-    "lon": null,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Penfolds"
-   }
+   "wikidata": null
   },
   "biggest_producer_by_value": {
    "name": "Penfolds",
@@ -9101,16 +9131,10 @@
    "regions": [
     "South Australia"
    ],
-   "wikidata": {
-    "description": "Wine producer and winery in south australia, australia",
-    "founded": null,
-    "lat": null,
-    "lon": null,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Penfolds"
-   }
+   "wikidata": null
   },
   "avg_bottle_price_paid": 74.18,
-  "avg_bottle_value_now": 101.72,
+  "avg_bottle_value_now": 101.66,
   "avg_cellar_age_years": 17.4,
   "largest_single_purchase": {
    "date": "2026-03-06",
@@ -9221,7 +9245,7 @@
   {
    "name": "France",
    "bottles": 125,
-   "value": 11250.109999999999,
+   "value": 11252.589999999998,
    "wines": 32,
    "lat": 46.6,
    "lon": 2.2
@@ -9229,7 +9253,7 @@
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7775.839999999999,
+   "value": 7775.389999999999,
    "wines": 8,
    "lat": -33.9,
    "lon": 143.9
@@ -9245,7 +9269,7 @@
   {
    "name": "Spain",
    "bottles": 13,
-   "value": 2627.8199999999997,
+   "value": 2609.22,
    "wines": 7,
    "lat": 40.3,
    "lon": -3.7
@@ -25628,8 +25652,8 @@
     "date": "2025-05-31",
     "month": "2025-05",
     "rating": 91.0,
-    "community_score": 92.4444444444444,
-    "delta": -1.4,
+    "community_score": 92.4512195121951,
+    "delta": -1.5,
     "notes_text": ""
    },
    {
@@ -25660,7 +25684,7 @@
     "date": "2025-05-30",
     "month": "2025-05",
     "rating": 95.0,
-    "community_score": 94.1602564102564,
+    "community_score": 94.1528662420382,
     "delta": 0.8,
     "notes_text": ""
    },
