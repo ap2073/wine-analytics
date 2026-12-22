@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T14:54:58.139773+00:00",
+ "generated_at": "2026-12-22T13:51:25.775026+00:00",
  "current_year": 2026,
  "summary": {
   "total_bottles": 290,
   "total_wines": 88,
-  "total_value": 29526.33,
+  "total_value": 29505.45,
   "total_paid": 21511.25,
   "countries": 12,
   "avg_critic_score": 91.2
@@ -13,7 +13,7 @@
   {
    "name": "France",
    "bottles": 125,
-   "value": 11343.63,
+   "value": 11325.019999999999,
    "wines": 32
   },
   {
@@ -25,7 +25,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4492.25,
+   "value": 4490.6,
    "wines": 18
   },
   {
@@ -37,7 +37,7 @@
   {
    "name": "South Africa",
    "bottles": 29,
-   "value": 1318.2999999999997,
+   "value": 1317.6799999999998,
    "wines": 11
   },
   {
@@ -87,13 +87,13 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 102,
-   "value": 10218.53,
+   "value": 10200.820000000002,
    "wines": 27
   },
   {
    "name": "Syrah",
    "bottles": 33,
-   "value": 6885.700000000001,
+   "value": 6885.08,
    "wines": 6
   },
   {
@@ -111,7 +111,7 @@
   {
    "name": "Sangiovese",
    "bottles": 29,
-   "value": 1983.9599999999998,
+   "value": 1982.31,
    "wines": 6
   },
   {
@@ -159,7 +159,7 @@
   {
    "name": "Sémillon-Sauvignon Blanc Blend",
    "bottles": 4,
-   "value": 333.28,
+   "value": 332.38,
    "wines": 2
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "Bordeaux",
    "bottles": 89,
-   "value": 8618.240000000002,
+   "value": 8599.630000000001,
    "wines": 20
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Tuscany",
    "bottles": 35,
-   "value": 3451.98,
+   "value": 3450.33,
    "wines": 7
   },
   {
@@ -299,7 +299,7 @@
   {
    "name": "Western Cape",
    "bottles": 6,
-   "value": 186.0,
+   "value": 185.38,
    "wines": 1
   },
   {
@@ -331,12 +331,12 @@
   {
    "name": "White",
    "bottles": 35,
-   "value": 1970.43
+   "value": 1969.53
   },
   {
    "name": "Red",
    "bottles": 254,
-   "value": 27549.22000000001
+   "value": 27529.24000000001
   },
   {
    "name": "Orange",
@@ -348,12 +348,12 @@
   {
    "name": "White",
    "bottles": 26,
-   "value": 1282.74
+   "value": 1281.84
   },
   {
    "name": "Red",
    "bottles": 248,
-   "value": 27072.92000000001
+   "value": 27052.94000000001
   },
   {
    "name": "Fortified",
@@ -398,7 +398,7 @@
   {
    "name": "Château Pontet-Canet",
    "bottles": 10,
-   "value": 1441.88,
+   "value": 1435.4,
    "wines": 2
   },
   {
@@ -426,15 +426,15 @@
    "wines": 2
   },
   {
-   "name": "Château Les Carmes Haut-Brion",
-   "bottles": 6,
-   "value": 706.39,
-   "wines": 1
-  },
-  {
    "name": "Paul Jaboulet Aîné",
    "bottles": 6,
    "value": 703.8,
+   "wines": 1
+  },
+  {
+   "name": "Château Les Carmes Haut-Brion",
+   "bottles": 6,
+   "value": 695.16,
    "wines": 1
   },
   {
@@ -472,17 +472,17 @@
   {
    "name": "Cellar",
    "bottles": 65,
-   "value": 4709.33
+   "value": 4700.3
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6591.830000000001
+   "value": 6591.210000000001
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 18225.170000000002
+   "value": 18213.940000000002
   }
  ],
  "drinking_window": {
@@ -1407,7 +1407,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "3485127",
@@ -1527,7 +1531,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "4386234",
@@ -1648,7 +1656,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "5322676",
@@ -1860,9 +1872,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 117.73,
+   "value_bottle": 115.86,
    "total_paid": 430.02,
-   "total_value": 706.39,
+   "total_value": 695.16,
    "avg_critic_score": 93.4,
    "my_score": null,
    "critic_scores": {
@@ -1871,7 +1883,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2053,
-   "appreciation_pct": 64.3,
+   "appreciation_pct": 61.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -1900,9 +1912,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 80.78,
+   "value_bottle": 79.88,
    "total_paid": 0.0,
-   "total_value": 80.78,
+   "total_value": 79.88,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -2129,7 +2141,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "1223731",
@@ -2168,7 +2184,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "3485127",
@@ -2349,9 +2369,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 216.5,
+   "value_bottle": 214.88,
    "total_paid": 544.0,
-   "total_value": 865.98,
+   "total_value": 859.5,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -2360,7 +2380,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 59.2,
+   "appreciation_pct": 58.0,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2614,46 +2634,6 @@
    "wiki": null
   },
   {
-   "iWine": "3984055",
-   "wine": "Château Les Carmes Haut-Brion",
-   "vintage": "2020",
-   "producer": "Château Les Carmes Haut-Brion",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Graves",
-   "appellation": "Pessac-Léognan",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 71.67,
-   "value_bottle": 117.73,
-   "total_paid": 430.02,
-   "total_value": 706.39,
-   "avg_critic_score": 93.4,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 85.0,
-    "DR": 100.0
-   },
-   "begin_consume": 2030,
-   "end_consume": 2053,
-   "appreciation_pct": 64.3,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "2925612",
    "wine": "Paul Jaboulet Aîné Hermitage La Chapelle",
    "vintage": "2016",
@@ -2690,6 +2670,50 @@
    "decant": {
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
+   },
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
+  },
+  {
+   "iWine": "3984055",
+   "wine": "Château Les Carmes Haut-Brion",
+   "vintage": "2020",
+   "producer": "Château Les Carmes Haut-Brion",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Graves",
+   "appellation": "Pessac-Léognan",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 71.67,
+   "value_bottle": 115.86,
+   "total_paid": 430.02,
+   "total_value": 695.16,
+   "avg_critic_score": 93.4,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 85.0,
+    "DR": 100.0
+   },
+   "begin_consume": 2030,
+   "end_consume": 2053,
+   "appreciation_pct": 61.7,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   }
@@ -3378,7 +3402,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "2329330",
@@ -3438,9 +3466,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 80.78,
+   "value_bottle": 79.88,
    "total_paid": 0.0,
-   "total_value": 80.78,
+   "total_value": 79.88,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -3538,11 +3566,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Montepulciano is a medieval and Renaissance hill town and comune in the Italian province of Siena in southern Tuscany. It sits high on a 605-metre (1,985 ft) limestone ridge, 13 kilometres (8 mi) east of Pienza, 70 kilometres (43 mi) southeast of Siena, 124 kilometres (77 mi) southeast of Florence, and 186 kilometres (116 mi) north of Rome by car.",
-    "url": "https://en.wikipedia.org/wiki/Montepulciano",
-    "title": "Montepulciano"
-   }
+   "wiki": null
   },
   {
    "iWine": "4641506",
@@ -3886,9 +3910,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 28.33,
-   "value_bottle": 31.0,
+   "value_bottle": 30.9,
    "total_paid": 169.98,
-   "total_value": 186.0,
+   "total_value": 185.38,
    "avg_critic_score": 85.0,
    "my_score": null,
    "critic_scores": {
@@ -3896,7 +3920,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2035,
-   "appreciation_pct": 9.4,
+   "appreciation_pct": 9.1,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -3908,7 +3932,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "3874272",
@@ -4112,9 +4140,9 @@
    "location": "Cellar",
    "quantity": 6,
    "price_paid_bottle": 26.0,
-   "value_bottle": 40.64,
+   "value_bottle": 40.37,
    "total_paid": 156.0,
-   "total_value": 243.85,
+   "total_value": 242.2,
    "avg_critic_score": 91.4,
    "my_score": null,
    "critic_scores": {
@@ -4123,7 +4151,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2038,
-   "appreciation_pct": 56.3,
+   "appreciation_pct": 55.3,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -4175,7 +4203,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "2856200",
@@ -4675,9 +4707,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 117.73,
+   "value_bottle": 115.86,
    "total_paid": 430.02,
-   "total_value": 706.39,
+   "total_value": 695.16,
    "avg_critic_score": 93.4,
    "my_score": null,
    "critic_scores": {
@@ -4686,7 +4718,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2053,
-   "appreciation_pct": 64.3,
+   "appreciation_pct": 61.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4776,11 +4808,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Montepulciano is a medieval and Renaissance hill town and comune in the Italian province of Siena in southern Tuscany. It sits high on a 605-metre (1,985 ft) limestone ridge, 13 kilometres (8 mi) east of Pienza, 70 kilometres (43 mi) southeast of Siena, 124 kilometres (77 mi) southeast of Florence, and 186 kilometres (116 mi) north of Rome by car.",
-    "url": "https://en.wikipedia.org/wiki/Montepulciano",
-    "title": "Montepulciano"
-   }
+   "wiki": null
   },
   {
    "iWine": "4547984",
@@ -5222,7 +5250,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "4316519",
@@ -5262,7 +5294,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "5370346",
@@ -5319,9 +5355,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 216.5,
+   "value_bottle": 214.88,
    "total_paid": 544.0,
-   "total_value": 865.98,
+   "total_value": 859.5,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -5330,7 +5366,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 59.2,
+   "appreciation_pct": 58.0,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5421,7 +5457,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "3377461",
@@ -6598,7 +6638,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "1739128",
@@ -6758,46 +6802,6 @@
    "wiki": null
   },
   {
-   "iWine": "3984055",
-   "wine": "Château Les Carmes Haut-Brion",
-   "vintage": "2020",
-   "producer": "Château Les Carmes Haut-Brion",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Graves",
-   "appellation": "Pessac-Léognan",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 71.67,
-   "value_bottle": 117.73,
-   "total_paid": 430.02,
-   "total_value": 706.39,
-   "avg_critic_score": 93.4,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 85.0,
-    "DR": 100.0
-   },
-   "begin_consume": 2030,
-   "end_consume": 2053,
-   "appreciation_pct": 64.3,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "3656215",
    "wine": "Château Laroque Saint-Émilion Grand Cru",
    "vintage": "2019",
@@ -6882,6 +6886,46 @@
    }
   },
   {
+   "iWine": "3984055",
+   "wine": "Château Les Carmes Haut-Brion",
+   "vintage": "2020",
+   "producer": "Château Les Carmes Haut-Brion",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Graves",
+   "appellation": "Pessac-Léognan",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 71.67,
+   "value_bottle": 115.86,
+   "total_paid": 430.02,
+   "total_value": 695.16,
+   "avg_critic_score": 93.4,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 85.0,
+    "DR": 100.0
+   },
+   "begin_consume": 2030,
+   "end_consume": 2053,
+   "appreciation_pct": 61.7,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
    "iWine": "1123088",
    "wine": "Château Lynch-Bages",
    "vintage": "2010",
@@ -6937,9 +6981,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 216.5,
+   "value_bottle": 214.88,
    "total_paid": 544.0,
-   "total_value": 865.98,
+   "total_value": 859.5,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -6948,7 +6992,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 59.2,
+   "appreciation_pct": 58.0,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6977,9 +7021,9 @@
    "location": "Cellar",
    "quantity": 6,
    "price_paid_bottle": 26.0,
-   "value_bottle": 40.64,
+   "value_bottle": 40.37,
    "total_paid": 156.0,
-   "total_value": 243.85,
+   "total_value": 242.2,
    "avg_critic_score": 91.4,
    "my_score": null,
    "critic_scores": {
@@ -6988,7 +7032,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2038,
-   "appreciation_pct": 56.3,
+   "appreciation_pct": 55.3,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -7390,7 +7434,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "4657249",
@@ -7430,7 +7478,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   {
    "iWine": "5855672",
@@ -7773,8 +7825,8 @@
    "wines": 2,
    "bottles": 10,
    "paid": 844.0,
-   "value": 1441.88,
-   "appreciation_pct": 70.8,
+   "value": 1435.4,
+   "appreciation_pct": 70.1,
    "avg_score": 90.9,
    "countries": [
     "France"
@@ -7861,22 +7913,6 @@
    "wikidata": null
   },
   {
-   "name": "Château Les Carmes Haut-Brion",
-   "wines": 1,
-   "bottles": 6,
-   "paid": 430.02,
-   "value": 706.39,
-   "appreciation_pct": 64.3,
-   "avg_score": 93.4,
-   "countries": [
-    "France"
-   ],
-   "regions": [
-    "Bordeaux"
-   ],
-   "wikidata": null
-  },
-  {
    "name": "Paul Jaboulet Aîné",
    "wines": 1,
    "bottles": 6,
@@ -7889,6 +7925,22 @@
    ],
    "regions": [
     "Rhône"
+   ],
+   "wikidata": null
+  },
+  {
+   "name": "Château Les Carmes Haut-Brion",
+   "wines": 1,
+   "bottles": 6,
+   "paid": 430.02,
+   "value": 695.16,
+   "appreciation_pct": 61.7,
+   "avg_score": 93.4,
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Bordeaux"
    ],
    "wikidata": null
   },
@@ -8075,7 +8127,7 @@
    "wines": 2,
    "bottles": 4,
    "paid": 0.0,
-   "value": 333.28,
+   "value": 332.38,
    "appreciation_pct": null,
    "avg_score": 92.8,
    "countries": [
@@ -8217,22 +8269,6 @@
    "wikidata": null
   },
   {
-   "name": "Il Poggione (Proprietá Franceschi)",
-   "wines": 1,
-   "bottles": 6,
-   "paid": 156.0,
-   "value": 243.85,
-   "appreciation_pct": 56.3,
-   "avg_score": 91.4,
-   "countries": [
-    "Italy"
-   ],
-   "regions": [
-    "Tuscany"
-   ],
-   "wikidata": null
-  },
-  {
    "name": "Taylor (Fladgate)",
    "wines": 1,
    "bottles": 3,
@@ -8245,6 +8281,22 @@
    ],
    "regions": [
     "Douro"
+   ],
+   "wikidata": null
+  },
+  {
+   "name": "Il Poggione (Proprietá Franceschi)",
+   "wines": 1,
+   "bottles": 6,
+   "paid": 156.0,
+   "value": 242.2,
+   "appreciation_pct": 55.3,
+   "avg_score": 91.4,
+   "countries": [
+    "Italy"
+   ],
+   "regions": [
+    "Tuscany"
    ],
    "wikidata": null
   },
@@ -8371,8 +8423,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 169.98,
-   "value": 186.0,
-   "appreciation_pct": 9.4,
+   "value": 185.38,
+   "appreciation_pct": 9.1,
    "avg_score": 85.0,
    "countries": [
     "South Africa"
@@ -9014,7 +9066,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Syrah, also known as Shiraz, is a dark-skinned grape variety grown throughout the world and used primarily to produce red wine. In 1999, Syrah was found to be the offspring of two obscure grapes from southeastern France, Dureza and Mondeuse Blanche. Syrah should not be confused with Petite Sirah, a cross of Syrah with Peloursin dating from 1880.",
+    "url": "https://en.wikipedia.org/wiki/Syrah",
+    "title": "Syrah"
+   }
   },
   "biggest_producer_by_bottles": {
    "name": "Penfolds",
@@ -9061,7 +9117,7 @@
    }
   },
   "avg_bottle_price_paid": 74.18,
-  "avg_bottle_value_now": 101.81,
+  "avg_bottle_value_now": 101.74,
   "avg_cellar_age_years": 17.4,
   "largest_single_purchase": {
    "date": "2026-03-06",
@@ -9091,7 +9147,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 590
+    "days_held": 591
    },
    {
     "iWine": "4986829",
@@ -9099,7 +9155,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 562
+    "days_held": 563
    },
    {
     "iWine": "4390612",
@@ -9107,7 +9163,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 558
+    "days_held": 559
    },
    {
     "iWine": "4641506",
@@ -9115,7 +9171,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 536
+    "days_held": 537
    },
    {
     "iWine": "4638895",
@@ -9123,7 +9179,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 536
+    "days_held": 537
    },
    {
     "iWine": "4876898",
@@ -9131,7 +9187,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 527
+    "days_held": 528
    },
    {
     "iWine": "4547984",
@@ -9139,7 +9195,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 527
+    "days_held": 528
    },
    {
     "iWine": "3709255",
@@ -9147,7 +9203,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 527
+    "days_held": 528
    },
    {
     "iWine": "5271148",
@@ -9155,7 +9211,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 527
+    "days_held": 528
    },
    {
     "iWine": "4638813",
@@ -9163,16 +9219,16 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 526
+    "days_held": 527
    }
   ],
-  "total_appreciation_pct": 37.3
+  "total_appreciation_pct": 37.2
  },
  "map_countries": [
   {
    "name": "France",
    "bottles": 125,
-   "value": 11343.63,
+   "value": 11325.019999999999,
    "wines": 32,
    "lat": 46.6,
    "lon": 2.2
@@ -9188,7 +9244,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4492.25,
+   "value": 4490.6,
    "wines": 18,
    "lat": 42.8,
    "lon": 12.6
@@ -9204,7 +9260,7 @@
   {
    "name": "South Africa",
    "bottles": 29,
-   "value": 1318.2999999999997,
+   "value": 1317.6799999999998,
    "wines": 11,
    "lat": -33.9,
    "lon": 20.0
@@ -18827,8 +18883,8 @@
     "date": "2026-08-07",
     "month": "2026-08",
     "rating": 86.0,
-    "community_score": 89.9411764705882,
-    "delta": -3.9,
+    "community_score": 90.0,
+    "delta": -4.0,
     "notes_text": ""
    },
    {
@@ -19819,7 +19875,7 @@
     "date": "2026-05-03",
     "month": "2026-05",
     "rating": 93.0,
-    "community_score": 93.395618556701,
+    "community_score": 93.3938223938224,
     "delta": -0.4,
     "notes_text": ""
    },
