@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-25T13:31:16.282433+00:00",
+ "generated_at": "2026-12-26T12:49:58.610857+00:00",
  "current_year": 2026,
  "summary": {
-  "total_bottles": 293,
+  "total_bottles": 292,
   "total_wines": 91,
-  "total_value": 31938.61,
-  "total_paid": 21511.25,
+  "total_value": 31936.24,
+  "total_paid": 21485.25,
   "countries": 12,
   "avg_critic_score": 91.1
  },
@@ -13,25 +13,25 @@
   {
    "name": "France",
    "bottles": 126,
-   "value": 13687.69,
+   "value": 13665.220000000001,
    "wines": 33
   },
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7707.35,
+   "value": 7780.110000000001,
    "wines": 8
   },
   {
    "name": "Italy",
-   "bottles": 60,
-   "value": 4544.52,
+   "bottles": 59,
+   "value": 4498.74,
    "wines": 19
   },
   {
    "name": "Spain",
    "bottles": 13,
-   "value": 2627.59,
+   "value": 2620.71,
    "wines": 7
   },
   {
@@ -87,13 +87,13 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 104,
-   "value": 12580.63,
+   "value": 12558.159999999998,
    "wines": 29
   },
   {
    "name": "Syrah",
    "bottles": 34,
-   "value": 6876.15,
+   "value": 6948.91,
    "wines": 7
   },
   {
@@ -105,13 +105,13 @@
   {
    "name": "Tempranillo",
    "bottles": 10,
-   "value": 2497.97,
+   "value": 2491.0899999999997,
    "wines": 4
   },
   {
    "name": "Sangiovese",
-   "bottles": 30,
-   "value": 2032.1,
+   "bottles": 29,
+   "value": 1986.32,
    "wines": 7
   },
   {
@@ -209,25 +209,25 @@
   {
    "name": "Bordeaux",
    "bottles": 91,
-   "value": 10980.98,
+   "value": 10958.509999999998,
    "wines": 22
   },
   {
    "name": "South Australia",
    "bottles": 25,
-   "value": 7577.38,
+   "value": 7650.14,
    "wines": 6
   },
   {
    "name": "Tuscany",
-   "bottles": 36,
-   "value": 3500.12,
+   "bottles": 35,
+   "value": 3454.34,
    "wines": 8
   },
   {
    "name": "Castilla y León",
    "bottles": 10,
-   "value": 2497.97,
+   "value": 2491.0899999999997,
    "wines": 4
   },
   {
@@ -335,8 +335,8 @@
   },
   {
    "name": "Red",
-   "bottles": 258,
-   "value": 29980.650000000012
+   "bottles": 257,
+   "value": 29978.280000000013
   },
   {
    "name": "Orange",
@@ -352,8 +352,8 @@
   },
   {
    "name": "Red",
-   "bottles": 252,
-   "value": 29492.230000000014
+   "bottles": 251,
+   "value": 29489.860000000015
   },
   {
    "name": "Fortified",
@@ -380,13 +380,13 @@
   {
    "name": "Penfolds",
    "bottles": 19,
-   "value": 7401.82,
+   "value": 7474.58,
    "wines": 4
   },
   {
    "name": "Bodegas Vega-Sicilia",
    "bottles": 9,
-   "value": 2458.45,
+   "value": 2451.5699999999997,
    "wines": 3
   },
   {
@@ -404,7 +404,7 @@
   {
    "name": "Château Pontet-Canet",
    "bottles": 10,
-   "value": 1414.08,
+   "value": 1433.8899999999999,
    "wines": 2
   },
   {
@@ -452,7 +452,7 @@
   {
    "name": "Château Palmer",
    "bottles": 3,
-   "value": 629.88,
+   "value": 593.36,
    "wines": 1
   },
   {
@@ -471,18 +471,18 @@
  "by_location": [
   {
    "name": "Cellar",
-   "bottles": 68,
-   "value": 7180.95
+   "bottles": 67,
+   "value": 7160.04
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6583.000000000001
+   "value": 6535.660000000001
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 18174.660000000003
+   "value": 18240.54
   }
  ],
  "drinking_window": {
@@ -531,15 +531,6 @@
     "quantity": 6,
     "begin": 2025,
     "end": 2034
-   },
-   {
-    "iWine": "3124782",
-    "wine": "Il Poggione (Proprietá Franceschi) Brunello di Montalcino",
-    "vintage": "2016",
-    "producer": "Il Poggione (Proprietá Franceschi)",
-    "quantity": 6,
-    "begin": 2024,
-    "end": 2038
    },
    {
     "iWine": "2925612",
@@ -603,6 +594,15 @@
     "quantity": 6,
     "begin": 2025,
     "end": 2051
+   },
+   {
+    "iWine": "3124782",
+    "wine": "Il Poggione (Proprietá Franceschi) Brunello di Montalcino",
+    "vintage": "2016",
+    "producer": "Il Poggione (Proprietá Franceschi)",
+    "quantity": 5,
+    "begin": 2024,
+    "end": 2038
    },
    {
     "iWine": "1399146",
@@ -1370,9 +1370,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 193.0,
-   "value_bottle": 209.96,
+   "value_bottle": 197.79,
    "total_paid": 579.0,
-   "total_value": 629.88,
+   "total_value": 593.36,
    "avg_critic_score": 95.8,
    "my_score": null,
    "critic_scores": {
@@ -1381,7 +1381,7 @@
    },
    "begin_consume": 2038,
    "end_consume": 2058,
-   "appreciation_pct": 8.8,
+   "appreciation_pct": 2.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -1450,9 +1450,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 288.0,
-   "value_bottle": 347.08,
+   "value_bottle": 344.79,
    "total_paid": 864.0,
-   "total_value": 1041.24,
+   "total_value": 1034.36,
    "avg_critic_score": 95.1,
    "my_score": null,
    "critic_scores": {
@@ -1461,7 +1461,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2044,
-   "appreciation_pct": 20.5,
+   "appreciation_pct": 19.7,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -1652,9 +1652,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 333.0,
-   "value_bottle": 430.76,
+   "value_bottle": 442.88,
    "total_paid": 1998.0,
-   "total_value": 2584.54,
+   "total_value": 2657.3,
    "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {
@@ -1662,7 +1662,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2046,
-   "appreciation_pct": 29.4,
+   "appreciation_pct": 33.0,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -1970,9 +1970,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 57.0,
-   "value_bottle": 61.96,
+   "value_bottle": 61.12,
    "total_paid": 342.0,
-   "total_value": 371.76,
+   "total_value": 366.7,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -1981,7 +1981,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2040,
-   "appreciation_pct": 8.7,
+   "appreciation_pct": 7.2,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -2033,7 +2033,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Muscat is the capital and most populous city of Oman. It is the seat of the Governorate of Muscat. According to the National Centre for Statistics and Information (NCSI), the population of the Muscat Governorate in 2022 was 1.72 million. The metropolitan area includes six provinces, called wilayat, and spans approximately 6,500 km2 (2,500 sq mi). The Hajar Mountains dominate the view from Muscat. The city lies on the Gulf of Oman, near the strategically important Strait of…",
+    "url": "https://en.wikipedia.org/wiki/Muscat",
+    "title": "Muscat"
+   }
   },
   {
    "iWine": "3778984",
@@ -2211,9 +2215,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 333.0,
-   "value_bottle": 430.76,
+   "value_bottle": 442.88,
    "total_paid": 1998.0,
-   "total_value": 2584.54,
+   "total_value": 2657.3,
    "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {
@@ -2221,7 +2225,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2046,
-   "appreciation_pct": 29.4,
+   "appreciation_pct": 33.0,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -2250,9 +2254,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 288.0,
-   "value_bottle": 347.08,
+   "value_bottle": 344.79,
    "total_paid": 864.0,
-   "total_value": 1041.24,
+   "total_value": 1034.36,
    "avg_critic_score": 95.1,
    "my_score": null,
    "critic_scores": {
@@ -2261,7 +2265,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2044,
-   "appreciation_pct": 20.5,
+   "appreciation_pct": 19.7,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -2400,46 +2404,6 @@
    "wiki": null
   },
   {
-   "iWine": "5749116",
-   "wine": "Château Palmer",
-   "vintage": "2025",
-   "producer": "Château Palmer",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Margaux",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - Wine Society",
-   "quantity": 3,
-   "price_paid_bottle": 193.0,
-   "value_bottle": 209.96,
-   "total_paid": 579.0,
-   "total_value": 629.88,
-   "avg_critic_score": 95.8,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 92.5,
-    "DR": 97.0
-   },
-   "begin_consume": 2038,
-   "end_consume": 2058,
-   "appreciation_pct": 8.8,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "874157",
    "wine": "Château Pontet-Canet",
    "vintage": "2009",
@@ -2454,9 +2418,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 209.54,
+   "value_bottle": 214.5,
    "total_paid": 544.0,
-   "total_value": 838.18,
+   "total_value": 857.99,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -2465,7 +2429,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 54.1,
+   "appreciation_pct": 57.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2476,6 +2440,46 @@
    "decant": {
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "5749116",
+   "wine": "Château Palmer",
+   "vintage": "2025",
+   "producer": "Château Palmer",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Margaux",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - Wine Society",
+   "quantity": 3,
+   "price_paid_bottle": 193.0,
+   "value_bottle": 197.79,
+   "total_paid": 579.0,
+   "total_value": 593.36,
+   "avg_critic_score": 95.8,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 92.5,
+    "DR": 97.0
+   },
+   "begin_consume": 2038,
+   "end_consume": 2058,
+   "appreciation_pct": 2.5,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   },
@@ -3709,9 +3713,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 57.0,
-   "value_bottle": 61.96,
+   "value_bottle": 61.12,
    "total_paid": 342.0,
-   "total_value": 371.76,
+   "total_value": 366.7,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -3720,7 +3724,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2040,
-   "appreciation_pct": 8.7,
+   "appreciation_pct": 7.2,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -4123,11 +4127,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "4773903",
@@ -4164,11 +4164,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "3124782",
@@ -4183,20 +4179,20 @@
    "style": "Red",
    "varietal": "Sangiovese",
    "location": "Cellar",
-   "quantity": 6,
+   "quantity": 5,
    "price_paid_bottle": 26.0,
-   "value_bottle": 40.37,
-   "total_paid": 156.0,
-   "total_value": 242.2,
+   "value_bottle": 40.3,
+   "total_paid": 130.0,
+   "total_value": 201.48,
    "avg_critic_score": 91.4,
-   "my_score": null,
+   "my_score": 88.0,
    "critic_scores": {
     "JR": 87.5,
     "DR": 95.0
    },
    "begin_consume": 2024,
    "end_consume": 2038,
-   "appreciation_pct": 55.3,
+   "appreciation_pct": 55.0,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -4369,7 +4365,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Muscat is the capital and most populous city of Oman. It is the seat of the Governorate of Muscat. According to the National Centre for Statistics and Information (NCSI), the population of the Muscat Governorate in 2022 was 1.72 million. The metropolitan area includes six provinces, called wilayat, and spans approximately 6,500 km2 (2,500 sq mi). The Hajar Mountains dominate the view from Muscat. The city lies on the Gulf of Oman, near the strategically important Strait of…",
+    "url": "https://en.wikipedia.org/wiki/Muscat",
+    "title": "Muscat"
+   }
   },
   {
    "iWine": "4800037",
@@ -4408,11 +4408,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "3151572",
@@ -4508,9 +4504,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 51.0,
-   "value_bottle": 44.69,
+   "value_bottle": 43.73,
    "total_paid": 306.0,
-   "total_value": 268.11,
+   "total_value": 262.35,
    "avg_critic_score": 91.3,
    "my_score": null,
    "critic_scores": {
@@ -4519,7 +4515,7 @@
    },
    "begin_consume": 2027,
    "end_consume": 2045,
-   "appreciation_pct": -12.4,
+   "appreciation_pct": -14.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5102,9 +5098,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 193.0,
-   "value_bottle": 209.96,
+   "value_bottle": 197.79,
    "total_paid": 579.0,
-   "total_value": 629.88,
+   "total_value": 593.36,
    "avg_critic_score": 95.8,
    "my_score": null,
    "critic_scores": {
@@ -5113,7 +5109,7 @@
    },
    "begin_consume": 2038,
    "end_consume": 2058,
-   "appreciation_pct": 8.8,
+   "appreciation_pct": 2.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5313,9 +5309,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 333.0,
-   "value_bottle": 430.76,
+   "value_bottle": 442.88,
    "total_paid": 1998.0,
-   "total_value": 2584.54,
+   "total_value": 2657.3,
    "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {
@@ -5323,7 +5319,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2046,
-   "appreciation_pct": 29.4,
+   "appreciation_pct": 33.0,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -5471,9 +5467,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 209.54,
+   "value_bottle": 214.5,
    "total_paid": 544.0,
-   "total_value": 838.18,
+   "total_value": 857.99,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -5482,7 +5478,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 54.1,
+   "appreciation_pct": 57.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5610,11 +5606,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "5386889",
@@ -6423,9 +6415,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 288.0,
-   "value_bottle": 347.08,
+   "value_bottle": 344.79,
    "total_paid": 864.0,
-   "total_value": 1041.24,
+   "total_value": 1034.36,
    "avg_critic_score": 95.1,
    "my_score": null,
    "critic_scores": {
@@ -6434,7 +6426,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2044,
-   "appreciation_pct": 20.5,
+   "appreciation_pct": 19.7,
    "body": "Medium-full",
    "tannin": "Medium-high",
    "pairings": [
@@ -7087,6 +7079,46 @@
    "wiki": null
   },
   {
+   "iWine": "874157",
+   "wine": "Château Pontet-Canet",
+   "vintage": "2009",
+   "producer": "Château Pontet-Canet",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Pauillac",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar",
+   "quantity": 4,
+   "price_paid_bottle": 136.0,
+   "value_bottle": 214.5,
+   "total_paid": 544.0,
+   "total_value": 857.99,
+   "avg_critic_score": 90.5,
+   "my_score": 93.0,
+   "critic_scores": {
+    "JR": 80.0,
+    "DR": 96.0
+   },
+   "begin_consume": 2022,
+   "end_consume": 2054,
+   "appreciation_pct": 57.7,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
+   },
+   "wiki": null
+  },
+  {
    "iWine": "3124782",
    "wine": "Il Poggione (Proprietá Franceschi) Brunello di Montalcino",
    "vintage": "2016",
@@ -7099,20 +7131,20 @@
    "style": "Red",
    "varietal": "Sangiovese",
    "location": "Cellar",
-   "quantity": 6,
+   "quantity": 5,
    "price_paid_bottle": 26.0,
-   "value_bottle": 40.37,
-   "total_paid": 156.0,
-   "total_value": 242.2,
+   "value_bottle": 40.3,
+   "total_paid": 130.0,
+   "total_value": 201.48,
    "avg_critic_score": 91.4,
-   "my_score": null,
+   "my_score": 88.0,
    "critic_scores": {
     "JR": 87.5,
     "DR": 95.0
    },
    "begin_consume": 2024,
    "end_consume": 2038,
-   "appreciation_pct": 55.3,
+   "appreciation_pct": 55.0,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -7160,50 +7192,6 @@
    "decant": {
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
-   },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
-  },
-  {
-   "iWine": "874157",
-   "wine": "Château Pontet-Canet",
-   "vintage": "2009",
-   "producer": "Château Pontet-Canet",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Pauillac",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar",
-   "quantity": 4,
-   "price_paid_bottle": 136.0,
-   "value_bottle": 209.54,
-   "total_paid": 544.0,
-   "total_value": 838.18,
-   "avg_critic_score": 90.5,
-   "my_score": 93.0,
-   "critic_scores": {
-    "JR": 80.0,
-    "DR": 96.0
-   },
-   "begin_consume": 2022,
-   "end_consume": 2054,
-   "appreciation_pct": 54.1,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -7364,6 +7352,46 @@
    "wiki": null
   },
   {
+   "iWine": "3645986",
+   "wine": "Château Lagrange (St. Julien)",
+   "vintage": "2019",
+   "producer": "Château Lagrange (St. Julien)",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Saint-Julien",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - Wine Society",
+   "quantity": 6,
+   "price_paid_bottle": 51.0,
+   "value_bottle": 43.73,
+   "total_paid": 306.0,
+   "total_value": 262.35,
+   "avg_critic_score": 91.3,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 87.5,
+    "DR": 94.0
+   },
+   "begin_consume": 2027,
+   "end_consume": 2045,
+   "appreciation_pct": -14.3,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
    "iWine": "5322676",
    "wine": "Roccolo Grassi Amarone della Valpolicella",
    "vintage": "2019",
@@ -7403,46 +7431,6 @@
     "url": "https://en.wikipedia.org/wiki/Corvina",
     "title": "Corvina"
    }
-  },
-  {
-   "iWine": "3645986",
-   "wine": "Château Lagrange (St. Julien)",
-   "vintage": "2019",
-   "producer": "Château Lagrange (St. Julien)",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Saint-Julien",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - Wine Society",
-   "quantity": 6,
-   "price_paid_bottle": 51.0,
-   "value_bottle": 44.69,
-   "total_paid": 306.0,
-   "total_value": 268.11,
-   "avg_critic_score": 91.3,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 87.5,
-    "DR": 94.0
-   },
-   "begin_consume": 2027,
-   "end_consume": 2045,
-   "appreciation_pct": -12.4,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
   },
   {
    "iWine": "5855669",
@@ -7711,11 +7699,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "4773903",
@@ -7752,11 +7736,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "5552048",
@@ -7796,42 +7776,42 @@
    "wiki": null
   },
   {
-   "iWine": "1399146",
-   "wine": "Klein Constantia Vin de Constance",
-   "vintage": "2007",
-   "producer": "Klein Constantia",
-   "country": "South Africa",
-   "region": "Coastal Region",
-   "subregion": "Cape Peninsula",
-   "appellation": "Constantia",
-   "color": "White",
-   "style": "Dessert / Sweet",
-   "varietal": "Muscat",
-   "location": "Cellar",
-   "quantity": 5,
-   "price_paid_bottle": 61.0,
-   "value_bottle": 62.72,
-   "total_paid": 305.0,
-   "total_value": 313.59,
-   "avg_critic_score": 93.3,
-   "my_score": 90.0,
+   "iWine": "5749116",
+   "wine": "Château Palmer",
+   "vintage": "2025",
+   "producer": "Château Palmer",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Margaux",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - Wine Society",
+   "quantity": 3,
+   "price_paid_bottle": 193.0,
+   "value_bottle": 197.79,
+   "total_paid": 579.0,
+   "total_value": 593.36,
+   "avg_critic_score": 95.8,
+   "my_score": null,
    "critic_scores": {
-    "JR": 90.0,
-    "DR": 96.0
+    "JR": 92.5,
+    "DR": 97.0
    },
-   "begin_consume": 2016,
-   "end_consume": 2037,
-   "appreciation_pct": 2.8,
-   "body": "Light",
-   "tannin": "None",
+   "begin_consume": 2038,
+   "end_consume": 2058,
+   "appreciation_pct": 2.5,
+   "body": "Medium",
+   "tannin": "Medium",
    "pairings": [
-    "fruit desserts",
-    "soft cheese",
-    "spiced cake"
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
    ],
    "decant": {
-    "hours": 0,
-    "label": "No decanting needed — drink straight from the bottle"
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   }
@@ -7845,7 +7825,7 @@
   {
    "label": "£20-40",
    "wines": 26,
-   "bottles": 69
+   "bottles": 68
   },
   {
    "label": "£40-60",
@@ -7879,8 +7859,8 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7401.82,
-   "appreciation_pct": 46.4,
+   "value": 7474.58,
+   "appreciation_pct": 47.8,
    "avg_score": 93.5,
    "countries": [
     "Australia"
@@ -7901,8 +7881,8 @@
    "wines": 3,
    "bottles": 9,
    "paid": 1899.0,
-   "value": 2458.45,
-   "appreciation_pct": 29.5,
+   "value": 2451.57,
+   "appreciation_pct": 29.1,
    "avg_score": 93.4,
    "countries": [
     "Spain"
@@ -7961,8 +7941,8 @@
    "wines": 2,
    "bottles": 10,
    "paid": 844.0,
-   "value": 1414.08,
-   "appreciation_pct": 67.5,
+   "value": 1433.89,
+   "appreciation_pct": 69.9,
    "avg_score": 90.9,
    "countries": [
     "France"
@@ -8107,8 +8087,8 @@
    "wines": 1,
    "bottles": 3,
    "paid": 579.0,
-   "value": 629.88,
-   "appreciation_pct": 8.8,
+   "value": 593.36,
+   "appreciation_pct": 2.5,
    "avg_score": 95.8,
    "countries": [
     "France"
@@ -8211,22 +8191,6 @@
    "wikidata": null
   },
   {
-   "name": "Conti Costanti",
-   "wines": 1,
-   "bottles": 6,
-   "paid": 342.0,
-   "value": 371.76,
-   "appreciation_pct": 8.7,
-   "avg_score": 93.3,
-   "countries": [
-    "Italy"
-   ],
-   "regions": [
-    "Tuscany"
-   ],
-   "wikidata": null
-  },
-  {
    "name": "Château Laroque",
    "wines": 2,
    "bottles": 12,
@@ -8239,6 +8203,22 @@
    ],
    "regions": [
     "Bordeaux"
+   ],
+   "wikidata": null
+  },
+  {
+   "name": "Conti Costanti",
+   "wines": 1,
+   "bottles": 6,
+   "paid": 342.0,
+   "value": 366.7,
+   "appreciation_pct": 7.2,
+   "avg_score": 93.3,
+   "countries": [
+    "Italy"
+   ],
+   "regions": [
+    "Tuscany"
    ],
    "wikidata": null
   },
@@ -8393,8 +8373,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 306.0,
-   "value": 268.11,
-   "appreciation_pct": -12.4,
+   "value": 262.35,
+   "appreciation_pct": -14.3,
    "avg_score": 91.3,
    "countries": [
     "France"
@@ -8417,22 +8397,6 @@
    ],
    "regions": [
     "Douro"
-   ],
-   "wikidata": null
-  },
-  {
-   "name": "Il Poggione (Proprietá Franceschi)",
-   "wines": 1,
-   "bottles": 6,
-   "paid": 156.0,
-   "value": 242.2,
-   "appreciation_pct": 55.3,
-   "avg_score": 91.4,
-   "countries": [
-    "Italy"
-   ],
-   "regions": [
-    "Tuscany"
    ],
    "wikidata": null
   },
@@ -8537,6 +8501,22 @@
     "lon": null,
     "wikipedia_url": "https://en.wikipedia.org/wiki/Te_Mata_Estate"
    }
+  },
+  {
+   "name": "Il Poggione (Proprietá Franceschi)",
+   "wines": 1,
+   "bottles": 5,
+   "paid": 130.0,
+   "value": 201.48,
+   "appreciation_pct": 55.0,
+   "avg_score": 91.4,
+   "countries": [
+    "Italy"
+   ],
+   "regions": [
+    "Tuscany"
+   ],
+   "wikidata": null
   },
   {
    "name": "Massolino",
@@ -9208,8 +9188,8 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7401.82,
-   "appreciation_pct": 46.4,
+   "value": 7474.58,
+   "appreciation_pct": 47.8,
    "avg_score": 93.5,
    "countries": [
     "Australia"
@@ -9230,8 +9210,8 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7401.82,
-   "appreciation_pct": 46.4,
+   "value": 7474.58,
+   "appreciation_pct": 47.8,
    "avg_score": 93.5,
    "countries": [
     "Australia"
@@ -9247,9 +9227,9 @@
     "wikipedia_url": "https://en.wikipedia.org/wiki/Penfolds"
    }
   },
-  "avg_bottle_price_paid": 73.42,
-  "avg_bottle_value_now": 109.01,
-  "avg_cellar_age_years": 17.3,
+  "avg_bottle_price_paid": 73.58,
+  "avg_bottle_value_now": 109.37,
+  "avg_cellar_age_years": 17.4,
   "largest_single_purchase": {
    "date": "2026-03-06",
    "year": 2026,
@@ -9278,7 +9258,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 594
+    "days_held": 595
    },
    {
     "iWine": "4986829",
@@ -9286,7 +9266,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 566
+    "days_held": 567
    },
    {
     "iWine": "4390612",
@@ -9294,7 +9274,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 562
+    "days_held": 563
    },
    {
     "iWine": "4641506",
@@ -9302,7 +9282,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 540
+    "days_held": 541
    },
    {
     "iWine": "4638895",
@@ -9310,7 +9290,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 540
+    "days_held": 541
    },
    {
     "iWine": "4876898",
@@ -9318,7 +9298,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 531
+    "days_held": 532
    },
    {
     "iWine": "4547984",
@@ -9326,7 +9306,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 531
+    "days_held": 532
    },
    {
     "iWine": "3709255",
@@ -9334,7 +9314,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 531
+    "days_held": 532
    },
    {
     "iWine": "5271148",
@@ -9342,7 +9322,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 531
+    "days_held": 532
    },
    {
     "iWine": "4638813",
@@ -9350,16 +9330,16 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 530
+    "days_held": 531
    }
   ],
-  "total_appreciation_pct": 48.5
+  "total_appreciation_pct": 48.6
  },
  "map_countries": [
   {
    "name": "France",
    "bottles": 126,
-   "value": 13687.69,
+   "value": 13665.220000000001,
    "wines": 33,
    "lat": 46.6,
    "lon": 2.2
@@ -9367,15 +9347,15 @@
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7707.35,
+   "value": 7780.110000000001,
    "wines": 8,
    "lat": -33.9,
    "lon": 143.9
   },
   {
    "name": "Italy",
-   "bottles": 60,
-   "value": 4544.52,
+   "bottles": 59,
+   "value": 4498.74,
    "wines": 19,
    "lat": 42.8,
    "lon": 12.6
@@ -9383,7 +9363,7 @@
   {
    "name": "Spain",
    "bottles": 13,
-   "value": 2627.59,
+   "value": 2620.71,
    "wines": 7,
    "lat": 40.3,
    "lon": -3.7
@@ -17047,8 +17027,8 @@
   }
  ],
  "diversification": {
-  "varietal_score": 83.6,
-  "country_score": 74.8,
+  "varietal_score": 83.5,
+  "country_score": 74.7,
   "varietal_label": "Highly diversified",
   "country_label": "Well diversified",
   "palate_gaps": [
@@ -17102,7 +17082,7 @@
    },
    {
     "name": "Tuscan Sangiovese",
-    "bottles": 30,
+    "bottles": 29,
     "wines": 7,
     "covered": true
    },
@@ -17145,7 +17125,7 @@
     "wines": 7
    },
    "low": {
-    "bottles": 277,
+    "bottles": 276,
     "wines": 78
    },
    "unknown": {
@@ -17327,7 +17307,7 @@
    },
    {
     "vintage": 2016,
-    "bottles": 35
+    "bottles": 34
    },
    {
     "vintage": 2017,
@@ -17369,7 +17349,7 @@
   "median_vintage": 2019
  },
  "tasting": {
-  "total_tastings": 511,
+  "total_tastings": 512,
   "avg_personal_rating": 85.4,
   "rating_stdev": 5.3,
   "avg_delta_vs_consensus": -1.5,
@@ -17453,10 +17433,26 @@
    },
    {
     "month": "2026-12",
-    "count": 4
+    "count": 5
    }
   ],
   "recent": [
+   {
+    "iWine": "3124782",
+    "wine": "Il Poggione (Proprietá Franceschi) Brunello di Montalcino",
+    "vintage": "2016",
+    "producer": "Il Poggione (Proprietá Franceschi)",
+    "country": "Italy",
+    "region": "Tuscany",
+    "varietal": "Sangiovese",
+    "color": "Red",
+    "date": "2026-12-25",
+    "month": "2026-12",
+    "rating": 88.0,
+    "community_score": 91.8048780487805,
+    "delta": -3.8,
+    "notes_text": ""
+   },
    {
     "iWine": "4768409",
     "wine": "Hanzell Chardonnay",
@@ -18077,29 +18073,29 @@
     "date": "2026-08-26",
     "month": "2026-08",
     "rating": 88.0,
-    "community_score": 90.7485714285714,
-    "delta": -2.7,
-    "notes_text": ""
-   },
-   {
-    "iWine": "5617937",
-    "wine": "Dobogo Tokaji Mylitta",
-    "vintage": "2023",
-    "producer": "Dobogo",
-    "country": "Hungary",
-    "region": "Tokaji",
-    "varietal": "Furmint",
-    "color": "White",
-    "date": "2026-08-26",
-    "month": "2026-08",
-    "rating": 90.0,
-    "community_score": 90.0,
-    "delta": 0.0,
+    "community_score": 90.7556818181818,
+    "delta": -2.8,
     "notes_text": ""
    }
   ],
   "all": [
    {
+    "iWine": "3124782",
+    "wine": "Il Poggione (Proprietá Franceschi) Brunello di Montalcino",
+    "vintage": "2016",
+    "producer": "Il Poggione (Proprietá Franceschi)",
+    "country": "Italy",
+    "region": "Tuscany",
+    "varietal": "Sangiovese",
+    "color": "Red",
+    "date": "2026-12-25",
+    "month": "2026-12",
+    "rating": 88.0,
+    "community_score": 91.8048780487805,
+    "delta": -3.8,
+    "notes_text": ""
+   },
+   {
     "iWine": "4768409",
     "wine": "Hanzell Chardonnay",
     "vintage": "2021",
@@ -18719,8 +18715,8 @@
     "date": "2026-08-26",
     "month": "2026-08",
     "rating": 88.0,
-    "community_score": 90.7485714285714,
-    "delta": -2.7,
+    "community_score": 90.7556818181818,
+    "delta": -2.8,
     "notes_text": ""
    },
    {
@@ -19247,8 +19243,8 @@
     "date": "2026-07-28",
     "month": "2026-07",
     "rating": 85.0,
-    "community_score": 89.5,
-    "delta": -4.5,
+    "community_score": 89.3333333333333,
+    "delta": -4.3,
     "notes_text": ""
    },
    {
@@ -19391,7 +19387,7 @@
     "date": "2026-07-17",
     "month": "2026-07",
     "rating": 87.0,
-    "community_score": 93.2574257425743,
+    "community_score": 93.2941176470588,
     "delta": -6.3,
     "notes_text": ""
    },
@@ -19855,8 +19851,8 @@
     "date": "2026-05-24",
     "month": "2026-05",
     "rating": 93.0,
-    "community_score": 92.9583333333333,
-    "delta": 0.0,
+    "community_score": 92.88,
+    "delta": 0.1,
     "notes_text": ""
    },
    {
@@ -19903,7 +19899,7 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 90.0,
-    "community_score": 92.1012658227848,
+    "community_score": 92.0617283950617,
     "delta": -2.1,
     "notes_text": ""
    },
@@ -20079,7 +20075,7 @@
     "date": "2026-05-10",
     "month": "2026-05",
     "rating": 93.0,
-    "community_score": 95.4072463768116,
+    "community_score": 95.4081041968162,
     "delta": -2.4,
     "notes_text": ""
    },
@@ -20527,7 +20523,7 @@
     "date": "2026-02-14",
     "month": "2026-02",
     "rating": 91.0,
-    "community_score": 93.0899470899471,
+    "community_score": 93.0947368421053,
     "delta": -2.1,
     "notes_text": ""
    },
@@ -20575,8 +20571,8 @@
     "date": "2026-02-14",
     "month": "2026-02",
     "rating": 85.0,
-    "community_score": 90.3684210526316,
-    "delta": -5.4,
+    "community_score": 90.5,
+    "delta": -5.5,
     "notes_text": ""
    },
    {
@@ -20591,7 +20587,7 @@
     "date": "2026-02-14",
     "month": "2026-02",
     "rating": 85.0,
-    "community_score": 92.1012658227848,
+    "community_score": 92.0617283950617,
     "delta": -7.1,
     "notes_text": ""
    },
@@ -21839,7 +21835,7 @@
     "date": "2025-06-28",
     "month": "2025-06",
     "rating": 92.0,
-    "community_score": 91.9939759036145,
+    "community_score": 91.981981981982,
     "delta": 0.0,
     "notes_text": ""
    },
@@ -25903,8 +25899,8 @@
     "date": "2025-05-31",
     "month": "2025-05",
     "rating": 91.0,
-    "community_score": 92.4512195121951,
-    "delta": -1.5,
+    "community_score": 92.421686746988,
+    "delta": -1.4,
     "notes_text": ""
    },
    {
@@ -26363,7 +26359,7 @@
      "avg_rating": 87.8,
      "tastings": 71,
      "cellar_bottles": 104,
-     "cellar_pct": 35.5,
+     "cellar_pct": 35.6,
      "verdict": "Neutral"
     },
     {
@@ -26411,15 +26407,15 @@
      "avg_rating": 86.9,
      "tastings": 19,
      "cellar_bottles": 6,
-     "cellar_pct": 2.0,
+     "cellar_pct": 2.1,
      "verdict": "Neutral"
     },
     {
      "name": "Sangiovese",
-     "avg_rating": 86.7,
-     "tastings": 17,
-     "cellar_bottles": 30,
-     "cellar_pct": 10.2,
+     "avg_rating": 86.8,
+     "tastings": 18,
+     "cellar_bottles": 29,
+     "cellar_pct": 9.9,
      "verdict": "Neutral"
     },
     {
@@ -26483,7 +26479,7 @@
      "avg_rating": 84.5,
      "tastings": 14,
      "cellar_bottles": 18,
-     "cellar_pct": 6.1,
+     "cellar_pct": 6.2,
      "verdict": "Neutral"
     },
     {
@@ -26619,8 +26615,8 @@
      "avg_rating": 78.7,
      "tastings": 6,
      "cellar_bottles": 6,
-     "cellar_pct": 2.0,
-     "verdict": "Rightly avoided"
+     "cellar_pct": 2.1,
+     "verdict": "Overweight"
     },
     {
      "name": "Montepulciano",
@@ -26661,7 +26657,7 @@
      "avg_rating": 88.3,
      "tastings": 12,
      "cellar_bottles": 6,
-     "cellar_pct": 2.0,
+     "cellar_pct": 2.1,
      "verdict": "Underweight"
     },
     {
@@ -26677,7 +26673,7 @@
      "avg_rating": 86.6,
      "tastings": 170,
      "cellar_bottles": 126,
-     "cellar_pct": 43.0,
+     "cellar_pct": 43.2,
      "verdict": "Neutral"
     },
     {
@@ -26715,9 +26711,9 @@
     {
      "name": "Italy",
      "avg_rating": 84.9,
-     "tastings": 97,
-     "cellar_bottles": 60,
-     "cellar_pct": 20.5,
+     "tastings": 98,
+     "cellar_bottles": 59,
+     "cellar_pct": 20.2,
      "verdict": "Neutral"
     },
     {
@@ -26725,7 +26721,7 @@
      "avg_rating": 84.5,
      "tastings": 14,
      "cellar_bottles": 30,
-     "cellar_pct": 10.2,
+     "cellar_pct": 10.3,
      "verdict": "Neutral"
     },
     {
@@ -26733,7 +26729,7 @@
      "avg_rating": 83.1,
      "tastings": 47,
      "cellar_bottles": 13,
-     "cellar_pct": 4.4,
+     "cellar_pct": 4.5,
      "verdict": "Neutral"
     },
     {
@@ -26791,8 +26787,8 @@
      "avg_rating": 91.0,
      "tastings": 5,
      "cellar_bottles": 6,
-     "cellar_pct": 2.0,
-     "verdict": "Underweight"
+     "cellar_pct": 2.1,
+     "verdict": "Well matched"
     },
     {
      "name": "Oregon",
@@ -26839,7 +26835,7 @@
      "avg_rating": 87.9,
      "tastings": 9,
      "cellar_bottles": 23,
-     "cellar_pct": 7.8,
+     "cellar_pct": 7.9,
      "verdict": "Neutral"
     },
     {
@@ -26863,7 +26859,7 @@
      "avg_rating": 87.5,
      "tastings": 70,
      "cellar_bottles": 91,
-     "cellar_pct": 31.1,
+     "cellar_pct": 31.2,
      "verdict": "Neutral"
     },
     {
@@ -26947,6 +26943,14 @@
      "verdict": "Neutral"
     },
     {
+     "name": "Tuscany",
+     "avg_rating": 86.0,
+     "tastings": 28,
+     "cellar_bottles": 35,
+     "cellar_pct": 12.0,
+     "verdict": "Neutral"
+    },
+    {
      "name": "Trentino-Alto Adige",
      "avg_rating": 86.0,
      "tastings": 14,
@@ -26960,14 +26964,6 @@
      "tastings": 26,
      "cellar_bottles": 8,
      "cellar_pct": 2.7,
-     "verdict": "Neutral"
-    },
-    {
-     "name": "Tuscany",
-     "avg_rating": 85.9,
-     "tastings": 27,
-     "cellar_bottles": 36,
-     "cellar_pct": 12.3,
      "verdict": "Neutral"
     },
     {
@@ -27047,7 +27043,7 @@
      "avg_rating": 84.7,
      "tastings": 11,
      "cellar_bottles": 25,
-     "cellar_pct": 8.5,
+     "cellar_pct": 8.6,
      "verdict": "Neutral"
     },
     {
@@ -27055,7 +27051,7 @@
      "avg_rating": 84.6,
      "tastings": 5,
      "cellar_bottles": 6,
-     "cellar_pct": 2.0,
+     "cellar_pct": 2.1,
      "verdict": "Neutral"
     },
     {
@@ -27159,8 +27155,8 @@
      "avg_rating": 79.3,
      "tastings": 10,
      "cellar_bottles": 6,
-     "cellar_pct": 2.0,
-     "verdict": "Rightly avoided"
+     "cellar_pct": 2.1,
+     "verdict": "Overweight"
     },
     {
      "name": "Castilla-La Mancha",
@@ -27199,9 +27195,9 @@
     {
      "name": "Red",
      "avg_rating": 85.6,
-     "tastings": 355,
-     "cellar_bottles": 258,
-     "cellar_pct": 88.1,
+     "tastings": 356,
+     "cellar_bottles": 257,
+     "cellar_pct": 88.0,
      "verdict": "Neutral"
     },
     {
@@ -27347,7 +27343,7 @@
      "avg_rating": 89.0,
      "tastings": 3,
      "cellar_bottles": 6,
-     "cellar_pct": 2.0,
+     "cellar_pct": 2.1,
      "verdict": "Well matched"
     },
     {
@@ -27707,9 +27703,9 @@
  },
  "consumption": {
   "total_purchased_ever": 700,
-  "total_remaining_ever": 293,
-  "total_consumed_ever": 407,
-  "consumed_pct": 58.1,
+  "total_remaining_ever": 292,
+  "total_consumed_ever": 408,
+  "consumed_pct": 58.3,
   "turnover_series": [
    {
     "year": 2019,
@@ -27749,7 +27745,7 @@
    {
     "year": 2026,
     "cumulative_purchased": 700,
-    "cumulative_remaining": 293
+    "cumulative_remaining": 292
    }
   ]
  },
@@ -27790,24 +27786,24 @@
   {
    "code": "DR",
    "name": "Decanter",
-   "n": 9,
-   "avg_your_score": 90.8,
+   "n": 10,
+   "avg_your_score": 90.5,
    "avg_critic_score": 95.2,
-   "avg_diff": 4.44,
-   "avg_abs_diff": 4.44,
-   "correlation": 0.48,
+   "avg_diff": 4.7,
+   "avg_abs_diff": 4.7,
+   "correlation": 0.46,
    "match_label": "Some alignment with your scores",
    "bias_label": "Scores you higher, on average"
   },
   {
    "code": "JR",
    "name": "Jancis Robinson (normalized from /20)",
-   "n": 10,
-   "avg_your_score": 90.0,
-   "avg_critic_score": 85.8,
-   "avg_diff": -4.25,
-   "avg_abs_diff": 4.25,
-   "correlation": 0.13,
+   "n": 11,
+   "avg_your_score": 89.8,
+   "avg_critic_score": 85.9,
+   "avg_diff": -3.91,
+   "avg_abs_diff": 3.91,
+   "correlation": 0.09,
    "match_label": "Little correlation with your scores",
    "bias_label": "Scores you lower, on average"
   }
