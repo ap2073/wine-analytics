@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T12:49:58.610857+00:00",
+ "generated_at": "2026-12-27T13:00:13.422675+00:00",
  "current_year": 2026,
  "summary": {
   "total_bottles": 292,
   "total_wines": 91,
-  "total_value": 31936.24,
+  "total_value": 31938.53,
   "total_paid": 21485.25,
   "countries": 12,
   "avg_critic_score": 91.1
@@ -13,19 +13,19 @@
   {
    "name": "France",
    "bottles": 126,
-   "value": 13665.220000000001,
+   "value": 13664.16,
    "wines": 33
   },
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7780.110000000001,
+   "value": 7779.790000000001,
    "wines": 8
   },
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4498.74,
+   "value": 4499.81,
    "wines": 19
   },
   {
@@ -37,7 +37,7 @@
   {
    "name": "South Africa",
    "bottles": 30,
-   "value": 1352.48,
+   "value": 1355.08,
    "wines": 12
   },
   {
@@ -87,13 +87,13 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 104,
-   "value": 12558.159999999998,
+   "value": 12557.099999999999,
    "wines": 29
   },
   {
    "name": "Syrah",
    "bottles": 34,
-   "value": 6948.91,
+   "value": 6951.51,
    "wines": 7
   },
   {
@@ -111,7 +111,7 @@
   {
    "name": "Sangiovese",
    "bottles": 29,
-   "value": 1986.32,
+   "value": 1987.3899999999999,
    "wines": 7
   },
   {
@@ -135,7 +135,7 @@
   {
    "name": "Red Blend",
    "bottles": 7,
-   "value": 420.92,
+   "value": 420.6,
    "wines": 3
   },
   {
@@ -209,19 +209,19 @@
   {
    "name": "Bordeaux",
    "bottles": 91,
-   "value": 10958.509999999998,
+   "value": 10957.449999999999,
    "wines": 22
   },
   {
    "name": "South Australia",
    "bottles": 25,
-   "value": 7650.14,
+   "value": 7649.820000000001,
    "wines": 6
   },
   {
    "name": "Tuscany",
    "bottles": 35,
-   "value": 3454.34,
+   "value": 3455.4100000000003,
    "wines": 8
   },
   {
@@ -239,7 +239,7 @@
   {
    "name": "Coastal Region",
    "bottles": 23,
-   "value": 1132.2999999999997,
+   "value": 1138.02,
    "wines": 10
   },
   {
@@ -293,7 +293,7 @@
   {
    "name": "Western Cape",
    "bottles": 7,
-   "value": 220.18,
+   "value": 217.06,
    "wines": 2
   },
   {
@@ -336,7 +336,7 @@
   {
    "name": "Red",
    "bottles": 257,
-   "value": 29978.280000000013
+   "value": 29980.570000000014
   },
   {
    "name": "Orange",
@@ -353,7 +353,7 @@
   {
    "name": "Red",
    "bottles": 251,
-   "value": 29489.860000000015
+   "value": 29492.150000000016
   },
   {
    "name": "Fortified",
@@ -380,7 +380,7 @@
   {
    "name": "Penfolds",
    "bottles": 19,
-   "value": 7474.58,
+   "value": 7474.26,
    "wines": 4
   },
   {
@@ -410,7 +410,7 @@
   {
    "name": "Château Cos d'Estournel",
    "bottles": 6,
-   "value": 1175.89,
+   "value": 1189.65,
    "wines": 1
   },
   {
@@ -422,7 +422,7 @@
   {
    "name": "Château Léoville Barton",
    "bottles": 9,
-   "value": 874.04,
+   "value": 863.49,
    "wines": 2
   },
   {
@@ -472,17 +472,17 @@
   {
    "name": "Cellar",
    "bottles": 67,
-   "value": 7160.04
+   "value": 7159.72
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6535.660000000001
+   "value": 6539.330000000002
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 18240.54
+   "value": 18239.480000000003
   }
  ],
  "drinking_window": {
@@ -1772,9 +1772,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 68.33,
-   "value_bottle": 114.67,
+   "value_bottle": 112.91,
    "total_paid": 409.98,
-   "total_value": 688.02,
+   "total_value": 677.47,
    "avg_critic_score": 93.5,
    "my_score": null,
    "critic_scores": {
@@ -1783,7 +1783,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2047,
-   "appreciation_pct": 67.8,
+   "appreciation_pct": 65.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -1869,11 +1869,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
-    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
-    "title": "Mourvèdre"
-   }
+   "wiki": null
   },
   {
    "iWine": "3984055",
@@ -1970,9 +1966,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 57.0,
-   "value_bottle": 61.12,
+   "value_bottle": 61.72,
    "total_paid": 342.0,
-   "total_value": 366.7,
+   "total_value": 370.33,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -1981,7 +1977,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2040,
-   "appreciation_pct": 7.2,
+   "appreciation_pct": 8.3,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -2444,6 +2440,46 @@
    "wiki": null
   },
   {
+   "iWine": "2628120",
+   "wine": "Château Cos d'Estournel",
+   "vintage": "2016",
+   "producer": "Château Cos d'Estournel",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Saint-Estèphe",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 129.0,
+   "value_bottle": 198.27,
+   "total_paid": 774.0,
+   "total_value": 1189.65,
+   "avg_critic_score": 90.1,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 80.0,
+    "DR": 95.0
+   },
+   "begin_consume": 2027,
+   "end_consume": 2057,
+   "appreciation_pct": 53.7,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
+   },
+   "wiki": null
+  },
+  {
    "iWine": "5749116",
    "wine": "Château Palmer",
    "vintage": "2025",
@@ -2480,46 +2516,6 @@
    "decant": {
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
-   "iWine": "2628120",
-   "wine": "Château Cos d'Estournel",
-   "vintage": "2016",
-   "producer": "Château Cos d'Estournel",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Saint-Estèphe",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 129.0,
-   "value_bottle": 195.98,
-   "total_paid": 774.0,
-   "total_value": 1175.89,
-   "avg_critic_score": 90.1,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 80.0,
-    "DR": 95.0
-   },
-   "begin_consume": 2027,
-   "end_consume": 2057,
-   "appreciation_pct": 51.9,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -3173,7 +3169,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "5743675",
@@ -3210,7 +3210,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "2667924",
@@ -3673,9 +3677,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 129.0,
-   "value_bottle": 195.98,
+   "value_bottle": 198.27,
    "total_paid": 774.0,
-   "total_value": 1175.89,
+   "total_value": 1189.65,
    "avg_critic_score": 90.1,
    "my_score": null,
    "critic_scores": {
@@ -3684,7 +3688,7 @@
    },
    "begin_consume": 2027,
    "end_consume": 2057,
-   "appreciation_pct": 51.9,
+   "appreciation_pct": 53.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -3713,9 +3717,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 57.0,
-   "value_bottle": 61.12,
+   "value_bottle": 61.72,
    "total_paid": 342.0,
-   "total_value": 366.7,
+   "total_value": 370.33,
    "avg_critic_score": 93.3,
    "my_score": null,
    "critic_scores": {
@@ -3724,7 +3728,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2040,
-   "appreciation_pct": 7.2,
+   "appreciation_pct": 8.3,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -3816,7 +3820,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "4386234",
@@ -3955,9 +3963,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 28.33,
-   "value_bottle": 30.9,
+   "value_bottle": 30.38,
    "total_paid": 169.98,
-   "total_value": 185.38,
+   "total_value": 182.26,
    "avg_critic_score": 85.0,
    "my_score": null,
    "critic_scores": {
@@ -3965,7 +3973,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2035,
-   "appreciation_pct": 9.1,
+   "appreciation_pct": 7.2,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -4544,9 +4552,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.0,
-   "value_bottle": 29.05,
+   "value_bottle": 28.34,
    "total_paid": 108.0,
-   "total_value": 174.31,
+   "total_value": 170.04,
    "avg_critic_score": 90.1,
    "my_score": null,
    "critic_scores": {
@@ -4555,7 +4563,7 @@
    },
    "begin_consume": 2025,
    "end_consume": 2041,
-   "appreciation_pct": 61.4,
+   "appreciation_pct": 57.4,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4704,9 +4712,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 68.33,
-   "value_bottle": 114.67,
+   "value_bottle": 112.91,
    "total_paid": 409.98,
-   "total_value": 688.02,
+   "total_value": 677.47,
    "avg_critic_score": 93.5,
    "my_score": null,
    "critic_scores": {
@@ -4715,7 +4723,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2047,
-   "appreciation_pct": 67.8,
+   "appreciation_pct": 65.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5225,9 +5233,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 51.68,
+   "value_bottle": 51.36,
    "total_paid": 0.0,
-   "total_value": 51.68,
+   "total_value": 51.36,
    "avg_critic_score": 92.2,
    "my_score": null,
    "critic_scores": {
@@ -5450,7 +5458,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "874157",
@@ -5547,9 +5559,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 54.0,
-   "value_bottle": 50.14,
+   "value_bottle": 52.05,
    "total_paid": 162.0,
-   "total_value": 150.42,
+   "total_value": 156.14,
    "avg_critic_score": 91.2,
    "my_score": null,
    "critic_scores": {
@@ -5557,7 +5569,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2040,
-   "appreciation_pct": -7.1,
+   "appreciation_pct": -3.6,
    "body": "Full",
    "tannin": "High",
    "pairings": [
@@ -5901,9 +5913,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 48.0,
-   "value_bottle": 56.26,
+   "value_bottle": 55.83,
    "total_paid": 288.0,
-   "total_value": 337.57,
+   "total_value": 335.01,
    "avg_critic_score": 93.0,
    "my_score": null,
    "critic_scores": {
@@ -5912,7 +5924,7 @@
    },
    "begin_consume": 2029,
    "end_consume": 2042,
-   "appreciation_pct": 17.2,
+   "appreciation_pct": 16.3,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -6040,7 +6052,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "5407672",
@@ -6079,7 +6095,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "5764519",
@@ -6193,11 +6213,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
-    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
-    "title": "Mourvèdre"
-   }
+   "wiki": null
   },
   {
    "iWine": "5478726",
@@ -6394,11 +6410,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
-    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
-    "title": "Mourvèdre"
-   }
+   "wiki": null
   },
   {
    "iWine": "3485127",
@@ -6888,9 +6900,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 68.33,
-   "value_bottle": 114.67,
+   "value_bottle": 112.91,
    "total_paid": 409.98,
-   "total_value": 688.02,
+   "total_value": 677.47,
    "avg_critic_score": 93.5,
    "my_score": null,
    "critic_scores": {
@@ -6899,7 +6911,7 @@
    },
    "begin_consume": 2026,
    "end_consume": 2047,
-   "appreciation_pct": 67.8,
+   "appreciation_pct": 65.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6999,46 +7011,6 @@
    }
   },
   {
-   "iWine": "3656215",
-   "wine": "Château Laroque Saint-Émilion Grand Cru",
-   "vintage": "2019",
-   "producer": "Château Laroque",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Libournais",
-   "appellation": "Saint-Émilion Grand Cru",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 18.0,
-   "value_bottle": 29.05,
-   "total_paid": 108.0,
-   "total_value": 174.31,
-   "avg_critic_score": 90.1,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 82.5,
-    "DR": 96.0
-   },
-   "begin_consume": 2025,
-   "end_consume": 2041,
-   "appreciation_pct": 61.4,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "3984055",
    "wine": "Château Les Carmes Haut-Brion",
    "vintage": "2020",
@@ -7115,6 +7087,46 @@
    "decant": {
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "3656215",
+   "wine": "Château Laroque Saint-Émilion Grand Cru",
+   "vintage": "2019",
+   "producer": "Château Laroque",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Libournais",
+   "appellation": "Saint-Émilion Grand Cru",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 18.0,
+   "value_bottle": 28.34,
+   "total_paid": 108.0,
+   "total_value": 170.04,
+   "avg_critic_score": 90.1,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 82.5,
+    "DR": 96.0
+   },
+   "begin_consume": 2025,
+   "end_consume": 2041,
+   "appreciation_pct": 57.4,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   },
@@ -7196,45 +7208,44 @@
    "wiki": null
   },
   {
-   "iWine": "5729968",
-   "wine": "Vanguardist Wines Grenache Rende",
-   "vintage": "2024",
-   "producer": "Vanguardist Wines",
-   "country": "Australia",
-   "region": "South Australia",
-   "subregion": "Fleurieu",
-   "appellation": "McLaren Vale",
+   "iWine": "2628120",
+   "wine": "Château Cos d'Estournel",
+   "vintage": "2016",
+   "producer": "Château Cos d'Estournel",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Saint-Estèphe",
    "color": "Red",
    "style": "Red",
-   "varietal": "Grenache",
-   "location": "Cellar - Wine Society",
-   "quantity": 3,
-   "price_paid_bottle": 20.0,
-   "value_bottle": 30.7,
-   "total_paid": 60.0,
-   "total_value": 92.09,
-   "avg_critic_score": 91.5,
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 129.0,
+   "value_bottle": 198.27,
+   "total_paid": 774.0,
+   "total_value": 1189.65,
+   "avg_critic_score": 90.1,
    "my_score": null,
-   "critic_scores": {},
+   "critic_scores": {
+    "JR": 80.0,
+    "DR": 95.0
+   },
    "begin_consume": 2027,
-   "end_consume": 2036,
-   "appreciation_pct": 53.5,
-   "body": "Medium-full",
+   "end_consume": 2057,
+   "appreciation_pct": 53.7,
+   "body": "Medium",
    "tannin": "Medium",
    "pairings": [
-    "roast lamb",
-    "hearty stew",
-    "spiced/North African dishes"
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Grenache or Garnacha is one of the most widely planted red wine grape varieties in the world. It ripens late, so it needs hot, dry conditions such as those found in Spain, where the grape is believed to have originated. It is also grown on the Italian island of Sardinia, in the Colli Berici hills in the Vicenza province of Veneto in Northern Italy where it is known as Tocai Rosso, the south of France, Australia, and California's Monterey AVA, Paso Robles, Santa Barbara…",
-    "url": "https://en.wikipedia.org/wiki/Grenache",
-    "title": "Grenache"
-   }
+   "wiki": null
   }
  ],
  "top_losers": [
@@ -7349,7 +7360,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "3645986",
@@ -7510,45 +7525,6 @@
    "wiki": null
   },
   {
-   "iWine": "5456365",
-   "wine": "Porseleinberg Swartland",
-   "vintage": "2023",
-   "producer": "Porseleinberg",
-   "country": "South Africa",
-   "region": "Coastal Region",
-   "subregion": "Swartland",
-   "appellation": "Unknown",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Syrah",
-   "location": "Cellar - Wine Society",
-   "quantity": 3,
-   "price_paid_bottle": 54.0,
-   "value_bottle": 50.14,
-   "total_paid": 162.0,
-   "total_value": 150.42,
-   "avg_critic_score": 91.2,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 87.5
-   },
-   "begin_consume": 2028,
-   "end_consume": 2040,
-   "appreciation_pct": -7.1,
-   "body": "Full",
-   "tannin": "High",
-   "pairings": [
-    "peppered steak",
-    "game",
-    "barbecue"
-   ],
-   "decant": {
-    "hours": 1.5,
-    "label": "~1.5–2 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "4657249",
    "wine": "M. Chapoutier Saint-Joseph Les Granits",
    "vintage": "2022",
@@ -7661,6 +7637,45 @@
    "decant": {
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "5456365",
+   "wine": "Porseleinberg Swartland",
+   "vintage": "2023",
+   "producer": "Porseleinberg",
+   "country": "South Africa",
+   "region": "Coastal Region",
+   "subregion": "Swartland",
+   "appellation": "Unknown",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Syrah",
+   "location": "Cellar - Wine Society",
+   "quantity": 3,
+   "price_paid_bottle": 54.0,
+   "value_bottle": 52.05,
+   "total_paid": 162.0,
+   "total_value": 156.14,
+   "avg_critic_score": 91.2,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 87.5
+   },
+   "begin_consume": 2028,
+   "end_consume": 2040,
+   "appreciation_pct": -3.6,
+   "body": "Full",
+   "tannin": "High",
+   "pairings": [
+    "peppered steak",
+    "game",
+    "barbecue"
+   ],
+   "decant": {
+    "hours": 1.5,
+    "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
    "wiki": null
   },
@@ -7859,7 +7874,7 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7474.58,
+   "value": 7474.26,
    "appreciation_pct": 47.8,
    "avg_score": 93.5,
    "countries": [
@@ -7963,8 +7978,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 774.0,
-   "value": 1175.89,
-   "appreciation_pct": 51.9,
+   "value": 1189.65,
+   "appreciation_pct": 53.7,
    "avg_score": 90.1,
    "countries": [
     "France"
@@ -8001,8 +8016,8 @@
    "wines": 2,
    "bottles": 9,
    "paid": 568.98,
-   "value": 874.04,
-   "appreciation_pct": 53.6,
+   "value": 863.49,
+   "appreciation_pct": 51.8,
    "avg_score": 92.8,
    "countries": [
     "France"
@@ -8147,8 +8162,8 @@
    "wines": 2,
    "bottles": 8,
    "paid": 422.0,
-   "value": 487.34,
-   "appreciation_pct": 15.5,
+   "value": 484.78,
+   "appreciation_pct": 14.9,
    "avg_score": 93.1,
    "countries": [
     "Italy"
@@ -8191,34 +8206,34 @@
    "wikidata": null
   },
   {
-   "name": "Château Laroque",
-   "wines": 2,
-   "bottles": 12,
-   "paid": 217.98,
-   "value": 370.19,
-   "appreciation_pct": 69.8,
-   "avg_score": 88.9,
-   "countries": [
-    "France"
-   ],
-   "regions": [
-    "Bordeaux"
-   ],
-   "wikidata": null
-  },
-  {
    "name": "Conti Costanti",
    "wines": 1,
    "bottles": 6,
    "paid": 342.0,
-   "value": 366.7,
-   "appreciation_pct": 7.2,
+   "value": 370.33,
+   "appreciation_pct": 8.3,
    "avg_score": 93.3,
    "countries": [
     "Italy"
    ],
    "regions": [
     "Tuscany"
+   ],
+   "wikidata": null
+  },
+  {
+   "name": "Château Laroque",
+   "wines": 2,
+   "bottles": 12,
+   "paid": 217.98,
+   "value": 365.92,
+   "appreciation_pct": 67.9,
+   "avg_score": 88.9,
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Bordeaux"
    ],
    "wikidata": null
   },
@@ -8469,8 +8484,8 @@
    "wines": 2,
    "bottles": 7,
    "paid": 169.98,
-   "value": 220.18,
-   "appreciation_pct": 29.5,
+   "value": 217.06,
+   "appreciation_pct": 27.7,
    "avg_score": 87.4,
    "countries": [
     "South Africa"
@@ -8603,8 +8618,8 @@
    "wines": 1,
    "bottles": 3,
    "paid": 162.0,
-   "value": 150.42,
-   "appreciation_pct": -7.1,
+   "value": 156.14,
+   "appreciation_pct": -3.6,
    "avg_score": 91.2,
    "countries": [
     "South Africa"
@@ -9188,7 +9203,7 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7474.58,
+   "value": 7474.26,
    "appreciation_pct": 47.8,
    "avg_score": 93.5,
    "countries": [
@@ -9210,7 +9225,7 @@
    "wines": 4,
    "bottles": 19,
    "paid": 5056.02,
-   "value": 7474.58,
+   "value": 7474.26,
    "appreciation_pct": 47.8,
    "avg_score": 93.5,
    "countries": [
@@ -9228,7 +9243,7 @@
    }
   },
   "avg_bottle_price_paid": 73.58,
-  "avg_bottle_value_now": 109.37,
+  "avg_bottle_value_now": 109.38,
   "avg_cellar_age_years": 17.4,
   "largest_single_purchase": {
    "date": "2026-03-06",
@@ -9258,7 +9273,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 595
+    "days_held": 596
    },
    {
     "iWine": "4986829",
@@ -9266,7 +9281,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 567
+    "days_held": 568
    },
    {
     "iWine": "4390612",
@@ -9274,7 +9289,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 563
+    "days_held": 564
    },
    {
     "iWine": "4641506",
@@ -9282,7 +9297,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 541
+    "days_held": 542
    },
    {
     "iWine": "4638895",
@@ -9290,7 +9305,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 541
+    "days_held": 542
    },
    {
     "iWine": "4876898",
@@ -9298,7 +9313,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 532
+    "days_held": 533
    },
    {
     "iWine": "4547984",
@@ -9306,7 +9321,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 532
+    "days_held": 533
    },
    {
     "iWine": "3709255",
@@ -9314,7 +9329,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 532
+    "days_held": 533
    },
    {
     "iWine": "5271148",
@@ -9322,7 +9337,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 532
+    "days_held": 533
    },
    {
     "iWine": "4638813",
@@ -9330,16 +9345,16 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 531
+    "days_held": 532
    }
   ],
-  "total_appreciation_pct": 48.6
+  "total_appreciation_pct": 48.7
  },
  "map_countries": [
   {
    "name": "France",
    "bottles": 126,
-   "value": 13665.220000000001,
+   "value": 13664.16,
    "wines": 33,
    "lat": 46.6,
    "lon": 2.2
@@ -9347,7 +9362,7 @@
   {
    "name": "Australia",
    "bottles": 29,
-   "value": 7780.110000000001,
+   "value": 7779.790000000001,
    "wines": 8,
    "lat": -33.9,
    "lon": 143.9
@@ -9355,7 +9370,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4498.74,
+   "value": 4499.81,
    "wines": 19,
    "lat": 42.8,
    "lon": 12.6
@@ -9371,7 +9386,7 @@
   {
    "name": "South Africa",
    "bottles": 30,
-   "value": 1352.48,
+   "value": 1355.08,
    "wines": 12,
    "lat": -33.9,
    "lon": 20.0
@@ -17349,7 +17364,7 @@
   "median_vintage": 2019
  },
  "tasting": {
-  "total_tastings": 512,
+  "total_tastings": 515,
   "avg_personal_rating": 85.4,
   "rating_stdev": 5.3,
   "avg_delta_vs_consensus": -1.5,
@@ -17433,10 +17448,58 @@
    },
    {
     "month": "2026-12",
-    "count": 5
+    "count": 8
    }
   ],
   "recent": [
+   {
+    "iWine": "5393515",
+    "wine": "Olivier Merlin Mâcon La Roche-Vineuse Vieilles Vignes",
+    "vintage": "2023",
+    "producer": "Olivier Merlin",
+    "country": "France",
+    "region": "Burgundy",
+    "varietal": "Chardonnay",
+    "color": "White",
+    "date": "2026-12-26",
+    "month": "2026-12",
+    "rating": 88.0,
+    "community_score": 88.0,
+    "delta": 0.0,
+    "notes_text": ""
+   },
+   {
+    "iWine": "5529321",
+    "wine": "Au Bon Climat Pinot Noir Santa Barbara County",
+    "vintage": "2024",
+    "producer": "Au Bon Climat",
+    "country": "USA",
+    "region": "California",
+    "varietal": "Pinot Noir",
+    "color": "Red",
+    "date": "2026-12-26",
+    "month": "2026-12",
+    "rating": 90.0,
+    "community_score": 90.1176470588235,
+    "delta": -0.1,
+    "notes_text": ""
+   },
+   {
+    "iWine": "4904435",
+    "wine": "Domaine de la Roche Aigué Auxey-Duresses Rouge",
+    "vintage": "2021",
+    "producer": "Domaine de la Roche Aigué",
+    "country": "France",
+    "region": "Burgundy",
+    "varietal": "Pinot Noir",
+    "color": "Red",
+    "date": "2026-12-26",
+    "month": "2026-12",
+    "rating": 85.0,
+    "community_score": 85.0,
+    "delta": 0.0,
+    "notes_text": ""
+   },
    {
     "iWine": "3124782",
     "wine": "Il Poggione (Proprietá Franceschi) Brunello di Montalcino",
@@ -17577,8 +17640,8 @@
     "date": "2026-11-15",
     "month": "2026-11",
     "rating": 89.0,
-    "community_score": 89.0,
-    "delta": 0.0,
+    "community_score": 91.0,
+    "delta": -2.0,
     "notes_text": ""
    },
    {
@@ -18025,61 +18088,61 @@
     "date": "2026-08-30",
     "month": "2026-08",
     "rating": 94.0,
-    "community_score": 94.9047619047619,
-    "delta": -0.9,
-    "notes_text": ""
-   },
-   {
-    "iWine": "5589137",
-    "wine": "Bread & Butter Chardonnay California",
-    "vintage": "2024",
-    "producer": "Bread & Butter",
-    "country": "USA",
-    "region": "California",
-    "varietal": "Chardonnay",
-    "color": "White",
-    "date": "2026-08-30",
-    "month": "2026-08",
-    "rating": 85.0,
-    "community_score": 84.25,
-    "delta": 0.8,
-    "notes_text": ""
-   },
-   {
-    "iWine": "4647422",
-    "wine": "Ramey Chardonnay Russian River Valley",
-    "vintage": "2021",
-    "producer": "Ramey",
-    "country": "USA",
-    "region": "California",
-    "varietal": "Chardonnay",
-    "color": "White",
-    "date": "2026-08-27",
-    "month": "2026-08",
-    "rating": 88.0,
-    "community_score": 91.825,
-    "delta": -3.8,
-    "notes_text": ""
-   },
-   {
-    "iWine": "38052",
-    "wine": "Sandeman Porto 20 Year Old Tawny",
-    "vintage": "1001",
-    "producer": "Sandeman",
-    "country": "Portugal",
-    "region": "Douro",
-    "varietal": "Port Blend",
-    "color": "Red",
-    "date": "2026-08-26",
-    "month": "2026-08",
-    "rating": 88.0,
-    "community_score": 90.7556818181818,
-    "delta": -2.8,
+    "community_score": 94.8181818181818,
+    "delta": -0.8,
     "notes_text": ""
    }
   ],
   "all": [
    {
+    "iWine": "5393515",
+    "wine": "Olivier Merlin Mâcon La Roche-Vineuse Vieilles Vignes",
+    "vintage": "2023",
+    "producer": "Olivier Merlin",
+    "country": "France",
+    "region": "Burgundy",
+    "varietal": "Chardonnay",
+    "color": "White",
+    "date": "2026-12-26",
+    "month": "2026-12",
+    "rating": 88.0,
+    "community_score": 88.0,
+    "delta": 0.0,
+    "notes_text": ""
+   },
+   {
+    "iWine": "5529321",
+    "wine": "Au Bon Climat Pinot Noir Santa Barbara County",
+    "vintage": "2024",
+    "producer": "Au Bon Climat",
+    "country": "USA",
+    "region": "California",
+    "varietal": "Pinot Noir",
+    "color": "Red",
+    "date": "2026-12-26",
+    "month": "2026-12",
+    "rating": 90.0,
+    "community_score": 90.1176470588235,
+    "delta": -0.1,
+    "notes_text": ""
+   },
+   {
+    "iWine": "4904435",
+    "wine": "Domaine de la Roche Aigué Auxey-Duresses Rouge",
+    "vintage": "2021",
+    "producer": "Domaine de la Roche Aigué",
+    "country": "France",
+    "region": "Burgundy",
+    "varietal": "Pinot Noir",
+    "color": "Red",
+    "date": "2026-12-26",
+    "month": "2026-12",
+    "rating": 85.0,
+    "community_score": 85.0,
+    "delta": 0.0,
+    "notes_text": ""
+   },
+   {
     "iWine": "3124782",
     "wine": "Il Poggione (Proprietá Franceschi) Brunello di Montalcino",
     "vintage": "2016",
@@ -18219,8 +18282,8 @@
     "date": "2026-11-15",
     "month": "2026-11",
     "rating": 89.0,
-    "community_score": 89.0,
-    "delta": 0.0,
+    "community_score": 91.0,
+    "delta": -2.0,
     "notes_text": ""
    },
    {
@@ -18667,8 +18730,8 @@
     "date": "2026-08-30",
     "month": "2026-08",
     "rating": 94.0,
-    "community_score": 94.9047619047619,
-    "delta": -0.9,
+    "community_score": 94.8181818181818,
+    "delta": -0.8,
     "notes_text": ""
    },
    {
@@ -19355,8 +19418,8 @@
     "date": "2026-07-23",
     "month": "2026-07",
     "rating": 84.0,
-    "community_score": 87.5,
-    "delta": -3.5,
+    "community_score": 87.2,
+    "delta": -3.2,
     "notes_text": ""
    },
    {
@@ -19915,7 +19978,7 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 89.0,
-    "community_score": 92.3024691358025,
+    "community_score": 92.319018404908,
     "delta": -3.3,
     "notes_text": ""
    },
@@ -19963,7 +20026,7 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 88.0,
-    "community_score": 92.3024691358025,
+    "community_score": 92.3067484662577,
     "delta": -4.3,
     "notes_text": ""
    },
@@ -24235,7 +24298,7 @@
     "date": "2025-06-01",
     "month": "2025-06",
     "rating": 86.0,
-    "community_score": 92.4074074074074,
+    "community_score": 92.4166666666667,
     "delta": -6.4,
     "notes_text": ""
    },
@@ -25803,8 +25866,8 @@
     "date": "2025-06-01",
     "month": "2025-06",
     "rating": 84.0,
-    "community_score": 84.0,
-    "delta": 0.0,
+    "community_score": 84.5,
+    "delta": -0.5,
     "notes_text": ""
    },
    {
@@ -26381,7 +26444,7 @@
     {
      "name": "Pinot Noir",
      "avg_rating": 87.0,
-     "tastings": 49,
+     "tastings": 51,
      "cellar_bottles": 12,
      "cellar_pct": 4.1,
      "verdict": "Neutral"
@@ -26508,8 +26571,8 @@
     },
     {
      "name": "Chardonnay",
-     "avg_rating": 83.5,
-     "tastings": 30,
+     "avg_rating": 83.7,
+     "tastings": 31,
      "cellar_bottles": 0,
      "cellar_pct": 0,
      "verdict": "Neutral"
@@ -26671,9 +26734,17 @@
     {
      "name": "France",
      "avg_rating": 86.6,
-     "tastings": 170,
+     "tastings": 172,
      "cellar_bottles": 126,
      "cellar_pct": 43.2,
+     "verdict": "Neutral"
+    },
+    {
+     "name": "USA",
+     "avg_rating": 86.5,
+     "tastings": 31,
+     "cellar_bottles": 8,
+     "cellar_pct": 2.7,
      "verdict": "Neutral"
     },
     {
@@ -26682,14 +26753,6 @@
      "tastings": 11,
      "cellar_bottles": 0,
      "cellar_pct": 0,
-     "verdict": "Neutral"
-    },
-    {
-     "name": "USA",
-     "avg_rating": 86.4,
-     "tastings": 30,
-     "cellar_bottles": 8,
-     "cellar_pct": 2.7,
      "verdict": "Neutral"
     },
     {
@@ -26929,7 +26992,7 @@
     {
      "name": "Burgundy",
      "avg_rating": 86.4,
-     "tastings": 22,
+     "tastings": 24,
      "cellar_bottles": 11,
      "cellar_pct": 3.8,
      "verdict": "Neutral"
@@ -26938,6 +27001,14 @@
      "name": "Douro",
      "avg_rating": 86.2,
      "tastings": 12,
+     "cellar_bottles": 8,
+     "cellar_pct": 2.7,
+     "verdict": "Neutral"
+    },
+    {
+     "name": "California",
+     "avg_rating": 86.1,
+     "tastings": 27,
      "cellar_bottles": 8,
      "cellar_pct": 2.7,
      "verdict": "Neutral"
@@ -26956,14 +27027,6 @@
      "tastings": 14,
      "cellar_bottles": 0,
      "cellar_pct": 0,
-     "verdict": "Neutral"
-    },
-    {
-     "name": "California",
-     "avg_rating": 85.9,
-     "tastings": 26,
-     "cellar_bottles": 8,
-     "cellar_pct": 2.7,
      "verdict": "Neutral"
     },
     {
@@ -27195,7 +27258,7 @@
     {
      "name": "Red",
      "avg_rating": 85.6,
-     "tastings": 356,
+     "tastings": 358,
      "cellar_bottles": 257,
      "cellar_pct": 88.0,
      "verdict": "Neutral"
@@ -27203,7 +27266,7 @@
     {
      "name": "White",
      "avg_rating": 85.3,
-     "tastings": 139,
+     "tastings": 140,
      "cellar_bottles": 34,
      "cellar_pct": 11.6,
      "verdict": "Neutral"
@@ -27413,6 +27476,14 @@
     {
      "name": "R. López de Heredia",
      "avg_rating": 88.0,
+     "tastings": 2,
+     "cellar_bottles": 0,
+     "cellar_pct": 0,
+     "verdict": "Neutral"
+    },
+    {
+     "name": "Au Bon Climat",
+     "avg_rating": 87.5,
      "tastings": 2,
      "cellar_bottles": 0,
      "cellar_pct": 0,
