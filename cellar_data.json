@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T14:01:46.505711+00:00",
+ "generated_at": "2026-12-31T14:17:38.288846+00:00",
  "current_year": 2026,
  "summary": {
   "total_bottles": 291,
   "total_wines": 90,
-  "total_value": 31873.19,
+  "total_value": 31905.96,
   "total_paid": 21485.25,
   "countries": 12,
   "avg_critic_score": 91.1
@@ -13,7 +13,7 @@
   {
    "name": "France",
    "bottles": 125,
-   "value": 13670.95,
+   "value": 13703.530000000002,
    "wines": 32
   },
   {
@@ -25,7 +25,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4509.5,
+   "value": 4509.69,
    "wines": 19
   },
   {
@@ -87,7 +87,7 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 104,
-   "value": 12578.619999999997,
+   "value": 12598.589999999998,
    "wines": 29
   },
   {
@@ -147,13 +147,13 @@
   {
    "name": "Corvina",
    "bottles": 6,
-   "value": 391.59,
+   "value": 391.78,
    "wines": 1
   },
   {
    "name": "Champagne Blend",
    "bottles": 3,
-   "value": 360.81,
+   "value": 372.89,
    "wines": 1
   },
   {
@@ -171,7 +171,7 @@
   {
    "name": "Sémillon-Sauvignon Blanc Blend",
    "bottles": 3,
-   "value": 252.5,
+   "value": 251.05,
    "wines": 1
   },
   {
@@ -183,7 +183,7 @@
   {
    "name": "Mourvèdre",
    "bottles": 4,
-   "value": 177.01999999999998,
+   "value": 179.0,
    "wines": 2
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "Bordeaux",
    "bottles": 90,
-   "value": 10875.789999999999,
+   "value": 10894.31,
    "wines": 21
   },
   {
@@ -275,13 +275,13 @@
   {
    "name": "Veneto",
    "bottles": 6,
-   "value": 391.59,
+   "value": 391.78,
    "wines": 1
   },
   {
    "name": "Champagne",
    "bottles": 3,
-   "value": 360.81,
+   "value": 372.89,
    "wines": 1
   },
   {
@@ -317,7 +317,7 @@
   {
    "name": "Provence",
    "bottles": 1,
-   "value": 93.55,
+   "value": 95.53,
    "wines": 1
   },
   {
@@ -331,12 +331,12 @@
   {
    "name": "White",
    "bottles": 33,
-   "value": 1897.78
+   "value": 1908.41
   },
   {
    "name": "Red",
    "bottles": 257,
-   "value": 29968.730000000018
+   "value": 29990.870000000014
   },
   {
    "name": "Orange",
@@ -348,12 +348,12 @@
   {
    "name": "White",
    "bottles": 24,
-   "value": 1183.71
+   "value": 1182.26
   },
   {
    "name": "Red",
    "bottles": 251,
-   "value": 29468.140000000018
+   "value": 29490.280000000013
   },
   {
    "name": "Fortified",
@@ -368,7 +368,7 @@
   {
    "name": "Sparkling",
    "bottles": 3,
-   "value": 360.81
+   "value": 372.89
   },
   {
    "name": "Orange",
@@ -404,7 +404,7 @@
   {
    "name": "Château Pontet-Canet",
    "bottles": 10,
-   "value": 1391.51,
+   "value": 1402.92,
    "wines": 2
   },
   {
@@ -422,7 +422,7 @@
   {
    "name": "Château Troplong Mondot",
    "bottles": 9,
-   "value": 877.6600000000001,
+   "value": 874.82,
    "wines": 2
   },
   {
@@ -440,7 +440,7 @@
   {
    "name": "Château Lynch-Bages",
    "bottles": 4,
-   "value": 701.79,
+   "value": 711.67,
    "wines": 1
   },
   {
@@ -452,7 +452,7 @@
   {
    "name": "Château Palmer",
    "bottles": 3,
-   "value": 593.36,
+   "value": 593.32,
    "wines": 1
   },
   {
@@ -472,17 +472,17 @@
   {
    "name": "Cellar",
    "bottles": 66,
-   "value": 7082.88
+   "value": 7106.339999999999
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6566.300000000001
+   "value": 6578.340000000001
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 18224.010000000002
+   "value": 18221.28
   }
  ],
  "drinking_window": {
@@ -1361,9 +1361,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 193.0,
-   "value_bottle": 197.79,
+   "value_bottle": 197.77,
    "total_paid": 579.0,
-   "total_value": 593.36,
+   "total_value": 593.32,
    "avg_critic_score": 95.8,
    "my_score": null,
    "critic_scores": {
@@ -1481,9 +1481,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 95.0,
-   "value_bottle": 120.27,
+   "value_bottle": 124.3,
    "total_paid": 285.0,
-   "total_value": 360.81,
+   "total_value": 372.89,
    "avg_critic_score": 94.6,
    "my_score": null,
    "critic_scores": {
@@ -1492,7 +1492,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2037,
-   "appreciation_pct": 26.6,
+   "appreciation_pct": 30.8,
    "body": "Light",
    "tannin": "None",
    "pairings": [
@@ -1682,15 +1682,15 @@
    "location": "Cellar",
    "quantity": 6,
    "price_paid_bottle": 75.0,
-   "value_bottle": 65.26,
+   "value_bottle": 65.3,
    "total_paid": 450.0,
-   "total_value": 391.59,
+   "total_value": 391.78,
    "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {},
    "begin_consume": 2027,
    "end_consume": 2036,
-   "appreciation_pct": -13.0,
+   "appreciation_pct": -12.9,
    "body": "Medium-full",
    "tannin": "Medium",
    "pairings": [
@@ -1840,9 +1840,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 93.55,
+   "value_bottle": 95.53,
    "total_paid": 0.0,
-   "total_value": 93.55,
+   "total_value": 95.53,
    "avg_critic_score": 93.5,
    "my_score": null,
    "critic_scores": {},
@@ -1860,7 +1860,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
+    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
+    "title": "Mourvèdre"
+   }
   },
   {
    "iWine": "3984055",
@@ -2409,9 +2413,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 214.5,
+   "value_bottle": 217.35,
    "total_paid": 544.0,
-   "total_value": 857.99,
+   "total_value": 869.4,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -2420,7 +2424,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 57.7,
+   "appreciation_pct": 59.8,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2489,9 +2493,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 193.0,
-   "value_bottle": 197.79,
+   "value_bottle": 197.77,
    "total_paid": 579.0,
-   "total_value": 593.36,
+   "total_value": 593.32,
    "avg_critic_score": 95.8,
    "my_score": null,
    "critic_scores": {
@@ -2529,9 +2533,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 108.0,
-   "value_bottle": 175.45,
+   "value_bottle": 177.92,
    "total_paid": 432.0,
-   "total_value": 701.79,
+   "total_value": 711.67,
    "avg_critic_score": 91.8,
    "my_score": 92.0,
    "critic_scores": {
@@ -2541,7 +2545,7 @@
    },
    "begin_consume": 2021,
    "end_consume": 2047,
-   "appreciation_pct": 62.5,
+   "appreciation_pct": 64.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2689,9 +2693,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 95.0,
-   "value_bottle": 120.27,
+   "value_bottle": 124.3,
    "total_paid": 285.0,
-   "total_value": 360.81,
+   "total_value": 372.89,
    "avg_critic_score": 94.6,
    "my_score": null,
    "critic_scores": {
@@ -2700,7 +2704,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2037,
-   "appreciation_pct": 26.6,
+   "appreciation_pct": 30.8,
    "body": "Light",
    "tannin": "None",
    "pairings": [
@@ -3460,9 +3464,9 @@
    "location": "Cellar - BB&R",
    "quantity": 3,
    "price_paid_bottle": 0.0,
-   "value_bottle": 84.17,
+   "value_bottle": 83.68,
    "total_paid": 0.0,
-   "total_value": 252.5,
+   "total_value": 251.05,
    "avg_critic_score": 92.2,
    "my_score": null,
    "critic_scores": {
@@ -3851,11 +3855,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
-    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
-    "title": "Nebbiolo"
-   }
+   "wiki": null
   },
   {
    "iWine": "5086836",
@@ -4540,9 +4540,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.33,
-   "value_bottle": 33.16,
+   "value_bottle": 33.42,
    "total_paid": 109.98,
-   "total_value": 198.98,
+   "total_value": 200.54,
    "avg_critic_score": 87.7,
    "my_score": null,
    "critic_scores": {
@@ -4551,7 +4551,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2044,
-   "appreciation_pct": 80.9,
+   "appreciation_pct": 82.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4620,9 +4620,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 95.0,
-   "value_bottle": 120.27,
+   "value_bottle": 124.3,
    "total_paid": 285.0,
-   "total_value": 360.81,
+   "total_value": 372.89,
    "avg_critic_score": 94.6,
    "my_score": null,
    "critic_scores": {
@@ -4631,7 +4631,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2037,
-   "appreciation_pct": 26.6,
+   "appreciation_pct": 30.8,
    "body": "Light",
    "tannin": "None",
    "pairings": [
@@ -4780,9 +4780,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 108.0,
-   "value_bottle": 175.45,
+   "value_bottle": 177.92,
    "total_paid": 432.0,
-   "total_value": 701.79,
+   "total_value": 711.67,
    "avg_critic_score": 91.8,
    "my_score": 92.0,
    "critic_scores": {
@@ -4792,7 +4792,7 @@
    },
    "begin_consume": 2021,
    "end_consume": 2047,
-   "appreciation_pct": 62.5,
+   "appreciation_pct": 64.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4885,11 +4885,7 @@
     "hours": 3.0,
     "label": "~3–3.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
-    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
-    "title": "Nebbiolo"
-   }
+   "wiki": null
   },
   {
    "iWine": "5855669",
@@ -5058,9 +5054,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 193.0,
-   "value_bottle": 197.79,
+   "value_bottle": 197.77,
    "total_paid": 579.0,
-   "total_value": 593.36,
+   "total_value": 593.32,
    "avg_critic_score": 95.8,
    "my_score": null,
    "critic_scores": {
@@ -5427,9 +5423,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 214.5,
+   "value_bottle": 217.35,
    "total_paid": 544.0,
-   "total_value": 857.99,
+   "total_value": 869.4,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -5438,7 +5434,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 57.7,
+   "appreciation_pct": 59.8,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5698,15 +5694,15 @@
    "location": "Cellar",
    "quantity": 6,
    "price_paid_bottle": 75.0,
-   "value_bottle": 65.26,
+   "value_bottle": 65.3,
    "total_paid": 450.0,
-   "total_value": 391.59,
+   "total_value": 391.78,
    "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {},
    "begin_consume": 2027,
    "end_consume": 2036,
-   "appreciation_pct": -13.0,
+   "appreciation_pct": -12.9,
    "body": "Medium-full",
    "tannin": "Medium",
    "pairings": [
@@ -6133,9 +6129,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 93.55,
+   "value_bottle": 95.53,
    "total_paid": 0.0,
-   "total_value": 93.55,
+   "total_value": 95.53,
    "avg_critic_score": 93.5,
    "my_score": null,
    "critic_scores": {},
@@ -6153,7 +6149,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
+    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
+    "title": "Mourvèdre"
+   }
   },
   {
    "iWine": "5478726",
@@ -6210,9 +6210,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 105.83,
-   "value_bottle": 103.93,
+   "value_bottle": 103.45,
    "total_paid": 634.98,
-   "total_value": 623.57,
+   "total_value": 620.73,
    "avg_critic_score": 90.0,
    "my_score": null,
    "critic_scores": {
@@ -6220,7 +6220,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2055,
-   "appreciation_pct": -1.8,
+   "appreciation_pct": -2.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6350,7 +6350,11 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
+    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
+    "title": "Mourvèdre"
+   }
   },
   {
    "iWine": "3485127",
@@ -6603,9 +6607,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 18.33,
-   "value_bottle": 33.16,
+   "value_bottle": 33.42,
    "total_paid": 109.98,
-   "total_value": 198.98,
+   "total_value": 200.54,
    "avg_critic_score": 87.7,
    "my_score": null,
    "critic_scores": {
@@ -6614,7 +6618,7 @@
    },
    "begin_consume": 2028,
    "end_consume": 2044,
-   "appreciation_pct": 80.9,
+   "appreciation_pct": 82.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6746,11 +6750,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
-    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
-    "title": "Nebbiolo"
-   }
+   "wiki": null
   },
   {
    "iWine": "5458680",
@@ -6816,6 +6816,47 @@
    "begin_consume": 2026,
    "end_consume": 2047,
    "appreciation_pct": 65.2,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
+   },
+   "wiki": null
+  },
+  {
+   "iWine": "1123088",
+   "wine": "Château Lynch-Bages",
+   "vintage": "2010",
+   "producer": "Château Lynch-Bages",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Pauillac",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar",
+   "quantity": 4,
+   "price_paid_bottle": 108.0,
+   "value_bottle": 177.92,
+   "total_paid": 432.0,
+   "total_value": 711.67,
+   "avg_critic_score": 91.8,
+   "my_score": 92.0,
+   "critic_scores": {
+    "JR": 82.5,
+    "JG": 94.0,
+    "DR": 97.0
+   },
+   "begin_consume": 2021,
+   "end_consume": 2047,
+   "appreciation_pct": 64.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6910,47 +6951,6 @@
    "wiki": null
   },
   {
-   "iWine": "1123088",
-   "wine": "Château Lynch-Bages",
-   "vintage": "2010",
-   "producer": "Château Lynch-Bages",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Pauillac",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar",
-   "quantity": 4,
-   "price_paid_bottle": 108.0,
-   "value_bottle": 175.45,
-   "total_paid": 432.0,
-   "total_value": 701.79,
-   "avg_critic_score": 91.8,
-   "my_score": 92.0,
-   "critic_scores": {
-    "JR": 82.5,
-    "JG": 94.0,
-    "DR": 97.0
-   },
-   "begin_consume": 2021,
-   "end_consume": 2047,
-   "appreciation_pct": 62.5,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "2856200",
    "wine": "Domaine de la Janasse Châteauneuf-du-Pape Cuvée Chaupin",
    "vintage": "2016",
@@ -7035,6 +7035,46 @@
    "wiki": null
   },
   {
+   "iWine": "874157",
+   "wine": "Château Pontet-Canet",
+   "vintage": "2009",
+   "producer": "Château Pontet-Canet",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Médoc",
+   "appellation": "Pauillac",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar",
+   "quantity": 4,
+   "price_paid_bottle": 136.0,
+   "value_bottle": 217.35,
+   "total_paid": 544.0,
+   "total_value": 869.4,
+   "avg_critic_score": 90.5,
+   "my_score": 93.0,
+   "critic_scores": {
+    "JR": 80.0,
+    "DR": 96.0
+   },
+   "begin_consume": 2022,
+   "end_consume": 2054,
+   "appreciation_pct": 59.8,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
+   },
+   "wiki": null
+  },
+  {
    "iWine": "2628120",
    "wine": "Château Cos d'Estournel",
    "vintage": "2016",
@@ -7061,46 +7101,6 @@
    "begin_consume": 2027,
    "end_consume": 2057,
    "appreciation_pct": 57.9,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
-   },
-   "wiki": null
-  },
-  {
-   "iWine": "874157",
-   "wine": "Château Pontet-Canet",
-   "vintage": "2009",
-   "producer": "Château Pontet-Canet",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Médoc",
-   "appellation": "Pauillac",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar",
-   "quantity": 4,
-   "price_paid_bottle": 136.0,
-   "value_bottle": 214.5,
-   "total_paid": 544.0,
-   "total_value": 857.99,
-   "avg_critic_score": 90.5,
-   "my_score": 93.0,
-   "critic_scores": {
-    "JR": 80.0,
-    "DR": 96.0
-   },
-   "begin_consume": 2022,
-   "end_consume": 2054,
-   "appreciation_pct": 57.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7365,15 +7365,15 @@
    "location": "Cellar",
    "quantity": 6,
    "price_paid_bottle": 75.0,
-   "value_bottle": 65.26,
+   "value_bottle": 65.3,
    "total_paid": 450.0,
-   "total_value": 391.59,
+   "total_value": 391.78,
    "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {},
    "begin_consume": 2027,
    "end_consume": 2036,
-   "appreciation_pct": -13.0,
+   "appreciation_pct": -12.9,
    "body": "Medium-full",
    "tannin": "Medium",
    "pairings": [
@@ -7599,9 +7599,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 105.83,
-   "value_bottle": 103.93,
+   "value_bottle": 103.45,
    "total_paid": 634.98,
-   "total_value": 623.57,
+   "total_value": 620.73,
    "avg_critic_score": 90.0,
    "my_score": null,
    "critic_scores": {
@@ -7609,7 +7609,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2055,
-   "appreciation_pct": -1.8,
+   "appreciation_pct": -2.2,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7749,9 +7749,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 193.0,
-   "value_bottle": 197.79,
+   "value_bottle": 197.77,
    "total_paid": 579.0,
-   "total_value": 593.36,
+   "total_value": 593.32,
    "avg_critic_score": 95.8,
    "my_score": null,
    "critic_scores": {
@@ -7900,8 +7900,8 @@
    "wines": 2,
    "bottles": 10,
    "paid": 844.0,
-   "value": 1391.51,
-   "appreciation_pct": 64.9,
+   "value": 1402.92,
+   "appreciation_pct": 66.2,
    "avg_score": 90.9,
    "countries": [
     "France"
@@ -7960,8 +7960,8 @@
    "wines": 2,
    "bottles": 9,
    "paid": 856.98,
-   "value": 877.66,
-   "appreciation_pct": 2.4,
+   "value": 874.82,
+   "appreciation_pct": 2.1,
    "avg_score": 91.2,
    "countries": [
     "France"
@@ -8008,8 +8008,8 @@
    "wines": 1,
    "bottles": 4,
    "paid": 432.0,
-   "value": 701.79,
-   "appreciation_pct": 62.5,
+   "value": 711.67,
+   "appreciation_pct": 64.7,
    "avg_score": 91.8,
    "countries": [
     "France"
@@ -8046,7 +8046,7 @@
    "wines": 1,
    "bottles": 3,
    "paid": 579.0,
-   "value": 593.36,
+   "value": 593.32,
    "appreciation_pct": 2.5,
    "avg_score": 95.8,
    "countries": [
@@ -8138,8 +8138,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 450.0,
-   "value": 391.59,
-   "appreciation_pct": -13.0,
+   "value": 391.78,
+   "appreciation_pct": -12.9,
    "avg_score": 94.2,
    "countries": [
     "Italy"
@@ -8150,34 +8150,34 @@
    "wikidata": null
   },
   {
-   "name": "Château Laroque",
-   "wines": 2,
-   "bottles": 12,
-   "paid": 217.98,
-   "value": 369.02,
-   "appreciation_pct": 69.3,
-   "avg_score": 88.9,
-   "countries": [
-    "France"
-   ],
-   "regions": [
-    "Bordeaux"
-   ],
-   "wikidata": null
-  },
-  {
    "name": "Laurent-Perrier",
    "wines": 1,
    "bottles": 3,
    "paid": 285.0,
-   "value": 360.81,
-   "appreciation_pct": 26.6,
+   "value": 372.89,
+   "appreciation_pct": 30.8,
    "avg_score": 94.6,
    "countries": [
     "France"
    ],
    "regions": [
     "Champagne"
+   ],
+   "wikidata": null
+  },
+  {
+   "name": "Château Laroque",
+   "wines": 2,
+   "bottles": 12,
+   "paid": 217.98,
+   "value": 370.58,
+   "appreciation_pct": 70.0,
+   "avg_score": 88.9,
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Bordeaux"
    ],
    "wikidata": null
   },
@@ -8332,7 +8332,7 @@
    "wines": 1,
    "bottles": 3,
    "paid": 0.0,
-   "value": 252.5,
+   "value": 251.05,
    "appreciation_pct": null,
    "avg_score": 92.2,
    "countries": [
@@ -8626,7 +8626,7 @@
    "wines": 1,
    "bottles": 1,
    "paid": 0.0,
-   "value": 93.55,
+   "value": 95.53,
    "appreciation_pct": null,
    "avg_score": 93.5,
    "countries": [
@@ -9078,9 +9078,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 95.0,
-   "value_bottle": 120.27,
+   "value_bottle": 124.3,
    "total_paid": 285.0,
-   "total_value": 360.81,
+   "total_value": 372.89,
    "avg_critic_score": 94.6,
    "my_score": null,
    "critic_scores": {
@@ -9089,7 +9089,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2037,
-   "appreciation_pct": 26.6,
+   "appreciation_pct": 30.8,
    "body": "Light",
    "tannin": "None",
    "pairings": [
@@ -9187,7 +9187,7 @@
    }
   },
   "avg_bottle_price_paid": 73.83,
-  "avg_bottle_value_now": 109.53,
+  "avg_bottle_value_now": 109.64,
   "avg_cellar_age_years": 17.4,
   "largest_single_purchase": {
    "date": "2026-03-06",
@@ -9217,7 +9217,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 599
+    "days_held": 600
    },
    {
     "iWine": "4986829",
@@ -9225,7 +9225,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 571
+    "days_held": 572
    },
    {
     "iWine": "4390612",
@@ -9233,7 +9233,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 567
+    "days_held": 568
    },
    {
     "iWine": "4641506",
@@ -9241,7 +9241,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 545
+    "days_held": 546
    },
    {
     "iWine": "4638895",
@@ -9249,7 +9249,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 545
+    "days_held": 546
    },
    {
     "iWine": "4876898",
@@ -9257,7 +9257,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 536
+    "days_held": 537
    },
    {
     "iWine": "4547984",
@@ -9265,7 +9265,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 536
+    "days_held": 537
    },
    {
     "iWine": "3709255",
@@ -9273,7 +9273,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 536
+    "days_held": 537
    },
    {
     "iWine": "5271148",
@@ -9281,7 +9281,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 536
+    "days_held": 537
    },
    {
     "iWine": "4638813",
@@ -9289,16 +9289,16 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 535
+    "days_held": 536
    }
   ],
-  "total_appreciation_pct": 48.3
+  "total_appreciation_pct": 48.5
  },
  "map_countries": [
   {
    "name": "France",
    "bottles": 125,
-   "value": 13670.95,
+   "value": 13703.530000000002,
    "wines": 32,
    "lat": 46.6,
    "lon": 2.2
@@ -9314,7 +9314,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4509.5,
+   "value": 4509.69,
    "wines": 19,
    "lat": 42.8,
    "lon": 12.6
@@ -19202,8 +19202,8 @@
     "date": "2026-08-07",
     "month": "2026-08",
     "rating": 86.0,
-    "community_score": 90.0,
-    "delta": -4.0,
+    "community_score": 90.0526315789474,
+    "delta": -4.1,
     "notes_text": ""
    },
    {
@@ -19986,8 +19986,8 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 89.0,
-    "community_score": 89.0,
-    "delta": 0.0,
+    "community_score": 89.0851063829787,
+    "delta": -0.1,
     "notes_text": ""
    },
    {
@@ -20002,7 +20002,7 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 85.0,
-    "community_score": 89.8117647058824,
+    "community_score": 89.8139534883721,
     "delta": -4.8,
     "notes_text": ""
    },
@@ -20034,7 +20034,7 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 84.0,
-    "community_score": 88.36,
+    "community_score": 88.4444444444444,
     "delta": -4.4,
     "notes_text": ""
    },
@@ -20130,7 +20130,7 @@
     "date": "2026-05-10",
     "month": "2026-05",
     "rating": 93.0,
-    "community_score": 95.4147398843931,
+    "community_score": 95.4155844155844,
     "delta": -2.4,
     "notes_text": ""
    },
@@ -20194,7 +20194,7 @@
     "date": "2026-05-03",
     "month": "2026-05",
     "rating": 93.0,
-    "community_score": 93.3938223938224,
+    "community_score": 93.392030848329,
     "delta": -0.4,
     "notes_text": ""
    },
@@ -24290,7 +24290,7 @@
     "date": "2025-06-01",
     "month": "2025-06",
     "rating": 86.0,
-    "community_score": 92.4166666666667,
+    "community_score": 92.4128440366973,
     "delta": -6.4,
     "notes_text": ""
    },
