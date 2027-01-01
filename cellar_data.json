@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T14:17:38.288846+00:00",
- "current_year": 2026,
+ "generated_at": "2027-01-01T14:51:03.169799+00:00",
+ "current_year": 2027,
  "summary": {
   "total_bottles": 291,
   "total_wines": 90,
-  "total_value": 31905.96,
+  "total_value": 31914.22,
   "total_paid": 21485.25,
   "countries": 12,
   "avg_critic_score": 91.1
@@ -13,7 +13,7 @@
   {
    "name": "France",
    "bottles": 125,
-   "value": 13703.530000000002,
+   "value": 13709.080000000002,
    "wines": 32
   },
   {
@@ -43,7 +43,7 @@
   {
    "name": "Portugal",
    "bottles": 9,
-   "value": 618.73,
+   "value": 621.44,
    "wines": 4
   },
   {
@@ -87,7 +87,7 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 104,
-   "value": 12598.589999999998,
+   "value": 12604.14,
    "wines": 29
   },
   {
@@ -129,7 +129,7 @@
   {
    "name": "Port Blend",
    "bottles": 8,
-   "value": 604.5,
+   "value": 607.21,
    "wines": 3
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "Bordeaux",
    "bottles": 90,
-   "value": 10894.31,
+   "value": 10899.86,
    "wines": 21
   },
   {
@@ -251,7 +251,7 @@
   {
    "name": "Douro",
    "bottles": 8,
-   "value": 604.5,
+   "value": 607.21,
    "wines": 3
   },
   {
@@ -336,7 +336,7 @@
   {
    "name": "Red",
    "bottles": 257,
-   "value": 29990.870000000014
+   "value": 29999.130000000016
   },
   {
    "name": "Orange",
@@ -353,12 +353,12 @@
   {
    "name": "Red",
    "bottles": 251,
-   "value": 29490.280000000013
+   "value": 29495.830000000013
   },
   {
    "name": "Fortified",
    "bottles": 6,
-   "value": 500.59000000000003
+   "value": 503.3
   },
   {
    "name": "Dessert / Sweet",
@@ -404,7 +404,7 @@
   {
    "name": "Château Pontet-Canet",
    "bottles": 10,
-   "value": 1402.92,
+   "value": 1395.6100000000001,
    "wines": 2
   },
   {
@@ -422,7 +422,7 @@
   {
    "name": "Château Troplong Mondot",
    "bottles": 9,
-   "value": 874.82,
+   "value": 874.33,
    "wines": 2
   },
   {
@@ -446,7 +446,7 @@
   {
    "name": "Château Les Carmes Haut-Brion",
    "bottles": 6,
-   "value": 690.63,
+   "value": 703.98,
    "wines": 1
   },
   {
@@ -472,17 +472,17 @@
   {
    "name": "Cellar",
    "bottles": 66,
-   "value": 7106.339999999999
+   "value": 7099.03
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6578.340000000001
+   "value": 6581.050000000001
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 18221.28
+   "value": 18234.14
   }
  ],
  "drinking_window": {
@@ -504,6 +504,15 @@
     "quantity": 6,
     "begin": 2026,
     "end": 2045
+   },
+   {
+    "iWine": "2628120",
+    "wine": "Château Cos d'Estournel",
+    "vintage": "2016",
+    "producer": "Château Cos d'Estournel",
+    "quantity": 6,
+    "begin": 2027,
+    "end": 2057
    },
    {
     "iWine": "4386234",
@@ -551,6 +560,15 @@
     "end": 2033
    },
    {
+    "iWine": "3645986",
+    "wine": "Château Lagrange (St. Julien)",
+    "vintage": "2019",
+    "producer": "Château Lagrange (St. Julien)",
+    "quantity": 6,
+    "begin": 2027,
+    "end": 2045
+   },
+   {
     "iWine": "3656215",
     "wine": "Château Laroque Saint-Émilion Grand Cru",
     "vintage": "2019",
@@ -594,6 +612,15 @@
     "quantity": 6,
     "begin": 2025,
     "end": 2051
+   },
+   {
+    "iWine": "5322676",
+    "wine": "Roccolo Grassi Amarone della Valpolicella",
+    "vintage": "2019",
+    "producer": "Roccolo Grassi",
+    "quantity": 6,
+    "begin": 2027,
+    "end": 2036
    },
    {
     "iWine": "3124782",
@@ -695,6 +722,24 @@
     "end": 2037
    },
    {
+    "iWine": "5729968",
+    "wine": "Vanguardist Wines Grenache Rende",
+    "vintage": "2024",
+    "producer": "Vanguardist Wines",
+    "quantity": 3,
+    "begin": 2027,
+    "end": 2036
+   },
+   {
+    "iWine": "5687730",
+    "wine": "Vanguardist Wines Mourvèdre Blewitt Springs",
+    "vintage": "2024",
+    "producer": "Vanguardist Wines",
+    "quantity": 3,
+    "begin": 2027,
+    "end": 2038
+   },
+   {
     "iWine": "3485127",
     "wine": "Bodegas Vega-Sicilia Ribera del Duero Único",
     "vintage": "2010",
@@ -722,6 +767,15 @@
     "end": 2036
    },
    {
+    "iWine": "5552048",
+    "wine": "The Wine Society It Takes A Village",
+    "vintage": "2025",
+    "producer": "The Wine Society",
+    "quantity": 3,
+    "begin": 2027,
+    "end": 2039
+   },
+   {
     "iWine": "2711813",
     "wine": "Othello",
     "vintage": "2016",
@@ -738,6 +792,33 @@
     "quantity": 1,
     "begin": 2024,
     "end": 2027
+   },
+   {
+    "iWine": "5743674",
+    "wine": "Benanti Etna Contrada Monte Serra",
+    "vintage": "2024",
+    "producer": "Benanti",
+    "quantity": 1,
+    "begin": 2027,
+    "end": 2035
+   },
+   {
+    "iWine": "5743675",
+    "wine": "Benanti Etna Rosso Contrada Dafara Galluzzo",
+    "vintage": "2024",
+    "producer": "Benanti",
+    "quantity": 1,
+    "begin": 2027,
+    "end": 2034
+   },
+   {
+    "iWine": "5195384",
+    "wine": "Canalicchio di Sopra Brunello di Montalcino",
+    "vintage": "2020",
+    "producer": "Canalicchio di Sopra",
+    "quantity": 1,
+    "begin": 2027,
+    "end": 2037
    },
    {
     "iWine": "4820684",
@@ -857,6 +938,15 @@
     "end": 2031
    },
    {
+    "iWine": "4390612",
+    "wine": "Penfolds Bin 389",
+    "vintage": "2022",
+    "producer": "Penfolds",
+    "quantity": 1,
+    "begin": 2027,
+    "end": 2042
+   },
+   {
     "iWine": "34095",
     "wine": "Pétrus",
     "vintage": "1996",
@@ -882,6 +972,15 @@
     "quantity": 1,
     "begin": 2025,
     "end": 2040
+   },
+   {
+    "iWine": "5407671",
+    "wine": "Tasca D'Almerita Etna Tenuta Tascante Contrada Rampante",
+    "vintage": "2021",
+    "producer": "Tasca D'Almerita",
+    "quantity": 1,
+    "begin": 2027,
+    "end": 2037
    },
    {
     "iWine": "5407672",
@@ -912,105 +1011,6 @@
    }
   ],
   "drink_soon": [
-   {
-    "iWine": "5743674",
-    "wine": "Benanti Etna Contrada Monte Serra",
-    "vintage": "2024",
-    "producer": "Benanti",
-    "quantity": 1,
-    "begin": 2027,
-    "end": 2035
-   },
-   {
-    "iWine": "5743675",
-    "wine": "Benanti Etna Rosso Contrada Dafara Galluzzo",
-    "vintage": "2024",
-    "producer": "Benanti",
-    "quantity": 1,
-    "begin": 2027,
-    "end": 2034
-   },
-   {
-    "iWine": "5195384",
-    "wine": "Canalicchio di Sopra Brunello di Montalcino",
-    "vintage": "2020",
-    "producer": "Canalicchio di Sopra",
-    "quantity": 1,
-    "begin": 2027,
-    "end": 2037
-   },
-   {
-    "iWine": "2628120",
-    "wine": "Château Cos d'Estournel",
-    "vintage": "2016",
-    "producer": "Château Cos d'Estournel",
-    "quantity": 6,
-    "begin": 2027,
-    "end": 2057
-   },
-   {
-    "iWine": "3645986",
-    "wine": "Château Lagrange (St. Julien)",
-    "vintage": "2019",
-    "producer": "Château Lagrange (St. Julien)",
-    "quantity": 6,
-    "begin": 2027,
-    "end": 2045
-   },
-   {
-    "iWine": "4390612",
-    "wine": "Penfolds Bin 389",
-    "vintage": "2022",
-    "producer": "Penfolds",
-    "quantity": 1,
-    "begin": 2027,
-    "end": 2042
-   },
-   {
-    "iWine": "5322676",
-    "wine": "Roccolo Grassi Amarone della Valpolicella",
-    "vintage": "2019",
-    "producer": "Roccolo Grassi",
-    "quantity": 6,
-    "begin": 2027,
-    "end": 2036
-   },
-   {
-    "iWine": "5407671",
-    "wine": "Tasca D'Almerita Etna Tenuta Tascante Contrada Rampante",
-    "vintage": "2021",
-    "producer": "Tasca D'Almerita",
-    "quantity": 1,
-    "begin": 2027,
-    "end": 2037
-   },
-   {
-    "iWine": "5729968",
-    "wine": "Vanguardist Wines Grenache Rende",
-    "vintage": "2024",
-    "producer": "Vanguardist Wines",
-    "quantity": 3,
-    "begin": 2027,
-    "end": 2036
-   },
-   {
-    "iWine": "5687730",
-    "wine": "Vanguardist Wines Mourvèdre Blewitt Springs",
-    "vintage": "2024",
-    "producer": "Vanguardist Wines",
-    "quantity": 3,
-    "begin": 2027,
-    "end": 2038
-   },
-   {
-    "iWine": "5552048",
-    "wine": "The Wine Society It Takes A Village",
-    "vintage": "2025",
-    "producer": "The Wine Society",
-    "quantity": 3,
-    "begin": 2027,
-    "end": 2039
-   },
    {
     "iWine": "4657249",
     "wine": "M. Chapoutier Saint-Joseph Les Granits",
@@ -1055,9 +1055,7 @@
     "quantity": 3,
     "begin": 2028,
     "end": 2040
-   }
-  ],
-  "hold": [
+   },
    {
     "iWine": "4561939",
     "wine": "Domaine de Bellene Nuits-Saint-Georges 1er Cru Aux Chaignots",
@@ -1102,7 +1100,9 @@
     "quantity": 6,
     "begin": 2029,
     "end": 2042
-   },
+   }
+  ],
+  "hold": [
    {
     "iWine": "3984055",
     "wine": "Château Les Carmes Haut-Brion",
@@ -1227,7 +1227,7 @@
     "producer": "Raats",
     "quantity": 1,
     "begin": 2031,
-    "end": 2043
+    "end": 2042
    },
    {
     "iWine": "5855674",
@@ -1580,8 +1580,8 @@
     "lamb"
    ],
    "decant": {
-    "hours": 2.0,
-    "label": "~2–2.5 hrs (longer if young & tightly wound)"
+    "hours": 0.75,
+    "label": "~45 min — a short splash-decant to open it up"
    },
    "wiki": {
     "summary": "Cabernet Sauvignon is one of the world's most widely recognized red wine grape varieties. It is grown in nearly every major wine producing country among a diverse spectrum of climates from Australia and British Columbia, Canada to Lebanon's Beqaa Valley.",
@@ -1604,9 +1604,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 56.0,
-   "value_bottle": 83.3,
+   "value_bottle": 84.21,
    "total_paid": 168.0,
-   "total_value": 249.91,
+   "total_value": 252.62,
    "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {
@@ -1614,7 +1614,7 @@
    },
    "begin_consume": 2031,
    "end_consume": 2059,
-   "appreciation_pct": 48.7,
+   "appreciation_pct": 50.4,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -1699,8 +1699,8 @@
     "aged cheese"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": {
     "summary": "Corvina is an Italian wine grape variety that is sometimes also referred to as Corvina Veronese or Cruina. The total global wine-growing area in 2010 was 7,495 hectares, all of which is grown in the Veneto region of northeast Italy, except for 19 hectares planted in Argentina. Corvina is used with several other grapes to create the light red regional wines Bardolino and Valpolicella that have a mild fruity flavor with hints of almond. These blends include Corvinone,…",
@@ -1881,9 +1881,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 115.11,
+   "value_bottle": 117.33,
    "total_paid": 430.02,
-   "total_value": 690.63,
+   "total_value": 703.98,
    "avg_critic_score": 93.4,
    "my_score": null,
    "critic_scores": {
@@ -1892,7 +1892,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2053,
-   "appreciation_pct": 60.6,
+   "appreciation_pct": 63.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2065,8 +2065,8 @@
     "grilled poultry"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -2413,9 +2413,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 217.35,
+   "value_bottle": 215.52,
    "total_paid": 544.0,
-   "total_value": 869.4,
+   "total_value": 862.09,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -2424,7 +2424,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 59.8,
+   "appreciation_pct": 58.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -2594,8 +2594,8 @@
     "grilled poultry"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -3013,11 +3013,11 @@
   {
    "name": "Restaurant",
    "total": 91.91,
-   "bottles": 266,
-   "orders": 266
+   "bottles": 267,
+   "orders": 267
   }
  ],
- "total_purchases": 447,
+ "total_purchases": 448,
  "wines": [
   {
    "iWine": "5159319",
@@ -3093,7 +3093,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
+    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
+    "title": "Pinot noir"
+   }
   },
   {
    "iWine": "4561939",
@@ -3132,7 +3136,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
+    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
+    "title": "Pinot noir"
+   }
   },
   {
    "iWine": "5743674",
@@ -3169,7 +3177,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "5743675",
@@ -3206,7 +3218,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "2667924",
@@ -3323,8 +3339,8 @@
     "grilled poultry"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -3363,8 +3379,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -3730,8 +3746,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -3772,7 +3788,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "4386234",
@@ -3808,8 +3828,8 @@
     "lamb"
    ],
    "decant": {
-    "hours": 2.0,
-    "label": "~2–2.5 hrs (longer if young & tightly wound)"
+    "hours": 0.75,
+    "label": "~45 min — a short splash-decant to open it up"
    },
    "wiki": {
     "summary": "Cabernet Sauvignon is one of the world's most widely recognized red wine grape varieties. It is grown in nearly every major wine producing country among a diverse spectrum of climates from Australia and British Columbia, Canada to Lebanon's Beqaa Valley.",
@@ -3855,7 +3875,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
+    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
+    "title": "Nebbiolo"
+   }
   },
   {
    "iWine": "5086836",
@@ -3967,10 +3991,14 @@
     "mushroom dishes"
    ],
    "decant": {
-    "hours": 0.5,
-    "label": "~30 min — a short splash-decant to open it up"
+    "hours": 0.25,
+    "label": "~15 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
+    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
+    "title": "Pinot noir"
+   }
   },
   {
    "iWine": "5855672",
@@ -4024,9 +4052,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 3,
    "price_paid_bottle": 56.0,
-   "value_bottle": 83.3,
+   "value_bottle": 84.21,
    "total_paid": 168.0,
-   "total_value": 249.91,
+   "total_value": 252.62,
    "avg_critic_score": 94.2,
    "my_score": null,
    "critic_scores": {
@@ -4034,7 +4062,7 @@
    },
    "begin_consume": 2031,
    "end_consume": 2059,
-   "appreciation_pct": 48.7,
+   "appreciation_pct": 50.4,
    "body": "Rich",
    "tannin": "Low",
    "pairings": [
@@ -4083,7 +4111,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   },
   {
    "iWine": "4773903",
@@ -4120,7 +4152,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   },
   {
    "iWine": "3124782",
@@ -4364,7 +4400,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   },
   {
    "iWine": "3151572",
@@ -4440,8 +4480,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -4480,8 +4520,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -4520,8 +4560,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -4740,9 +4780,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 71.67,
-   "value_bottle": 115.11,
+   "value_bottle": 117.33,
    "total_paid": 430.02,
-   "total_value": 690.63,
+   "total_value": 703.98,
    "avg_critic_score": 93.4,
    "my_score": null,
    "critic_scores": {
@@ -4751,7 +4791,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2053,
-   "appreciation_pct": 60.6,
+   "appreciation_pct": 63.7,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -4882,10 +4922,14 @@
     "aged hard cheese"
    ],
    "decant": {
-    "hours": 3.0,
-    "label": "~3–3.5 hrs (longer if young & tightly wound)"
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
+    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
+    "title": "Nebbiolo"
+   }
   },
   {
    "iWine": "5855669",
@@ -5020,7 +5064,7 @@
    "value_bottle": 39.52,
    "total_paid": 23.33,
    "total_value": 39.52,
-   "avg_critic_score": 91.4,
+   "avg_critic_score": 91.7,
    "my_score": 90.0,
    "critic_scores": {},
    "begin_consume": 2025,
@@ -5406,7 +5450,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "874157",
@@ -5423,9 +5471,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 217.35,
+   "value_bottle": 215.52,
    "total_paid": 544.0,
-   "total_value": 869.4,
+   "total_value": 862.09,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -5434,7 +5482,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 59.8,
+   "appreciation_pct": 58.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5483,8 +5531,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -5562,7 +5610,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   },
   {
    "iWine": "5386889",
@@ -5625,7 +5677,7 @@
    "my_score": null,
    "critic_scores": {},
    "begin_consume": 2031,
-   "end_consume": 2043,
+   "end_consume": 2042,
    "appreciation_pct": 37.5,
    "body": "Medium",
    "tannin": "Medium",
@@ -5711,8 +5763,8 @@
     "aged cheese"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": {
     "summary": "Corvina is an Italian wine grape variety that is sometimes also referred to as Corvina Veronese or Cruina. The total global wine-growing area in 2010 was 7,495 hectares, all of which is grown in the Veneto region of northeast Italy, except for 19 hectares planted in Argentina. Corvina is used with several other grapes to create the light red regional wines Bardolino and Valpolicella that have a mild fruity flavor with hints of almond. These blends include Corvinone,…",
@@ -5797,8 +5849,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -5917,8 +5969,8 @@
     "grilled poultry"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -5996,7 +6048,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "5407672",
@@ -6035,7 +6091,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "5764519",
@@ -6193,7 +6253,11 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
+    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
+    "title": "Pinot noir"
+   }
   },
   {
    "iWine": "4638895",
@@ -6210,9 +6274,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 105.83,
-   "value_bottle": 103.45,
+   "value_bottle": 103.37,
    "total_paid": 634.98,
-   "total_value": 620.73,
+   "total_value": 620.24,
    "avg_critic_score": 90.0,
    "my_score": null,
    "critic_scores": {
@@ -6220,7 +6284,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2055,
-   "appreciation_pct": -2.2,
+   "appreciation_pct": -2.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -6667,8 +6731,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -6750,7 +6814,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
+    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
+    "title": "Nebbiolo"
+   }
   },
   {
    "iWine": "5458680",
@@ -6770,7 +6838,7 @@
    "value_bottle": 39.52,
    "total_paid": 23.33,
    "total_value": 39.52,
-   "avg_critic_score": 91.4,
+   "avg_critic_score": 91.7,
    "my_score": 90.0,
    "critic_scores": {},
    "begin_consume": 2025,
@@ -6911,6 +6979,46 @@
    "wiki": null
   },
   {
+   "iWine": "3984055",
+   "wine": "Château Les Carmes Haut-Brion",
+   "vintage": "2020",
+   "producer": "Château Les Carmes Haut-Brion",
+   "country": "France",
+   "region": "Bordeaux",
+   "subregion": "Graves",
+   "appellation": "Pessac-Léognan",
+   "color": "Red",
+   "style": "Red",
+   "varietal": "Red Bordeaux Blend",
+   "location": "Cellar - BB&R",
+   "quantity": 6,
+   "price_paid_bottle": 71.67,
+   "value_bottle": 117.33,
+   "total_paid": 430.02,
+   "total_value": 703.98,
+   "avg_critic_score": 93.4,
+   "my_score": null,
+   "critic_scores": {
+    "JR": 85.0,
+    "DR": 100.0
+   },
+   "begin_consume": 2030,
+   "end_consume": 2053,
+   "appreciation_pct": 63.7,
+   "body": "Medium",
+   "tannin": "Medium",
+   "pairings": [
+    "red meat",
+    "hard cheese",
+    "roasted vegetables"
+   ],
+   "decant": {
+    "hours": 1.0,
+    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+   },
+   "wiki": null
+  },
+  {
    "iWine": "2925612",
    "wine": "Paul Jaboulet Aîné Hermitage La Chapelle",
    "vintage": "2016",
@@ -6995,46 +7103,6 @@
    }
   },
   {
-   "iWine": "3984055",
-   "wine": "Château Les Carmes Haut-Brion",
-   "vintage": "2020",
-   "producer": "Château Les Carmes Haut-Brion",
-   "country": "France",
-   "region": "Bordeaux",
-   "subregion": "Graves",
-   "appellation": "Pessac-Léognan",
-   "color": "Red",
-   "style": "Red",
-   "varietal": "Red Bordeaux Blend",
-   "location": "Cellar - BB&R",
-   "quantity": 6,
-   "price_paid_bottle": 71.67,
-   "value_bottle": 115.11,
-   "total_paid": 430.02,
-   "total_value": 690.63,
-   "avg_critic_score": 93.4,
-   "my_score": null,
-   "critic_scores": {
-    "JR": 85.0,
-    "DR": 100.0
-   },
-   "begin_consume": 2030,
-   "end_consume": 2053,
-   "appreciation_pct": 60.6,
-   "body": "Medium",
-   "tannin": "Medium",
-   "pairings": [
-    "red meat",
-    "hard cheese",
-    "roasted vegetables"
-   ],
-   "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
-   },
-   "wiki": null
-  },
-  {
    "iWine": "874157",
    "wine": "Château Pontet-Canet",
    "vintage": "2009",
@@ -7049,9 +7117,9 @@
    "location": "Cellar",
    "quantity": 4,
    "price_paid_bottle": 136.0,
-   "value_bottle": 217.35,
+   "value_bottle": 215.52,
    "total_paid": 544.0,
-   "total_value": 869.4,
+   "total_value": 862.09,
    "avg_critic_score": 90.5,
    "my_score": 93.0,
    "critic_scores": {
@@ -7060,7 +7128,7 @@
    },
    "begin_consume": 2022,
    "end_consume": 2054,
-   "appreciation_pct": 59.8,
+   "appreciation_pct": 58.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7149,8 +7217,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -7308,7 +7376,11 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
+    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
+    "title": "Nerello mascalese"
+   }
   },
   {
    "iWine": "3645986",
@@ -7345,8 +7417,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -7382,8 +7454,8 @@
     "aged cheese"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": {
     "summary": "Corvina is an Italian wine grape variety that is sometimes also referred to as Corvina Veronese or Cruina. The total global wine-growing area in 2010 was 7,495 hectares, all of which is grown in the Veneto region of northeast Italy, except for 19 hectares planted in Argentina. Corvina is used with several other grapes to create the light red regional wines Bardolino and Valpolicella that have a mild fruity flavor with hints of almond. These blends include Corvinone,…",
@@ -7463,8 +7535,8 @@
     "roasted vegetables"
    ],
    "decant": {
-    "hours": 1.0,
-    "label": "~1–1.5 hrs (longer if young & tightly wound)"
+    "hours": 0.5,
+    "label": "~30 min — a short splash-decant to open it up"
    },
    "wiki": null
   },
@@ -7599,9 +7671,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 105.83,
-   "value_bottle": 103.45,
+   "value_bottle": 103.37,
    "total_paid": 634.98,
-   "total_value": 620.73,
+   "total_value": 620.24,
    "avg_critic_score": 90.0,
    "my_score": null,
    "critic_scores": {
@@ -7609,7 +7681,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2055,
-   "appreciation_pct": -2.2,
+   "appreciation_pct": -2.3,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -7658,7 +7730,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   },
   {
    "iWine": "4773903",
@@ -7695,7 +7771,11 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": null
+   "wiki": {
+    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
+    "url": "https://en.wikipedia.org/wiki/Riesling",
+    "title": "Riesling"
+   }
   },
   {
    "iWine": "5552048",
@@ -7900,8 +7980,8 @@
    "wines": 2,
    "bottles": 10,
    "paid": 844.0,
-   "value": 1402.92,
-   "appreciation_pct": 66.2,
+   "value": 1395.61,
+   "appreciation_pct": 65.4,
    "avg_score": 90.9,
    "countries": [
     "France"
@@ -7960,8 +8040,8 @@
    "wines": 2,
    "bottles": 9,
    "paid": 856.98,
-   "value": 874.82,
-   "appreciation_pct": 2.1,
+   "value": 874.33,
+   "appreciation_pct": 2.0,
    "avg_score": 91.2,
    "countries": [
     "France"
@@ -8030,8 +8110,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 430.02,
-   "value": 690.63,
-   "appreciation_pct": 60.6,
+   "value": 703.98,
+   "appreciation_pct": 63.7,
    "avg_score": 93.4,
    "countries": [
     "France"
@@ -8328,6 +8408,22 @@
    "wikidata": null
   },
   {
+   "name": "Graham",
+   "wines": 1,
+   "bottles": 3,
+   "paid": 168.0,
+   "value": 252.62,
+   "appreciation_pct": 50.4,
+   "avg_score": 94.2,
+   "countries": [
+    "Portugal"
+   ],
+   "regions": [
+    "Douro"
+   ],
+   "wikidata": null
+  },
+  {
    "name": "Domaine de Chevalier",
    "wines": 1,
    "bottles": 3,
@@ -8351,22 +8447,6 @@
    "value": 250.68,
    "appreciation_pct": 37.0,
    "avg_score": 96.3,
-   "countries": [
-    "Portugal"
-   ],
-   "regions": [
-    "Douro"
-   ],
-   "wikidata": null
-  },
-  {
-   "name": "Graham",
-   "wines": 1,
-   "bottles": 3,
-   "paid": 168.0,
-   "value": 249.91,
-   "appreciation_pct": 48.8,
-   "avg_score": 94.2,
    "countries": [
     "Portugal"
    ],
@@ -8816,7 +8896,7 @@
    "paid": 23.33,
    "value": 39.52,
    "appreciation_pct": 69.4,
-   "avg_score": 91.4,
+   "avg_score": 91.7,
    "countries": [
     "Spain"
    ],
@@ -9187,8 +9267,8 @@
    }
   },
   "avg_bottle_price_paid": 73.83,
-  "avg_bottle_value_now": 109.64,
-  "avg_cellar_age_years": 17.4,
+  "avg_bottle_value_now": 109.67,
+  "avg_cellar_age_years": 18.4,
   "largest_single_purchase": {
    "date": "2026-03-06",
    "year": 2026,
@@ -9207,9 +9287,9 @@
    "vintage": "2008"
   },
   "first_purchase_date": "2019-12-31",
-  "most_recent_purchase_date": "2026-12-24",
+  "most_recent_purchase_date": "2026-12-31",
   "most_visited_store": "Restaurant",
-  "total_orders": 447,
+  "total_orders": 448,
   "longest_held": [
    {
     "iWine": "4386234",
@@ -9217,7 +9297,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 600
+    "days_held": 601
    },
    {
     "iWine": "4986829",
@@ -9225,7 +9305,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 572
+    "days_held": 573
    },
    {
     "iWine": "4390612",
@@ -9233,7 +9313,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 568
+    "days_held": 569
    },
    {
     "iWine": "4641506",
@@ -9241,7 +9321,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 546
+    "days_held": 547
    },
    {
     "iWine": "4638895",
@@ -9249,7 +9329,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 546
+    "days_held": 547
    },
    {
     "iWine": "4876898",
@@ -9257,7 +9337,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 537
+    "days_held": 538
    },
    {
     "iWine": "4547984",
@@ -9265,7 +9345,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 537
+    "days_held": 538
    },
    {
     "iWine": "3709255",
@@ -9273,7 +9353,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 537
+    "days_held": 538
    },
    {
     "iWine": "5271148",
@@ -9281,7 +9361,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 537
+    "days_held": 538
    },
    {
     "iWine": "4638813",
@@ -9289,7 +9369,7 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 536
+    "days_held": 537
    }
   ],
   "total_appreciation_pct": 48.5
@@ -9298,7 +9378,7 @@
   {
    "name": "France",
    "bottles": 125,
-   "value": 13703.530000000002,
+   "value": 13709.080000000002,
    "wines": 32,
    "lat": 46.6,
    "lon": 2.2
@@ -9338,7 +9418,7 @@
   {
    "name": "Portugal",
    "bottles": 9,
-   "value": 618.73,
+   "value": 621.44,
    "wines": 4,
    "lat": 39.6,
    "lon": -8.0
@@ -9385,6 +9465,23 @@
   }
  ],
  "purchases": [
+  {
+   "date": "2026-12-31",
+   "year": 2026,
+   "month": "2026-12",
+   "store": "Restaurant",
+   "wine": "Clos des Papes Châteauneuf-du-Pape",
+   "producer": "Clos des Papes",
+   "country": "France",
+   "region": "Rhône",
+   "quantity": 1,
+   "price_bottle": 0.0,
+   "total": 0.0,
+   "color": "Red",
+   "varietal": "Red Rhone Blend",
+   "iWine": "2295062",
+   "vintage": "2015"
+  },
   {
    "date": "2026-12-24",
    "year": 2026,
@@ -17068,24 +17165,24 @@
   "covered_count": 8
  },
  "maturity_pressure": {
-  "score": 2.4,
+  "score": 4.1,
   "label": "Minimal pressure — cellar has plenty of runway",
   "buckets": {
    "critical": {
-    "bottles": 2,
-    "wines": 2
+    "bottles": 4,
+    "wines": 3
    },
    "high": {
-    "bottles": 5,
-    "wines": 4
+    "bottles": 8,
+    "wines": 6
    },
    "moderate": {
-    "bottles": 9,
-    "wines": 7
+    "bottles": 13,
+    "wines": 8
    },
    "low": {
-    "bottles": 275,
-    "wines": 77
+    "bottles": 266,
+    "wines": 73
    },
    "unknown": {
     "bottles": 0,
@@ -17099,7 +17196,7 @@
     "vintage": "2023",
     "quantity": 1,
     "end_consume": 2027,
-    "years_left": 1,
+    "years_left": 0,
     "tier": "critical"
    },
    {
@@ -17108,7 +17205,7 @@
     "vintage": "2014",
     "quantity": 1,
     "end_consume": 2027,
-    "years_left": 1,
+    "years_left": 0,
     "tier": "critical"
    },
    {
@@ -17117,8 +17214,8 @@
     "vintage": "2016",
     "quantity": 2,
     "end_consume": 2028,
-    "years_left": 2,
-    "tier": "high"
+    "years_left": 1,
+    "tier": "critical"
    },
    {
     "iWine": "5559975",
@@ -17126,7 +17223,7 @@
     "vintage": "2024",
     "quantity": 1,
     "end_consume": 2029,
-    "years_left": 3,
+    "years_left": 2,
     "tier": "high"
    },
    {
@@ -17135,7 +17232,7 @@
     "vintage": "2022",
     "quantity": 1,
     "end_consume": 2029,
-    "years_left": 3,
+    "years_left": 2,
     "tier": "high"
    },
    {
@@ -17144,7 +17241,7 @@
     "vintage": "2017",
     "quantity": 1,
     "end_consume": 2029,
-    "years_left": 3,
+    "years_left": 2,
     "tier": "high"
    },
    {
@@ -17153,8 +17250,8 @@
     "vintage": "2021",
     "quantity": 3,
     "end_consume": 2030,
-    "years_left": 4,
-    "tier": "moderate"
+    "years_left": 3,
+    "tier": "high"
    },
    {
     "iWine": "5306526",
@@ -17162,8 +17259,8 @@
     "vintage": "2022",
     "quantity": 1,
     "end_consume": 2030,
-    "years_left": 4,
-    "tier": "moderate"
+    "years_left": 3,
+    "tier": "high"
    },
    {
     "iWine": "5277771",
@@ -17171,8 +17268,8 @@
     "vintage": "2023",
     "quantity": 1,
     "end_consume": 2030,
-    "years_left": 4,
-    "tier": "moderate"
+    "years_left": 3,
+    "tier": "high"
    },
    {
     "iWine": "4820684",
@@ -17180,7 +17277,7 @@
     "vintage": "2021",
     "quantity": 1,
     "end_consume": 2031,
-    "years_left": 5,
+    "years_left": 4,
     "tier": "moderate"
    },
    {
@@ -17189,7 +17286,7 @@
     "vintage": "2015",
     "quantity": 1,
     "end_consume": 2031,
-    "years_left": 5,
+    "years_left": 4,
     "tier": "moderate"
    },
    {
@@ -17198,7 +17295,7 @@
     "vintage": "2023",
     "quantity": 1,
     "end_consume": 2032,
-    "years_left": 6,
+    "years_left": 5,
     "tier": "moderate"
    },
    {
@@ -17207,7 +17304,7 @@
     "vintage": "2014",
     "quantity": 1,
     "end_consume": 2032,
-    "years_left": 6,
+    "years_left": 5,
     "tier": "moderate"
    },
    {
@@ -17216,8 +17313,8 @@
     "vintage": "2022",
     "quantity": 6,
     "end_consume": 2033,
-    "years_left": 7,
-    "tier": "low"
+    "years_left": 6,
+    "tier": "moderate"
    },
    {
     "iWine": "5700916",
@@ -17225,8 +17322,8 @@
     "vintage": "2021",
     "quantity": 1,
     "end_consume": 2033,
-    "years_left": 7,
-    "tier": "low"
+    "years_left": 6,
+    "tier": "moderate"
    }
   ]
  },
@@ -17308,7 +17405,7 @@
   "median_vintage": 2019
  },
  "tasting": {
-  "total_tastings": 518,
+  "total_tastings": 519,
   "avg_personal_rating": 85.5,
   "rating_stdev": 5.3,
   "avg_delta_vs_consensus": -1.5,
@@ -17392,10 +17489,26 @@
    },
    {
     "month": "2026-12",
-    "count": 11
+    "count": 12
    }
   ],
   "recent": [
+   {
+    "iWine": "2295062",
+    "wine": "Clos des Papes Châteauneuf-du-Pape",
+    "vintage": "2015",
+    "producer": "Clos des Papes",
+    "country": "France",
+    "region": "Rhône",
+    "varietal": "Red Rhone Blend",
+    "color": "Red",
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "rating": 90.0,
+    "community_score": 94.3451327433628,
+    "delta": -4.3,
+    "notes_text": ""
+   },
    {
     "iWine": "4568875",
     "wine": "Urlar Pinot Noir",
@@ -17824,8 +17937,8 @@
     "date": "2026-10-23",
     "month": "2026-10",
     "rating": 91.0,
-    "community_score": 92.9285714285714,
-    "delta": -1.9,
+    "community_score": 93.0,
+    "delta": -2.0,
     "notes_text": ""
    },
    {
@@ -18019,25 +18132,25 @@
     "community_score": 92.8181818181818,
     "delta": -3.8,
     "notes_text": ""
-   },
-   {
-    "iWine": "2856200",
-    "wine": "Domaine de la Janasse Châteauneuf-du-Pape Cuvée Chaupin",
-    "vintage": "2016",
-    "producer": "Domaine de la Janasse",
-    "country": "France",
-    "region": "Rhône",
-    "varietal": "Grenache",
-    "color": "Red",
-    "date": "2026-09-06",
-    "month": "2026-09",
-    "rating": 94.0,
-    "community_score": 92.3055555555556,
-    "delta": 1.7,
-    "notes_text": ""
    }
   ],
   "all": [
+   {
+    "iWine": "2295062",
+    "wine": "Clos des Papes Châteauneuf-du-Pape",
+    "vintage": "2015",
+    "producer": "Clos des Papes",
+    "country": "France",
+    "region": "Rhône",
+    "varietal": "Red Rhone Blend",
+    "color": "Red",
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "rating": 90.0,
+    "community_score": 94.3451327433628,
+    "delta": -4.3,
+    "notes_text": ""
+   },
    {
     "iWine": "4568875",
     "wine": "Urlar Pinot Noir",
@@ -18466,8 +18579,8 @@
     "date": "2026-10-23",
     "month": "2026-10",
     "rating": 91.0,
-    "community_score": 92.9285714285714,
-    "delta": -1.9,
+    "community_score": 93.0,
+    "delta": -2.0,
     "notes_text": ""
    },
    {
@@ -19442,7 +19555,7 @@
     "date": "2026-07-17",
     "month": "2026-07",
     "rating": 87.0,
-    "community_score": 93.2941176470588,
+    "community_score": 93.2912621359223,
     "delta": -6.3,
     "notes_text": ""
    },
@@ -20130,7 +20243,7 @@
     "date": "2026-05-10",
     "month": "2026-05",
     "rating": 93.0,
-    "community_score": 95.4155844155844,
+    "community_score": 95.4121037463977,
     "delta": -2.4,
     "notes_text": ""
    },
@@ -20226,8 +20339,8 @@
     "date": "2026-04-28",
     "month": "2026-04",
     "rating": 90.0,
-    "community_score": 91.4375,
-    "delta": -1.4,
+    "community_score": 91.6666666666667,
+    "delta": -1.7,
     "notes_text": ""
    },
    {
@@ -20578,7 +20691,7 @@
     "date": "2026-02-14",
     "month": "2026-02",
     "rating": 91.0,
-    "community_score": 93.0947368421053,
+    "community_score": 93.0732984293194,
     "delta": -2.1,
     "notes_text": ""
    },
@@ -25986,8 +26099,8 @@
     "date": "2025-05-30",
     "month": "2025-05",
     "rating": 95.0,
-    "community_score": 94.1455696202532,
-    "delta": 0.9,
+    "community_score": 94.1635220125786,
+    "delta": 0.8,
     "notes_text": ""
    },
    {
@@ -26475,8 +26588,8 @@
     },
     {
      "name": "Red Rhone Blend",
-     "avg_rating": 86.4,
-     "tastings": 16,
+     "avg_rating": 86.6,
+     "tastings": 17,
      "cellar_bottles": 0,
      "cellar_pct": 0,
      "verdict": "Neutral"
@@ -26725,8 +26838,8 @@
     },
     {
      "name": "France",
-     "avg_rating": 86.6,
-     "tastings": 174,
+     "avg_rating": 86.7,
+     "tastings": 175,
      "cellar_bottles": 125,
      "cellar_pct": 43.0,
      "verdict": "Neutral"
@@ -26880,7 +26993,7 @@
     {
      "name": "Rhône",
      "avg_rating": 88.3,
-     "tastings": 34,
+     "tastings": 35,
      "cellar_bottles": 16,
      "cellar_pct": 5.5,
      "verdict": "Well matched"
@@ -27250,7 +27363,7 @@
     {
      "name": "Red",
      "avg_rating": 85.6,
-     "tastings": 359,
+     "tastings": 360,
      "cellar_bottles": 257,
      "cellar_pct": 88.3,
      "verdict": "Neutral"
@@ -27436,6 +27549,14 @@
     {
      "name": "Andreas Bender",
      "avg_rating": 89.0,
+     "tastings": 2,
+     "cellar_bottles": 0,
+     "cellar_pct": 0,
+     "verdict": "Underweight"
+    },
+    {
+     "name": "Clos des Papes",
+     "avg_rating": 88.5,
      "tastings": 2,
      "cellar_bottles": 0,
      "cellar_pct": 0,
@@ -27765,10 +27886,10 @@
   }
  },
  "consumption": {
-  "total_purchased_ever": 700,
+  "total_purchased_ever": 701,
   "total_remaining_ever": 291,
-  "total_consumed_ever": 409,
-  "consumed_pct": 58.4,
+  "total_consumed_ever": 410,
+  "consumed_pct": 58.5,
   "turnover_series": [
    {
     "year": 2019,
@@ -27807,7 +27928,7 @@
    },
    {
     "year": 2026,
-    "cumulative_purchased": 700,
+    "cumulative_purchased": 701,
     "cumulative_remaining": 291
    }
   ]
