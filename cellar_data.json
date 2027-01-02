@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T14:51:03.169799+00:00",
+ "generated_at": "2027-01-02T13:28:47.624906+00:00",
  "current_year": 2027,
  "summary": {
   "total_bottles": 291,
   "total_wines": 90,
-  "total_value": 31914.22,
+  "total_value": 31922.04,
   "total_paid": 21485.25,
   "countries": 12,
   "avg_critic_score": 91.1
@@ -25,7 +25,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4509.69,
+   "value": 4516.84,
    "wines": 19
   },
   {
@@ -67,7 +67,7 @@
   {
    "name": "Hungary",
    "bottles": 1,
-   "value": 39.67,
+   "value": 40.34,
    "wines": 1
   },
   {
@@ -87,7 +87,7 @@
   {
    "name": "Red Bordeaux Blend",
    "bottles": 104,
-   "value": 12604.14,
+   "value": 12610.199999999999,
    "wines": 29
   },
   {
@@ -111,7 +111,7 @@
   {
    "name": "Sangiovese",
    "bottles": 29,
-   "value": 1972.11,
+   "value": 1973.1999999999998,
    "wines": 7
   },
   {
@@ -201,7 +201,7 @@
   {
    "name": "Furmint",
    "bottles": 2,
-   "value": 46.35,
+   "value": 47.02,
    "wines": 2
   }
  ],
@@ -221,7 +221,7 @@
   {
    "name": "Tuscany",
    "bottles": 35,
-   "value": 3461.26,
+   "value": 3468.4100000000003,
    "wines": 8
   },
   {
@@ -331,12 +331,12 @@
   {
    "name": "White",
    "bottles": 33,
-   "value": 1908.41
+   "value": 1909.08
   },
   {
    "name": "Red",
    "bottles": 257,
-   "value": 29999.130000000016
+   "value": 30006.280000000013
   },
   {
    "name": "Orange",
@@ -353,7 +353,7 @@
   {
    "name": "Red",
    "bottles": 251,
-   "value": 29495.830000000013
+   "value": 29502.98000000001
   },
   {
    "name": "Fortified",
@@ -363,7 +363,7 @@
   {
    "name": "Dessert / Sweet",
    "bottles": 6,
-   "value": 353.26
+   "value": 353.92999999999995
   },
   {
    "name": "Sparkling",
@@ -398,7 +398,7 @@
   {
    "name": "Tenuta San Guido",
    "bottles": 6,
-   "value": 1489.15,
+   "value": 1495.21,
    "wines": 1
   },
   {
@@ -416,7 +416,7 @@
   {
    "name": "Canalicchio di Sopra",
    "bottles": 10,
-   "value": 929.99,
+   "value": 931.0799999999999,
    "wines": 3
   },
   {
@@ -472,17 +472,17 @@
   {
    "name": "Cellar",
    "bottles": 66,
-   "value": 7099.03
+   "value": 7099.7
   },
   {
    "name": "Cellar - Wine Society",
    "bottles": 111,
-   "value": 6581.050000000001
+   "value": 6582.14
   },
   {
    "name": "Cellar - BB&R",
    "bottles": 114,
-   "value": 18234.14
+   "value": 18240.2
   }
  ],
  "drinking_window": {
@@ -1723,9 +1723,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 248.19,
+   "value_bottle": 249.2,
    "total_paid": 1164.0,
-   "total_value": 1489.15,
+   "total_value": 1495.21,
    "avg_critic_score": 93.9,
    "my_score": null,
    "critic_scores": {
@@ -1734,7 +1734,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 27.9,
+   "appreciation_pct": 28.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -1860,11 +1860,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
-    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
-    "title": "Mourvèdre"
-   }
+   "wiki": null
   },
   {
    "iWine": "3984055",
@@ -2373,9 +2369,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 248.19,
+   "value_bottle": 249.2,
    "total_paid": 1164.0,
-   "total_value": 1489.15,
+   "total_value": 1495.21,
    "avg_critic_score": 93.9,
    "my_score": null,
    "critic_scores": {
@@ -2384,7 +2380,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 27.9,
+   "appreciation_pct": 28.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -3093,11 +3089,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
-    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
-    "title": "Pinot noir"
-   }
+   "wiki": null
   },
   {
    "iWine": "4561939",
@@ -3136,11 +3128,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
-    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
-    "title": "Pinot noir"
-   }
+   "wiki": null
   },
   {
    "iWine": "5743674",
@@ -3177,11 +3165,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
-    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
-    "title": "Nerello mascalese"
-   }
+   "wiki": null
   },
   {
    "iWine": "5743675",
@@ -3218,11 +3202,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
-    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
-    "title": "Nerello mascalese"
-   }
+   "wiki": null
   },
   {
    "iWine": "2667924",
@@ -3239,9 +3219,9 @@
    "location": "Cellar - Wine Society",
    "quantity": 6,
    "price_paid_bottle": 57.0,
-   "value_bottle": 60.86,
+   "value_bottle": 61.04,
    "total_paid": 342.0,
-   "total_value": 365.16,
+   "total_value": 366.25,
    "avg_critic_score": 92.4,
    "my_score": null,
    "critic_scores": {
@@ -3250,7 +3230,7 @@
    },
    "begin_consume": 2024,
    "end_consume": 2038,
-   "appreciation_pct": 6.8,
+   "appreciation_pct": 7.1,
    "body": "Medium",
    "tannin": "Medium-high",
    "pairings": [
@@ -3788,11 +3768,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
-    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
-    "title": "Nerello mascalese"
-   }
+   "wiki": null
   },
   {
    "iWine": "4386234",
@@ -3875,11 +3851,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
-    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
-    "title": "Nebbiolo"
-   }
+   "wiki": null
   },
   {
    "iWine": "5086836",
@@ -3994,11 +3966,7 @@
     "hours": 0.25,
     "label": "~15 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
-    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
-    "title": "Pinot noir"
-   }
+   "wiki": null
   },
   {
    "iWine": "5855672",
@@ -4111,11 +4079,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "4773903",
@@ -4152,11 +4116,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "3124782",
@@ -4400,11 +4360,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "3151572",
@@ -4925,11 +4881,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
-    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
-    "title": "Nebbiolo"
-   }
+   "wiki": null
   },
   {
    "iWine": "5855669",
@@ -5450,11 +5402,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
-    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
-    "title": "Nerello mascalese"
-   }
+   "wiki": null
   },
   {
    "iWine": "874157",
@@ -5610,11 +5558,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "5386889",
@@ -5787,9 +5731,9 @@
    "location": "Cellar",
    "quantity": 1,
    "price_paid_bottle": 0.0,
-   "value_bottle": 39.67,
+   "value_bottle": 40.34,
    "total_paid": 0.0,
-   "total_value": 39.67,
+   "total_value": 40.34,
    "avg_critic_score": 92.0,
    "my_score": 92.0,
    "critic_scores": {
@@ -5869,9 +5813,9 @@
    "location": "Cellar - BB&R",
    "quantity": 6,
    "price_paid_bottle": 194.0,
-   "value_bottle": 248.19,
+   "value_bottle": 249.2,
    "total_paid": 1164.0,
-   "total_value": 1489.15,
+   "total_value": 1495.21,
    "avg_critic_score": 93.9,
    "my_score": null,
    "critic_scores": {
@@ -5880,7 +5824,7 @@
    },
    "begin_consume": 2030,
    "end_consume": 2052,
-   "appreciation_pct": 27.9,
+   "appreciation_pct": 28.5,
    "body": "Medium",
    "tannin": "Medium",
    "pairings": [
@@ -5912,7 +5856,7 @@
    "value_bottle": 55.93,
    "total_paid": 288.0,
    "total_value": 335.55,
-   "avg_critic_score": 93.0,
+   "avg_critic_score": 92.8,
    "my_score": null,
    "critic_scores": {
     "JR": 90.0,
@@ -6048,11 +5992,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
-    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
-    "title": "Nerello mascalese"
-   }
+   "wiki": null
   },
   {
    "iWine": "5407672",
@@ -6091,11 +6031,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
-    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
-    "title": "Nerello mascalese"
-   }
+   "wiki": null
   },
   {
    "iWine": "5764519",
@@ -6209,11 +6145,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
-    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
-    "title": "Mourvèdre"
-   }
+   "wiki": null
   },
   {
    "iWine": "5478726",
@@ -6253,11 +6185,7 @@
     "hours": 0.5,
     "label": "~30 min — a short splash-decant to open it up"
    },
-   "wiki": {
-    "summary": "Pinot noir, also known as Pinot nero, and Spätburgunder is a red-wine grape variety of the species Vitis vinifera. The name also refers to wines created predominantly from Pinot noir grapes. The name is derived from the French words for pine and black. The word pine alludes to the grape variety having tightly clustered, pinecone-shaped bunches of fruit.",
-    "url": "https://en.wikipedia.org/wiki/Pinot_noir",
-    "title": "Pinot noir"
-   }
+   "wiki": null
   },
   {
    "iWine": "4638895",
@@ -6414,11 +6342,7 @@
     "hours": 1.5,
     "label": "~1.5–2 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Mourvèdre is a red wine grape variety grown in many regions around the world. It is found in the Rhône and Provence regions of France, the Valencia, Alicante and Jumilla, Bullas and Yecla denominaciones de origen (DOs) of Spain, as well as the Balearic Islands, California and Washington and the Australian regions of South Australia and New South Wales, plus South Africa. In addition to making red varietal wines, Mourvèdre is a prominent component in \"GSM\" blends. The variety…",
-    "url": "https://en.wikipedia.org/wiki/Mourv%C3%A8dre",
-    "title": "Mourvèdre"
-   }
+   "wiki": null
   },
   {
    "iWine": "3485127",
@@ -6814,11 +6738,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nebbiolo is an Italian red wine grape variety predominantly associated with its native Piedmont region. It is used to produce the Denominazione di Origine Controllata e Garantita (DOCG) wines of Barolo, Barbaresco, Gattinara, Ghemme, and Roero, together with numerous DOC wines. Nebbiolo is thought to derive its name from the Italian nebbia or Piedmontese nebia, meaning 'fog'. During harvest, which generally takes place late in October, a deep, intense fog sets into the…",
-    "url": "https://en.wikipedia.org/wiki/Nebbiolo",
-    "title": "Nebbiolo"
-   }
+   "wiki": null
   },
   {
    "iWine": "5458680",
@@ -7376,11 +7296,7 @@
     "hours": 1.0,
     "label": "~1–1.5 hrs (longer if young & tightly wound)"
    },
-   "wiki": {
-    "summary": "Nerello mascalese is a name given to a variety of red wine grapes named after the Mascali area in Catania, that grow primarily in Sicily and Sardinia.\nIt is grown mainly on the northeastern side of Sicily and is thought to be superior in quality to the Nerello Cappuccio. There is an experimental vineyard in Agliano Terme, Piedmont, where Nerello has been planted by the winery, Vini Ragerra, and they are credited with being the first to plant and vinify Nerello in this…",
-    "url": "https://en.wikipedia.org/wiki/Nerello_mascalese",
-    "title": "Nerello mascalese"
-   }
+   "wiki": null
   },
   {
    "iWine": "3645986",
@@ -7730,11 +7646,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "4773903",
@@ -7771,11 +7683,7 @@
     "hours": 0,
     "label": "No decanting needed — drink straight from the bottle"
    },
-   "wiki": {
-    "summary": "Riesling is a white grape variety that is believed to have originated from the Rhine Valley region of western Germany, before later being traced to the Alsace region by 1470 and Austria by 1700. Riesling is an aromatic grape variety displaying flowery, almost perfumed aromas as well as high acidity. It is used to make dry, semi-sweet, sweet, and sparkling white wines. Riesling wines are usually varietally pure and are seldom oaked. As of 2004, Riesling was estimated to be…",
-    "url": "https://en.wikipedia.org/wiki/Riesling",
-    "title": "Riesling"
-   }
+   "wiki": null
   },
   {
    "iWine": "5552048",
@@ -7958,8 +7866,8 @@
    "wines": 1,
    "bottles": 6,
    "paid": 1164.0,
-   "value": 1489.15,
-   "appreciation_pct": 27.9,
+   "value": 1495.21,
+   "appreciation_pct": 28.5,
    "avg_score": 93.9,
    "countries": [
     "Italy"
@@ -8024,8 +7932,8 @@
    "wines": 3,
    "bottles": 10,
    "paid": 672.0,
-   "value": 929.99,
-   "appreciation_pct": 38.4,
+   "value": 931.08,
+   "appreciation_pct": 38.6,
    "avg_score": 91.6,
    "countries": [
     "Italy"
@@ -8188,7 +8096,7 @@
    "paid": 422.0,
    "value": 485.32,
    "appreciation_pct": 15.0,
-   "avg_score": 93.1,
+   "avg_score": 93.0,
    "countries": [
     "Italy"
    ],
@@ -8852,6 +8760,22 @@
    "wikidata": null
   },
   {
+   "name": "Royal Tokaji Wine Co.",
+   "wines": 1,
+   "bottles": 1,
+   "paid": 0.0,
+   "value": 40.34,
+   "appreciation_pct": null,
+   "avg_score": 92.0,
+   "countries": [
+    "Hungary"
+   ],
+   "regions": [
+    "Tokaji"
+   ],
+   "wikidata": null
+  },
+  {
    "name": "Château de Pez",
    "wines": 1,
    "bottles": 1,
@@ -8872,22 +8796,6 @@
     "lon": -0.789621,
     "wikipedia_url": "https://en.wikipedia.org/wiki/Château_de_Pez"
    }
-  },
-  {
-   "name": "Royal Tokaji Wine Co.",
-   "wines": 1,
-   "bottles": 1,
-   "paid": 0.0,
-   "value": 39.67,
-   "appreciation_pct": null,
-   "avg_score": 92.0,
-   "countries": [
-    "Hungary"
-   ],
-   "regions": [
-    "Tokaji"
-   ],
-   "wikidata": null
   },
   {
    "name": "Pago de Carraovejas",
@@ -9267,7 +9175,7 @@
    }
   },
   "avg_bottle_price_paid": 73.83,
-  "avg_bottle_value_now": 109.67,
+  "avg_bottle_value_now": 109.7,
   "avg_cellar_age_years": 18.4,
   "largest_single_purchase": {
    "date": "2026-03-06",
@@ -9297,7 +9205,7 @@
     "vintage": "2019",
     "producer": "Dunn Vineyards",
     "since": "2025-05-10",
-    "days_held": 601
+    "days_held": 602
    },
    {
     "iWine": "4986829",
@@ -9305,7 +9213,7 @@
     "vintage": "2023",
     "producer": "Roc de Cambes",
     "since": "2025-06-07",
-    "days_held": 573
+    "days_held": 574
    },
    {
     "iWine": "4390612",
@@ -9313,7 +9221,7 @@
     "vintage": "2022",
     "producer": "Penfolds",
     "since": "2025-06-11",
-    "days_held": 569
+    "days_held": 570
    },
    {
     "iWine": "4641506",
@@ -9321,7 +9229,7 @@
     "vintage": "2022",
     "producer": "Château Clinet",
     "since": "2025-07-03",
-    "days_held": 547
+    "days_held": 548
    },
    {
     "iWine": "4638895",
@@ -9329,7 +9237,7 @@
     "vintage": "2022",
     "producer": "Château Troplong Mondot",
     "since": "2025-07-03",
-    "days_held": 547
+    "days_held": 548
    },
    {
     "iWine": "4876898",
@@ -9337,7 +9245,7 @@
     "vintage": "2019",
     "producer": "Canalicchio di Sopra",
     "since": "2025-07-12",
-    "days_held": 538
+    "days_held": 539
    },
    {
     "iWine": "4547984",
@@ -9345,7 +9253,7 @@
     "vintage": "2019",
     "producer": "Massolino",
     "since": "2025-07-12",
-    "days_held": 538
+    "days_held": 539
    },
    {
     "iWine": "3709255",
@@ -9353,7 +9261,7 @@
     "vintage": "2018",
     "producer": "Penfolds",
     "since": "2025-07-12",
-    "days_held": 538
+    "days_held": 539
    },
    {
     "iWine": "5271148",
@@ -9361,7 +9269,7 @@
     "vintage": "2019",
     "producer": "San Polino",
     "since": "2025-07-12",
-    "days_held": 538
+    "days_held": 539
    },
    {
     "iWine": "4638813",
@@ -9369,10 +9277,10 @@
     "vintage": "2022",
     "producer": "Château Laroque",
     "since": "2025-07-13",
-    "days_held": 537
+    "days_held": 538
    }
   ],
-  "total_appreciation_pct": 48.5
+  "total_appreciation_pct": 48.6
  },
  "map_countries": [
   {
@@ -9394,7 +9302,7 @@
   {
    "name": "Italy",
    "bottles": 59,
-   "value": 4509.69,
+   "value": 4516.84,
    "wines": 19,
    "lat": 42.8,
    "lon": 12.6
@@ -9450,7 +9358,7 @@
   {
    "name": "Hungary",
    "bottles": 1,
-   "value": 39.67,
+   "value": 40.34,
    "wines": 1,
    "lat": 47.2,
    "lon": 19.5
@@ -19555,7 +19463,7 @@
     "date": "2026-07-17",
     "month": "2026-07",
     "rating": 87.0,
-    "community_score": 93.2912621359223,
+    "community_score": 93.3076923076923,
     "delta": -6.3,
     "notes_text": ""
    },
@@ -19651,7 +19559,7 @@
     "date": "2026-07-11",
     "month": "2026-07",
     "rating": 90.0,
-    "community_score": 92.5882352941177,
+    "community_score": 92.6111111111111,
     "delta": -2.6,
     "notes_text": ""
    },
@@ -20083,7 +19991,7 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 89.0,
-    "community_score": 92.319018404908,
+    "community_score": 92.3292682926829,
     "delta": -3.3,
     "notes_text": ""
    },
@@ -20131,7 +20039,7 @@
     "date": "2026-05-16",
     "month": "2026-05",
     "rating": 88.0,
-    "community_score": 92.2987804878049,
+    "community_score": 92.2969696969697,
     "delta": -4.3,
     "notes_text": ""
    },
@@ -20739,8 +20647,8 @@
     "date": "2026-02-14",
     "month": "2026-02",
     "rating": 85.0,
-    "community_score": 90.5,
-    "delta": -5.5,
+    "community_score": 90.5714285714286,
+    "delta": -5.6,
     "notes_text": ""
    },
    {
@@ -23443,8 +23351,8 @@
     "date": "2025-06-02",
     "month": "2025-06",
     "rating": 79.0,
-    "community_score": 83.0,
-    "delta": -4.0,
+    "community_score": 83.8333333333333,
+    "delta": -4.8,
     "notes_text": ""
    },
    {
@@ -26211,7 +26119,7 @@
     "date": "2025-05-30",
     "month": "2025-05",
     "rating": 90.0,
-    "community_score": 91.8055555555556,
+    "community_score": 91.7567567567568,
     "delta": -1.8,
     "notes_text": ""
    },
